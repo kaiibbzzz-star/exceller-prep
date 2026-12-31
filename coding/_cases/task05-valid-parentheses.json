@@ -1,0 +1,21 @@
+{
+  "task": "task05-valid-parentheses",
+  "function_py": "is_valid",
+  "function_js": "isValid",
+  "cases": [
+    {"args": ["()"], "expected": true},
+    {"args": ["()[]{}"], "expected": true},
+    {"args": ["(]"], "expected": false},
+    {"args": ["([)]"], "expected": false},
+    {"args": ["{[]}"], "expected": true},
+    {"args": [""], "expected": true},
+    {"args": ["["], "expected": false},
+    {"args": ["]"], "expected": false},
+    {"args": ["((("], "expected": false},
+    {"args": ["())"], "expected": false},
+    {"args": ["({[]})"], "expected": true},
+    {"args": ["(){}}{"], "expected": false},
+    {"args": ["((()))"], "expected": true},
+    {"args": ["[({})]()"], "expected": true}
+  ]
+}

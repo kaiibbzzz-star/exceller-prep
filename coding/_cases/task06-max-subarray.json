@@ -1,0 +1,20 @@
+{
+  "task": "task06-max-subarray",
+  "function_py": "max_subarray",
+  "function_js": "maxSubarray",
+  "cases": [
+    {"args": [[-2, 1, -3, 4, -1, 2, 1, -5, 4]], "expected": 6},
+    {"args": [[1]], "expected": 1},
+    {"args": [[5, 4, -1, 7, 8]], "expected": 23},
+    {"args": [[-3, -1, -2]], "expected": -1},
+    {"args": [[0]], "expected": 0},
+    {"args": [[-1, 0, -2]], "expected": 0},
+    {"args": [[2, -1, 2, 3, 4, -5]], "expected": 10},
+    {"args": [[-2, -1]], "expected": -1},
+    {"args": [[8, -19, 5, -4, 20]], "expected": 21},
+    {"args": [[-1, 0]], "expected": 0},
+    {"args": [[-2, 1]], "expected": 1},
+    {"args": [[1, -2, 3]], "expected": 3},
+    {"args": [[-5, -2, -8, -1]], "expected": -1}
+  ]
+}

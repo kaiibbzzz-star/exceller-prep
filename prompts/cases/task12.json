@@ -1,0 +1,73 @@
+{
+  "task": "task12",
+  "title": "Primary phone number",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Call me on +91 98450 12345.",
+      "expected": "919845012345"
+    },
+    {
+      "id": "s2",
+      "input": "Office: (044) 2345-6789",
+      "expected": "04423456789"
+    },
+    {
+      "id": "s3",
+      "input": "Contact: +1 (415) 555-0132 or +1 (415) 555-0199",
+      "expected": "14155550132"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "WhatsApp: +44 7700 900123",
+      "expected": "447700900123"
+    },
+    {
+      "id": "h2",
+      "input": "Phone: 98470 12345",
+      "expected": "9847012345"
+    },
+    {
+      "id": "h3",
+      "input": "Fax 040-2222-3333. Mobile: 099990 88888.",
+      "expected": "09999088888"
+    },
+    {
+      "id": "h4",
+      "input": "My order number is 1234567890, no phone needed.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h5",
+      "input": "Reach me at 022 5555 1234.",
+      "expected": "02255551234"
+    },
+    {
+      "id": "h6",
+      "input": "Office: 011-2345-6789, Mobile: +91 98111 22233",
+      "expected": "01123456789"
+    },
+    {
+      "id": "h7",
+      "input": "Call +61 412 345 678 after 5 PM.",
+      "expected": "61412345678"
+    },
+    {
+      "id": "h8",
+      "input": "No contact details in this email.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h9",
+      "input": "Landline: 080-4567-8900",
+      "expected": "08045678900"
+    },
+    {
+      "id": "h10",
+      "input": "Tel: +65 6123 4567",
+      "expected": "6561234567"
+    }
+  ]
+}

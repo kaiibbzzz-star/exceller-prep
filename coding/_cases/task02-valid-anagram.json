@@ -1,0 +1,19 @@
+{
+  "task": "task02-valid-anagram",
+  "function_py": "is_anagram",
+  "function_js": "isAnagram",
+  "cases": [
+    {"args": ["anagram", "nagaram"], "expected": true},
+    {"args": ["rat", "car"], "expected": false},
+    {"args": ["", ""], "expected": true},
+    {"args": ["a", "a"], "expected": true},
+    {"args": ["a", "ab"], "expected": false},
+    {"args": ["ab", "a"], "expected": false},
+    {"args": ["aacc", "ccac"], "expected": false},
+    {"args": ["listen", "silent"], "expected": true},
+    {"args": ["hello", "bello"], "expected": false},
+    {"args": ["zz", "zz"], "expected": true},
+    {"args": ["abcdefg", "gfedcba"], "expected": true},
+    {"args": ["aabbbb", "bbbaaa"], "expected": false}
+  ]
+}

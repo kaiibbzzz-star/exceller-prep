@@ -1,0 +1,73 @@
+{
+  "task": "task02",
+  "title": "Meeting date and start time",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Let's meet on 14 January 2027 at 2:30 PM to review the design.",
+      "expected": "DATE: 2027-01-14\nTIME: 14:30"
+    },
+    {
+      "id": "s2",
+      "input": "Interview scheduled: 03/02/2027, 10:00–11:00 AM.",
+      "expected": "DATE: 2027-02-03\nTIME: 10:00"
+    },
+    {
+      "id": "s3",
+      "input": "Team sync on Jan 5, 2027 at 9:05 am in Room 2.",
+      "expected": "DATE: 2027-01-05\nTIME: 09:05"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Project kickoff: 28 December 2026, 11:00 AM – 12:30 PM",
+      "expected": "DATE: 2026-12-28\nTIME: 11:00"
+    },
+    {
+      "id": "h2",
+      "input": "Call me on 07/03/2027 at 4:45 pm.",
+      "expected": "DATE: 2027-03-07\nTIME: 16:45"
+    },
+    {
+      "id": "h3",
+      "input": "Reminder: report deadline 1 February 2027. Meeting on 31 January 2027 at 08:15.",
+      "expected": "DATE: 2027-01-31\nTIME: 08:15"
+    },
+    {
+      "id": "h4",
+      "input": "Join us on 9 Oct 2027, 12:30 PM for lunch.",
+      "expected": "DATE: 2027-10-09\nTIME: 12:30"
+    },
+    {
+      "id": "h5",
+      "input": "Standup at 9:00 AM on 15/11/2026.",
+      "expected": "DATE: 2026-11-15\nTIME: 09:00"
+    },
+    {
+      "id": "h6",
+      "input": "The workshop starts at 1:00 PM on 22 June 2027.",
+      "expected": "DATE: 2027-06-22\nTIME: 13:00"
+    },
+    {
+      "id": "h7",
+      "input": "Meeting moved from 10 May 2027 to 12 May 2027. New time: 3:15 PM.",
+      "expected": "DATE: 2027-05-12\nTIME: 15:15"
+    },
+    {
+      "id": "h8",
+      "input": "Midnight release check: 3 January 2027 at 12:00 AM.",
+      "expected": "DATE: 2027-01-03\nTIME: 00:00"
+    },
+    {
+      "id": "h9",
+      "input": "Planning session — 2027-04-18, 16:20.",
+      "expected": "DATE: 2027-04-18\nTIME: 16:20"
+    },
+    {
+      "id": "h10",
+      "input": "Review on 30/12/2026 at 6:00 PM. Dinner after at 8:00 PM.",
+      "expected": "DATE: 2026-12-30\nTIME: 18:00"
+    }
+  ]
+}

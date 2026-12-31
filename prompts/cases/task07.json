@@ -1,0 +1,73 @@
+{
+  "task": "task07",
+  "title": "All money amounts",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Laptop ₹45,999.00 and mouse ₹499.50",
+      "expected": "45999.00\n499.50"
+    },
+    {
+      "id": "s2",
+      "input": "Total: $12.5. Shipping: $2.",
+      "expected": "12.50\n2.00"
+    },
+    {
+      "id": "s3",
+      "input": "Discount €10 on every €100 order.",
+      "expected": "10.00\n100.00"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Pay $20 now and $20 later.",
+      "expected": "20.00"
+    },
+    {
+      "id": "h2",
+      "input": "Fees: $0, then $15.99, then ₹1,200.",
+      "expected": "0.00\n15.99\n1200.00"
+    },
+    {
+      "id": "h3",
+      "input": "Balance: £75.5. Limit: £1,000.",
+      "expected": "75.50\n1000.00"
+    },
+    {
+      "id": "h4",
+      "input": "No payment is needed for this trial.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h5",
+      "input": "Prices: ₹100,000 and ₹50,000.50",
+      "expected": "100000.00\n50000.50"
+    },
+    {
+      "id": "h6",
+      "input": "The code returned Rs. 250 and the fine was Rs. 250.",
+      "expected": "250.00"
+    },
+    {
+      "id": "h7",
+      "input": "Invoice USD 1,234.56 (same as $1,234.56).",
+      "expected": "1234.56"
+    },
+    {
+      "id": "h8",
+      "input": "Refund of $3.1 and bonus of $0.05.",
+      "expected": "3.10\n0.05"
+    },
+    {
+      "id": "h9",
+      "input": "Only numbers: 42, 7, 3.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h10",
+      "input": "Pay in 3 parts of ₹500 each. Total ₹1,500.",
+      "expected": "500.00\n1500.00"
+    }
+  ]
+}

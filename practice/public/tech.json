@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "ai-01",
+  "topic": "tokens",
+  "prompt": "What is a token in a large language model?",
+  "options": [
+   "Exactly one complete word",
+   "A small piece of text (a word, part of a word, or a symbol) that the model processes",
+   "Exactly one line of code",
+   "A saved chat"
+  ],
+  "answer": 1,
+  "explanation": "Models split text into tokens, which can be whole words, parts of words, or symbols.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-02",
+  "topic": "Context window",
+  "prompt": "What is the context window of a model?",
+  "options": [
+   "The size of the browser window",
+   "The time the model needs to answer",
+   "The maximum amount of text, measured in tokens, that the model can consider at one time",
+   "The number of people who can use the model"
+  ],
+  "answer": 2,
+  "explanation": "The context window limits how many tokens can be considered together, including space for generation.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-03",
+  "topic": "Hallucination",
+  "prompt": "What is an AI hallucination?",
+  "options": [
+   "When a model repeats the user's words",
+   "When a model gives false information with confidence",
+   "When a model refuses to answer",
+   "When the internet is slow"
+  ],
+  "answer": 1,
+  "explanation": "A hallucination is a wrong answer that the model presents as a fact.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-04",
+  "topic": "training data",
+  "prompt": "What is training data?",
+  "options": [
+   "The list of questions the user asked today",
+   "The model's answers saved in your chat",
+   "The rules typed in a system prompt",
+   "The data used to teach the model during training"
+  ],
+  "answer": 3,
+  "explanation": "Training data is the large set of examples (often text) the model learns from.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-05",
+  "topic": "Prompting",
+  "prompt": "Which is the best prompt for a coding problem?",
+  "options": [
+   "Fix my app.",
+   "Fix the bug in App.jsx line 12: the count shows 1 instead of 3 after clicking Add 3. Explain likely causes and list files to inspect. Do not write the fix yet.",
+   "You are a React expert.",
+   "Rewrite everything."
+  ],
+  "answer": 1,
+  "explanation": "A good prompt gives the goal, the context, the observed result, and clear limits on the answer.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-06",
+  "topic": "Model limits",
+  "prompt": "What is a knowledge cut-off date for a model?",
+  "options": [
+   "A model knows nothing after 2020",
+   "The date after which the model's training data may not include events",
+   "A model cannot read dates",
+   "A model stops working after a date"
+  ],
+  "answer": 1,
+  "explanation": "Events after the cut-off date may be missing or wrong in the model's answers.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-07",
+  "topic": "Responsible AI",
+  "prompt": "Which of these should you never paste into a public AI chat?",
+  "options": [
+   "The name of a public library",
+   "A grammar question",
+   "Passwords, API keys, and private keys",
+   "A sample error message with no secrets"
+  ],
+  "answer": 2,
+  "explanation": "Secrets can be stored or leaked. Remove personal and private data before you send text.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-08",
+  "topic": "Responsible AI",
+  "prompt": "What is bias in an AI model?",
+  "options": [
+   "Random spelling mistakes",
+   "Systematic unfairness in model outputs, often learned from training data",
+   "A fast answer",
+   "The model's use of capital letters"
+  ],
+  "answer": 1,
+  "explanation": "Bias means the model treats some groups or ideas unfairly in a repeatable way, often because of its training data.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-09",
+  "topic": "Prompting",
+  "prompt": "What is a system prompt?",
+  "options": [
+   "A message that sets the model's role, rules, and limits for the conversation",
+   "A message from the user with the task",
+   "The model's final answer",
+   "A saved password"
+  ],
+  "answer": 0,
+  "explanation": "The system prompt gives the model its role and rules. The user prompt gives the task.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-10",
+  "topic": "Prompting",
+  "prompt": "What is few-shot prompting?",
+  "options": [
+   "Asking the model to answer in one word",
+   "Giving a few examples of the task input and the expected output in the prompt",
+   "Talking to the model for a few seconds",
+   "Giving the model no instructions"
+  ],
+  "answer": 1,
+  "explanation": "Example input-output pairs in the prompt show the model the pattern you want.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-11",
+  "topic": "Responsible AI",
+  "prompt": "Which step helps catch an inaccurate AI response?",
+  "options": [
+   "Trust the answer if it sounds confident",
+   "Ask the same question again and pick the longer answer",
+   "Check facts and test code before you use it",
+   "Never use AI for anything"
+  ],
+  "answer": 2,
+  "explanation": "Models can be wrong and can sound sure when they are wrong. Check facts and test code.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-12",
+  "topic": "Model limits",
+  "prompt": "A model lacks evidence and replies “I don’t know”. Which assessment is most reasonable?",
+  "options": [
+   "Acknowledging uncertainty avoids inventing an answer",
+   "It means the model is broken",
+   "You should always punish it",
+   "It is never allowed"
+  ],
+  "answer": 0,
+  "explanation": "A clear 'I don't know' is safer than a confident wrong answer.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-13",
+  "topic": "Prompting",
+  "prompt": "How can you get a shorter answer from a model?",
+  "options": [
+   "Type the request in capital letters",
+   "Add more examples",
+   "Use a longer word",
+   "Add a clear limit, such as 'answer in 3 bullet points'"
+  ],
+  "answer": 3,
+  "explanation": "A clear length limit or format in the prompt works better than guesses about style.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-14",
+  "topic": "Model limits",
+  "prompt": "Which task is a good fit for a large language model?",
+  "options": [
+   "Verifying a bank balance",
+   "Summarising a long email",
+   "Making a payment",
+   "Keeping a secret key"
+  ],
+  "answer": 1,
+  "explanation": "Summarising text is a language task. Actions with real money or private keys need secure systems, not a chat model.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-15",
+  "topic": "tokens",
+  "prompt": "What is a text embedding used for semantic document search?",
+  "options": [
+   "A list of numbers that represents the meaning of text for search and comparison",
+   "A compressed image",
+   "A password for the model",
+   "A type of prompt"
+  ],
+  "answer": 0,
+  "explanation": "Embeddings turn text into vectors of numbers. Texts with similar meaning have vectors that are close together.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-16",
+  "topic": "Responsible AI",
+  "prompt": "Which action is responsible when you use AI output at work?",
+  "options": [
+   "Use the output directly without reading it",
+   "Hide the fact that you used AI when it matters",
+   "Share private data to get better answers",
+   "Check the output for errors and bias before you use it"
+  ],
+  "answer": 3,
+  "explanation": "A person stays responsible for the result. Always review outputs before you use or send them.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-17",
+  "topic": "Responsible AI",
+  "prompt": "What is a prompt injection attack?",
+  "options": [
+   "A hidden instruction in text that tries to make the model ignore its rules",
+   "A fast way to type a prompt",
+   "A type of model training",
+   "An error in the model's grammar"
+  ],
+  "answer": 0,
+  "explanation": "Text from a web page or document can contain instructions that try to change the model's behaviour. Treat outside text as data, not as rules.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-18",
+  "topic": "Prompting",
+  "prompt": "Why do examples of the expected output help in a prompt?",
+  "options": [
+   "Examples make the model run faster",
+   "Models cannot read examples",
+   "Models copy patterns, so examples make the format more reliable",
+   "Examples replace the need to check the output"
+  ],
+  "answer": 2,
+  "explanation": "A model follows patterns. A clear example of the exact output format reduces format errors.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-19",
+  "topic": "Prompting",
+  "prompt": "What does 'zero-shot' mean in prompting?",
+  "options": [
+   "Asking the model to answer with zero words",
+   "Using a model with zero parameters",
+   "Deleting the model's memory",
+   "Asking the model to do a task with no examples in the prompt"
+  ],
+  "answer": 3,
+  "explanation": "Zero-shot means no examples are given in the prompt. Few-shot means a few examples are given.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-20",
+  "topic": "Model limits",
+  "prompt": "Which statement about model answers is true?",
+  "options": [
+   "The same prompt can give different answers when the model has randomness enabled",
+   "The model gives the same answer only when the prompt is short",
+   "A model never changes its answer",
+   "Only the user can change an answer"
+  ],
+  "answer": 0,
+  "explanation": "Many chat models have a randomness setting, so the same prompt can produce different answers.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-21",
+  "topic": "Responsible AI",
+  "prompt": "What is a safe rule about AI-generated content and copyright?",
+  "options": [
+   "AI output has no rules; use it freely in any way",
+   "AI content is always original",
+   "Check the licence and cite the source when the content is not yours",
+   "AI content is always illegal"
+  ],
+  "answer": 2,
+  "explanation": "AI output can contain material copied from its training data. Check licences and give credit where needed.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-22",
+  "topic": "Prompting",
+  "prompt": "Which is the best way to use AI for learning?",
+  "options": [
+   "Ask it to quiz you and explain your mistakes",
+   "Copy its answers into your homework",
+   "Ask it to do all your practice tests for you",
+   "Never ask it questions"
+  ],
+  "answer": 0,
+  "explanation": "Self-testing and feedback help learning. Copying answers does not.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-23",
+  "topic": "Context window",
+  "prompt": "What can happen to a very long conversation with a model?",
+  "options": [
+   "The model may forget or drop early parts of a long conversation",
+   "The model gets faster and remembers more",
+   "The model starts to use the internet",
+   "The model stops counting tokens"
+  ],
+  "answer": 0,
+  "explanation": "When the chat grows past the context window, early text can be dropped or ignored. Summarise the key facts and start a new chat.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-24",
+  "topic": "tokens",
+  "prompt": "What are model parameters?",
+  "options": [
+   "The settings on your account page",
+   "The numbers inside the model that are learned during training",
+   "The words in your prompt",
+   "The number of users online"
+  ],
+  "answer": 1,
+  "explanation": "Parameters are the internal numbers the model adjusts during training. More parameters usually mean more capacity.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-25",
+  "topic": "Model limits",
+  "prompt": "Why can a language model be bad at counting letters in a word?",
+  "options": [
+   "Models process tokens, not letters, so letter-level tasks are hard",
+   "Models cannot read numbers",
+   "Models only write in English",
+   "Models are not trained on text"
+  ],
+  "answer": 0,
+  "explanation": "A token can hold several letters, so the model does not see the word letter by letter.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-26",
+  "topic": "Responsible AI",
+  "prompt": "Which item directly identifies or provides contact details for a particular individual?",
+  "options": [
+   "A public news headline",
+   "A dictionary word",
+   "A city name",
+   "A person's phone number, home address, or ID number"
+  ],
+  "answer": 3,
+  "explanation": "Personal data identifies a person. Do not share it with a model without a clear need and permission.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-27",
+  "topic": "Prompting",
+  "prompt": "Which prompt is best for debugging with AI?",
+  "options": [
+   "Tell me the bug is fixed.",
+   "Here is the error message and the code. List 3 likely causes and what to check for each.",
+   "Rewrite my whole project.",
+   "Ignore the error."
+  ],
+  "answer": 1,
+  "explanation": "Give the error and the code, and ask for causes and checks. This helps you find the bug yourself.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-28",
+  "topic": "Responsible AI",
+  "prompt": "What does 'human in the loop' mean?",
+  "options": [
+   "A person trains the model every day",
+   "A person types the prompt",
+   "A person reviews the AI output before it is used or sent",
+   "A model that runs on a laptop"
+  ],
+  "answer": 2,
+  "explanation": "A human checks and approves the output before it affects people or systems.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-29",
+  "topic": "Model limits",
+  "prompt": "Which is a real limitation of a large language model?",
+  "options": [
+   "It can run any program faster than a computer",
+   "It can give wrong answers about recent events after its training cut-off",
+   "It never makes mistakes with dates",
+   "It always knows your private files"
+  ],
+  "answer": 1,
+  "explanation": "Its training data ends at a cut-off date, and it has no access to your private files unless you give it the text.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "ai-30",
+  "topic": "Responsible AI",
+  "prompt": "You want to share an AI chat link with a friend. What should you do first?",
+  "options": [
+   "Share the chat link publicly",
+   "Check the chat settings and remove personal data before you share a conversation",
+   "Paste the chat into a public forum",
+   "Turn off the internet"
+  ],
+  "answer": 1,
+  "explanation": "Shared chats can contain private data. Check what the link shows and remove personal details first.",
+  "type": "AI literacy"
+ },
+ {
+  "id": "cr-01",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET x = 5\nSET y = 2\nWHILE x > 0\n  x = x - y\nEND WHILE\nPRINT x",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "2"
+  ],
+  "answer": 2,
+  "explanation": "x goes 5, 3, 1, -1. The loop stops when x is no longer greater than 0, so it prints -1.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-02",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET total = 0\nFOR i FROM 1 TO 4\n  total = total + i\nEND FOR\nPRINT total",
+  "options": [
+   "4",
+   "10",
+   "24",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "1 + 2 + 3 + 4 = 10.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-03",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nFUNCTION f(n)\n  IF n <= 1 THEN RETURN 1\n  RETURN n * f(n - 1)\nEND FUNCTION\nPRINT f(4)",
+  "options": [
+   "4",
+   "10",
+   "24",
+   "120"
+  ],
+  "answer": 2,
+  "explanation": "f(4) = 4 * 3 * 2 * 1 = 24.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-04",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET a = 3\nSET b = 7\nSWAP a, b\nPRINT a + b",
+  "options": [
+   "10",
+   "21",
+   "4",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "After the swap a = 7 and b = 3. Their sum is still 10.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-05",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET count = 0\nFOR i FROM 1 TO 10\n  IF i MOD 2 = 0 THEN count = count + 1\nEND FOR\nPRINT count",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "The even numbers are 2, 4, 6, 8, 10. There are 5.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-06",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET arr = [4, 2, 9, 1]\nSET m = arr[0]\nFOR each v IN arr\n  IF v < m THEN m = v\nEND FOR\nPRINT m",
+  "options": [
+   "4",
+   "2",
+   "9",
+   "1"
+  ],
+  "answer": 3,
+  "explanation": "m keeps the smallest value seen so far. The smallest value is 1.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-07",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET i = 0\nWHILE i < 3\n  PRINT i\n  i = i + 1\nEND WHILE",
+  "options": [
+   "0 1 2 3",
+   "0 1 2",
+   "1 2 3",
+   "0 0 0"
+  ],
+  "answer": 1,
+  "explanation": "i is printed before it goes up, and the loop ends when i = 3.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-08",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET s = \"hello\"\nSET r = \"\"\nFOR i FROM LENGTH(s) - 1 DOWN TO 0\n  r = r + s[i]\nEND FOR\nPRINT r",
+  "options": [
+   "hello",
+   "olleh",
+   "h",
+   "o"
+  ],
+  "answer": 1,
+  "explanation": "The loop adds the letters from the last one to the first one, so the word is reversed.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-09",
+  "topic": "Pseudocode",
+  "prompt": "All divisions here are integer divisions (the remainder is dropped). What does this pseudocode print?\n\nSET x = 10\nSET y = 3\nPRINT x MOD y\nPRINT x / y",
+  "options": [
+   "1 and 3",
+   "1 and 3.33",
+   "3 and 1",
+   "0 and 3"
+  ],
+  "answer": 0,
+  "explanation": "10 MOD 3 = 1. 10 / 3 with integer division = 3.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-10",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET n = 6\nSET c = 0\nWHILE n > 1\n  IF n MOD 2 = 0 THEN\n    n = n / 2\n  ELSE\n    n = n * 3 + 1\n  END IF\n  c = c + 1\nEND WHILE\nPRINT c",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "6, 3, 10, 5, 16, 8, 4, 2, 1. That is 8 steps.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-11",
+  "topic": "Pseudocode",
+  "prompt": "All parameters are passed by value. What does this pseudocode print?\n\nPROCEDURE addOne(x)\n  x = x + 1\nEND PROCEDURE\nSET a = 5\naddOne(a)\nPRINT a",
+  "options": [
+   "5",
+   "6",
+   "It prints nothing",
+   "An error occurs"
+  ],
+  "answer": 0,
+  "explanation": "With pass by value, the procedure changes only its own copy of x. a stays 5.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-12",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET list = [3, 1, 2]\nSET i = 0\nWHILE i < LENGTH(list) - 1\n  IF list[i] > list[i + 1] THEN\n    SWAP list[i], list[i + 1]\n  END IF\n  i = i + 1\nEND WHILE\nPRINT list",
+  "options": [
+   "[3, 1, 2]",
+   "[1, 2, 3]",
+   "[1, 3, 2]",
+   "[2, 1, 3]"
+  ],
+  "answer": 1,
+  "explanation": "[3,1,2] -> swap 3 and 1 -> [1,3,2] -> swap 3 and 2 -> [1,2,3].",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-13",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET sum = 0\nSET i = 1\nWHILE i <= 5\n  sum = sum + i * i\n  i = i + 1\nEND WHILE\nPRINT sum",
+  "options": [
+   "35",
+   "45",
+   "55",
+   "65"
+  ],
+  "answer": 2,
+  "explanation": "1 + 4 + 9 + 16 + 25 = 55.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-14",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nFUNCTION g(a, b)\n  IF b = 0 THEN RETURN a\n  RETURN g(b, a MOD b)\nEND FUNCTION\nPRINT g(48, 18)",
+  "options": [
+   "2",
+   "3",
+   "6",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "This is the Euclidean algorithm. g(48,18) -> g(18,12) -> g(12,6) -> 6.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-15",
+  "topic": "Pseudocode",
+  "prompt": "What does this pseudocode print?\n\nSET p = TRUE\nSET q = FALSE\nPRINT (p AND NOT q) OR FALSE",
+  "options": [
+   "TRUE",
+   "FALSE",
+   "An error occurs",
+   "No output"
+  ],
+  "answer": 0,
+  "explanation": "NOT q is TRUE. TRUE AND TRUE is TRUE. TRUE OR FALSE is TRUE.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-16",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\nprint([1, 2, 3] + [4, 5])",
+  "options": [
+   "[1, 2, 3, 4, 5]",
+   "[5, 4, 3, 2, 1]",
+   "[6, 8]",
+   "An error occurs"
+  ],
+  "answer": 0,
+  "explanation": "Adding two lists joins them into one new list.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-17",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\nprint(7 // 2, 7 % 2, 7 / 2)",
+  "options": [
+   "3 1 3.5",
+   "3.5 1 3",
+   "3 1 3",
+   "3.5 0.5 3.5"
+  ],
+  "answer": 0,
+  "explanation": "// is floor division, % is the remainder, and / gives a float.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-18",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\nx = [1, 2, 3]\ny = x\ny.append(4)\nprint(x)",
+  "options": [
+   "[1, 2, 3]",
+   "[1, 2, 3, 4]",
+   "[4]",
+   "An error occurs"
+  ],
+  "answer": 1,
+  "explanation": "y points to the same list as x, so changing y changes x too.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-19",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\ndef f(a, b=2):\n    return a * b\n\nprint(f(3), f(3, 4))",
+  "options": [
+   "6 12",
+   "5 7",
+   "6 6",
+   "An error occurs"
+  ],
+  "answer": 0,
+  "explanation": "The first call uses the default b = 2, so 3 * 2 = 6. The second uses b = 4, so 3 * 4 = 12.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-20",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\ns = \"capgemini\"\nprint(s[0:3], s[-1])",
+  "options": [
+   "cap i",
+   "cap n",
+   "capgemini",
+   "cap"
+  ],
+  "answer": 0,
+  "explanation": "s[0:3] is 'cap' (the end index is not included) and s[-1] is the last letter, 'i'.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-21",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\nd = {\"a\": 1, \"b\": 2}\nd[\"a\"] += 5\nprint(d.get(\"c\", 0), d[\"a\"])",
+  "options": [
+   "0 6",
+   "1 6",
+   "0 1",
+   "An error occurs"
+  ],
+  "answer": 0,
+  "explanation": "The key 'c' is not in the dict, so get returns the default 0. d['a'] becomes 1 + 5 = 6.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-22",
+  "topic": "python",
+  "prompt": "What does this Python code print?\n\nnums = [1, 2, 3, 4]\nprint([n * n for n in nums if n % 2 == 0])",
+  "options": [
+   "[1, 4, 9, 16]",
+   "[4, 16]",
+   "[2, 4]",
+   "[16]"
+  ],
+  "answer": 1,
+  "explanation": "Only the even numbers pass the filter: 2 and 4. Their squares are 4 and 16.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-23",
+  "topic": "python",
+  "prompt": "What happens when this Python code runs?\n\na = (1, 2, 3)\na[0] = 5",
+  "options": [
+   "It prints (5, 2, 3)",
+   "[5, 2, 3]",
+   "TypeError: 'tuple' object does not support item assignment",
+   "Nothing happens"
+  ],
+  "answer": 2,
+  "explanation": "A tuple cannot be changed after it is created. Assigning to one of its items raises a TypeError.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-24",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nconsole.log('5' + 2, '5' - 2);",
+  "options": [
+   "7 3",
+   "52 3",
+   "52 7",
+   "NaN 3"
+  ],
+  "answer": 1,
+  "explanation": "With + and a string, JavaScript joins the values as text: '52'. With -, it converts the string to a number: 3.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-25",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nconsole.log([1, 2, 3].map((x) => x * 2).filter((x) => x > 2));",
+  "options": [
+   "[2, 4, 6]",
+   "[4, 6]",
+   "[2, 4]",
+   "[6]"
+  ],
+  "answer": 1,
+  "explanation": "map gives [2, 4, 6]. filter keeps only the values greater than 2: [4, 6].",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-26",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nconsole.log(typeof null);",
+  "options": [
+   "\"null\"",
+   "\"object\"",
+   "\"undefined\"",
+   "\"number\""
+  ],
+  "answer": 1,
+  "explanation": "typeof null is 'object' in JavaScript. It is a well-known historical quirk.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-27",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nconst a = [1, 2, 3];\nconst b = [...a, 4];\nconsole.log(b.length, a.length);",
+  "options": [
+   "4 4",
+   "4 3",
+   "3 3",
+   "An error occurs"
+  ],
+  "answer": 1,
+  "explanation": "The spread operator makes a new array. b has 4 items and a still has 3.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-28",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nfor (var i = 0; i < 3; i++) {}\nconsole.log(i);",
+  "options": [
+   "0",
+   "2",
+   "3",
+   "ReferenceError"
+  ],
+  "answer": 2,
+  "explanation": "var is function-scoped, so i still exists after the loop with the value 3.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-29",
+  "topic": "javascript",
+  "prompt": "In what order does this JavaScript code print?\n\nPromise.resolve(1).then((v) => console.log(v + 1));\nconsole.log('end');",
+  "options": [
+   "2 then end",
+   "end then 2",
+   "end only",
+   "An error occurs"
+  ],
+  "answer": 1,
+  "explanation": "The synchronous log runs before the queued promise callback.",
+  "type": "Technical"
+ },
+ {
+  "id": "cr-30",
+  "topic": "javascript",
+  "prompt": "What does this JavaScript code print?\n\nconst { a, b = 5 } = { a: 1 };\nconsole.log(a, b);",
+  "options": [
+   "1 undefined",
+   "1 5",
+   "undefined 5",
+   "An error occurs"
+  ],
+  "answer": 1,
+  "explanation": "Destructuring takes a = 1 from the object. b is missing, so the default value 5 is used.",
+  "type": "Technical"
+ },
+ {
+  "id": "q61",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A policy changes weekly. How can answers use the latest text without updating model weights?",
+  "options": [
+   "Retrieve current passages for each query",
+   "Increase output length",
+   "Raise temperature",
+   "Train once on last year’s text"
+  ],
+  "answer": 0,
+  "explanation": "Retrieval brings current evidence into the context at inference time."
+ },
+ {
+  "id": "q62",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "Which step comes immediately after retrieving passages in a basic retrieve-then-generate pipeline?",
+  "options": [
+   "Approve the answer",
+   "Delete the query",
+   "Retrain the tokenizer",
+   "Give the model the query and passages"
+  ],
+  "answer": 3,
+  "explanation": "The model uses the retrieved evidence to compose an answer."
+ },
+ {
+  "id": "q63",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "All retrieved passages discuss payroll, but the question concerns leave. What should you inspect first?",
+  "options": [
+   "Generation speed",
+   "Font size",
+   "Retrieval relevance",
+   "Answer punctuation"
+  ],
+  "answer": 2,
+  "explanation": "Generation cannot reliably ground a response in unrelated evidence."
+ },
+ {
+  "id": "q64",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "Two halves of a definition fall in separate chunks. What can keep adjacent context together?",
+  "options": [
+   "Retrieve zero chunks",
+   "Overlapping chunks",
+   "Discard headings and context",
+   "Shorten the query to one character"
+  ],
+  "answer": 1,
+  "explanation": "A shared text span can preserve content across boundaries."
+ },
+ {
+  "id": "q65",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A retrieval system returns confidential reports to trainees. Where should access be enforced?",
+  "options": [
+   "Only after displaying the answer",
+   "By asking users to ignore secrets",
+   "In the answer colour",
+   "During document selection using user permissions"
+  ],
+  "answer": 3,
+  "explanation": "Filter before content reaches the model."
+ },
+ {
+  "id": "q66",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "What does a reranker typically do?",
+  "options": [
+   "Compresses output tokens",
+   "Creates a new foundation model",
+   "Reorders candidates by relevance",
+   "Deletes the user prompt"
+  ],
+  "answer": 2,
+  "explanation": "A reranker scores the retrieved candidates against the query."
+ },
+ {
+  "id": "q67",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "An answer cites a handbook. What best checks grounding?",
+  "options": [
+   "Compare each claim to the cited passage",
+   "Check the tone",
+   "Count references only",
+   "Look for headings"
+  ],
+  "answer": 0,
+  "explanation": "A plausible reference may fail to support the actual claim."
+ },
+ {
+  "id": "q68",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A handbook search finds nothing about refunds. What should a source-only assistant do?",
+  "options": [
+   "Estimate a fee",
+   "Report insufficient evidence",
+   "Quote an unrelated clause",
+   "Invent a likely policy"
+  ],
+  "answer": 1,
+  "explanation": "A source restriction rules out unsupported inferences."
+ },
+ {
+  "id": "q69",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "Which design allows an assistant to check live stock levels?",
+  "options": [
+   "A longer role description",
+   "A larger output budget",
+   "A read-only inventory tool",
+   "A fixed training example"
+  ],
+  "answer": 2,
+  "explanation": "The tool queries current inventory."
+ },
+ {
+  "id": "q70",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "A scheduling agent repeats a failed lookup indefinitely. Which control ensures termination?",
+  "options": [
+   "An extra calendar",
+   "A hard step budget",
+   "Larger responses",
+   "More retries without limit"
+  ],
+  "answer": 1,
+  "explanation": "A bounded loop stops when the budget is exhausted."
+ },
+ {
+  "id": "q71",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "A model returns a structured request to book a room. What actually performs the booking?",
+  "options": [
+   "The model vocabulary",
+   "The embedding index",
+   "The application executing an authorised tool call",
+   "The tokenizer"
+  ],
+  "answer": 2,
+  "explanation": "The application checks arguments and calls the booking service."
+ },
+ {
+  "id": "q72",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "Which action most warrants explicit confirmation?",
+  "options": [
+   "Cancelling a paid reservation",
+   "Summarising a draft",
+   "Sorting public titles",
+   "Counting characters"
+  ],
+  "answer": 0,
+  "explanation": "Cancellation has an external consequence that can be hard to reverse."
+ },
+ {
+  "id": "q73",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "What is an observation in a tool-using loop?",
+  "options": [
+   "The original training corpus",
+   "The result returned by a tool",
+   "The maximum response length",
+   "The model licence"
+  ],
+  "answer": 1,
+  "explanation": "A result supplies evidence for the next step."
+ },
+ {
+  "id": "q74",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "A tool times out after accepting an order. What helps avoid a second order on retry?",
+  "options": [
+   "A different output language",
+   "A higher temperature",
+   "A stable idempotency key",
+   "A new customer name"
+  ],
+  "answer": 2,
+  "explanation": "The service can recognise the same operation on retry."
+ },
+ {
+  "id": "q75",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "Which record best helps diagnose a failed multi-step task?",
+  "options": [
+   "A list of training dates",
+   "Only the model name",
+   "Redacted tool calls, results and timestamps",
+   "Only the final greeting"
+  ],
+  "answer": 2,
+  "explanation": "A trace exposes the step where the outcome diverged."
+ },
+ {
+  "id": "q76",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "What distinguishes a generative text model from a fixed label lookup?",
+  "options": [
+   "It has no parameters",
+   "It needs no inputs during training",
+   "It can construct new sequences",
+   "It must retrieve exact sentences"
+  ],
+  "answer": 2,
+  "explanation": "Generation assembles tokens conditioned on context."
+ },
+ {
+  "id": "q77",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "What does an autoregressive language model estimate at each generation step?",
+  "options": [
+   "The remaining battery life",
+   "The author’s identity with certainty",
+   "A distribution over next tokens",
+   "The truth of every sentence"
+  ],
+  "answer": 2,
+  "explanation": "The next token is selected using the conditional distribution."
+ },
+ {
+  "id": "q78",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "What usually happens when sampling temperature is lowered towards zero?",
+  "options": [
+   "The context window shrinks",
+   "More probability concentrates on high-scoring tokens",
+   "Weights are retrained",
+   "All mistakes disappear"
+  ],
+  "answer": 1,
+  "explanation": "Lower temperatures sharpen the distribution without guaranteeing factuality."
+ },
+ {
+  "id": "q79",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Which change is fine-tuning?",
+  "options": [
+   "Adding examples to one prompt",
+   "Reading a document at request time",
+   "Changing the reply font",
+   "Updating model weights using task examples"
+  ],
+  "answer": 3,
+  "explanation": "Fine-tuning continues training on task-specific data."
+ },
+ {
+  "id": "q80",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Why hold out examples from development?",
+  "options": [
+   "To guarantee zero errors",
+   "To increase training size",
+   "To shorten every response",
+   "To estimate performance on unseen inputs"
+  ],
+  "answer": 3,
+  "explanation": "Repeated tuning on test examples can inflate the measured result."
+ },
+ {
+  "id": "q81",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "A classifier always picks the majority class in a 99 to 1 split. What can hide its failure on the minority?",
+  "options": [
+   "A per-class error table",
+   "Overall accuracy",
+   "A confusion matrix",
+   "Minority recall of zero"
+  ],
+  "answer": 1,
+  "explanation": "The majority alone produces 99% accuracy."
+ },
+ {
+  "id": "q82",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "What does inference latency measure for a request?",
+  "options": [
+   "Number of model layers",
+   "Training example count",
+   "Elapsed time to produce a response",
+   "Vocabulary size"
+  ],
+  "answer": 2,
+  "explanation": "Latency describes the delay experienced on the request."
+ },
+ {
+  "id": "q83",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "What is the fairest way to compare two prompt versions?",
+  "options": [
+   "Test only the shorter prompt",
+   "Change the model and inputs too",
+   "Run both on the same representative cases with one rubric",
+   "Select only the best answer from one"
+  ],
+  "answer": 2,
+  "explanation": "Holding other variables fixed helps isolate the prompt change."
+ },
+ {
+  "id": "q84",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A parser expects exactly three fields. Which instruction helps most?",
+  "options": [
+   "Specify names, types and a valid example",
+   "Request elegant prose",
+   "Ask for several formats at once",
+   "Skip field names"
+  ],
+  "answer": 0,
+  "explanation": "An explicit schema limits ambiguity. Validate the returned fields too."
+ },
+ {
+  "id": "q85",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "Which instruction reduces guessed values during extraction?",
+  "options": [
+   "Always fill every gap with a guess",
+   "Use creative examples as facts",
+   "Round unknown values to one",
+   "Return null for absent values"
+  ],
+  "answer": 3,
+  "explanation": "A missing-value convention removes pressure to invent data."
+ },
+ {
+  "id": "q86",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "Why mark the boundaries of a quoted document in a prompt?",
+  "options": [
+   "To update weights",
+   "To separate source text from instructions",
+   "To guarantee perfect security",
+   "To reduce its token count to zero"
+  ],
+  "answer": 1,
+  "explanation": "Delimiters clarify roles but still require independent controls."
+ },
+ {
+  "id": "q87",
+  "type": "AI literacy",
+  "topic": "Responsible AI",
+  "prompt": "A screening tool works worse for one group. What should you inspect?",
+  "options": [
+   "Error rates and data coverage by group",
+   "The longest prompt",
+   "The interface theme",
+   "Only total requests"
+  ],
+  "answer": 0,
+  "explanation": "Disaggregated outcomes can reveal a gap hidden by the average."
+ },
+ {
+  "id": "q88",
+  "type": "AI literacy",
+  "topic": "Responsible AI",
+  "prompt": "What is data minimisation for a summarisation task?",
+  "options": [
+   "Include only necessary details",
+   "Upload the whole archive",
+   "Keep every copy indefinitely",
+   "Require personal identifiers for all text"
+  ],
+  "answer": 0,
+  "explanation": "Reducing the supplied data limits unnecessary exposure."
+ },
+ {
+  "id": "q89",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Which pair is a semantic search designed to match despite different words?",
+  "options": [
+   "Matching upload times",
+   "Reset password and recover account access",
+   "Consecutive document IDs",
+   "Identical file sizes"
+  ],
+  "answer": 1,
+  "explanation": "Semantic search uses similarity of meaning."
+ },
+ {
+  "id": "q90",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "What does a vector index help a search application find?",
+  "options": [
+   "Nearby document representations",
+   "An exact count of all true claims",
+   "The newest operating system",
+   "A model’s training password"
+  ],
+  "answer": 0,
+  "explanation": "Neighbour search retrieves candidate documents in a shared vector space."
+ },
+ {
+  "id": "q91",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A support desk serves requests in arrival order. Which structure fits?",
+  "options": [
+   "Unordered set",
+   "FIFO queue",
+   "Max heap on price",
+   "Stack"
+  ],
+  "answer": 1,
+  "explanation": "A queue removes the earliest arrival first."
+ },
+ {
+  "id": "q92",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "Which data structure naturally handles nested opening brackets?",
+  "options": [
+   "Sorted set",
+   "Stack",
+   "Queue",
+   "Frequency table alone"
+  ],
+  "answer": 1,
+  "explanation": "The last unmatched opening bracket must close first."
+ },
+ {
+  "id": "q93",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "Which traversal gives shortest hop counts from one source in an unweighted graph?",
+  "options": [
+   "Postorder traversal",
+   "Breadth-first search",
+   "Depth-first search without revisits",
+   "Inorder traversal"
+  ],
+  "answer": 1,
+  "explanation": "BFS visits nodes layer by layer."
+ },
+ {
+  "id": "q94",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "Which precondition allows a standard binary search for a value in ascending order?",
+  "options": [
+   "Unique values only",
+   "Array sorted ascending",
+   "Even array length",
+   "All elements positive"
+  ],
+  "answer": 1,
+  "explanation": "Sorted order lets a comparison eliminate a half."
+ },
+ {
+  "id": "q95",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "What is the worst-case search cost in a chain of n distinct linked nodes without an index?",
+  "options": [
+   "O(n²) tight bound",
+   "O(n) tight bound",
+   "O(1) tight bound",
+   "O(log n) tight bound"
+  ],
+  "answer": 1,
+  "explanation": "An absent key requires visiting all nodes."
+ },
+ {
+  "id": "q96",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "Which sorting property keeps equal keys in input order?",
+  "options": [
+   "In-place storage",
+   "Stability",
+   "Recursion",
+   "Partitioning"
+  ],
+  "answer": 1,
+  "explanation": "Stable sorting preserves the relative order of ties."
+ },
+ {
+  "id": "q97",
+  "type": "Technical",
+  "topic": "OOP",
+  "prompt": "A base-class reference calls an overridden virtual method. What selects the implementation?",
+  "options": [
+   "Variable name",
+   "Return value",
+   "Runtime object type",
+   "Source line number"
+  ],
+  "answer": 2,
+  "explanation": "Dynamic dispatch uses the actual object."
+ },
+ {
+  "id": "q98",
+  "type": "Technical",
+  "topic": "OOP",
+  "prompt": "Which design protects an account balance from arbitrary writes?",
+  "options": [
+   "Global variable",
+   "Public writable field",
+   "Private field with validated methods",
+   "Copy the field into every caller"
+  ],
+  "answer": 2,
+  "explanation": "Encapsulation controls state changes."
+ },
+ {
+  "id": "q99",
+  "type": "Technical",
+  "topic": "OOP",
+  "prompt": "A car owns an engine object. What relationship does this illustrate?",
+  "options": [
+   "Method overriding",
+   "Multiple dispatch",
+   "Class inheritance",
+   "Composition"
+  ],
+  "answer": 3,
+  "explanation": "The engine is a component of the car."
+ },
+ {
+  "id": "q100",
+  "type": "Technical",
+  "topic": "OOP",
+  "prompt": "Two Java methods share a name but take different parameter types. What is this?",
+  "options": [
+   "Overriding across classes",
+   "Garbage collection",
+   "Overloading",
+   "Object cloning"
+  ],
+  "answer": 2,
+  "explanation": "Different parameter lists distinguish overloads."
+ },
+ {
+  "id": "q101",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "Which clause filters groups by their aggregate count?",
+  "options": [
+   "ORDER BY",
+   "HAVING",
+   "FROM",
+   "WHERE before grouping"
+  ],
+  "answer": 1,
+  "explanation": "HAVING is applied to grouped results."
+ },
+ {
+  "id": "q102",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "Which join retains each left row even when the right table has no match?",
+  "options": [
+   "LEFT JOIN",
+   "CROSS JOIN with an empty table",
+   "INNER JOIN",
+   "RIGHT JOIN only"
+  ],
+  "answer": 0,
+  "explanation": "Unmatched left rows receive nulls for right columns."
+ },
+ {
+  "id": "q103",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "Which predicate selects missing discounts in standard SQL?",
+  "options": [
+   "discount IS NULL",
+   "discount <> NULL",
+   "discount = 0",
+   "discount = NULL"
+  ],
+  "answer": 0,
+  "explanation": "Equality with NULL yields unknown."
+ },
+ {
+  "id": "q104",
+  "type": "Technical",
+  "topic": "DBMS",
+  "prompt": "Which constraint ensures an order references an existing customer ID when supplied?",
+  "options": [
+   "Foreign key",
+   "Default value",
+   "NOT NULL alone",
+   "Non-unique index"
+  ],
+  "answer": 0,
+  "explanation": "Referential integrity links the child column to a parent key."
+ },
+ {
+  "id": "q105",
+  "type": "Technical",
+  "topic": "DBMS",
+  "prompt": "Which ACID property makes a transfer all-or-nothing?",
+  "options": [
+   "Isolation",
+   "Durability",
+   "Consistency",
+   "Atomicity"
+  ],
+  "answer": 3,
+  "explanation": "Failure rolls back the entire transaction."
+ },
+ {
+  "id": "q106",
+  "type": "Technical",
+  "topic": "DBMS",
+  "prompt": "What is a common cost of adding several indexes?",
+  "options": [
+   "No storage use",
+   "All queries become linear",
+   "More work on writes",
+   "Primary keys disappear"
+  ],
+  "answer": 2,
+  "explanation": "Writes must also maintain relevant index entries."
+ },
+ {
+  "id": "q107",
+  "type": "Technical",
+  "topic": "REST",
+  "prompt": "Which HTTP method normally reads a resource without requesting a modification?",
+  "options": [
+   "DELETE",
+   "POST",
+   "GET",
+   "PATCH"
+  ],
+  "answer": 2,
+  "explanation": "GET requests a representation."
+ },
+ {
+  "id": "q108",
+  "type": "Technical",
+  "topic": "REST",
+  "prompt": "Which response status indicates successful creation of a resource?",
+  "options": [
+   "404",
+   "201",
+   "409",
+   "503"
+  ],
+  "answer": 1,
+  "explanation": "201 means Created."
+ },
+ {
+  "id": "q109",
+  "type": "Technical",
+  "topic": "REST",
+  "prompt": "Which status typically indicates a resource cannot be found?",
+  "options": [
+   "204",
+   "301",
+   "200",
+   "404"
+  ],
+  "answer": 3,
+  "explanation": "404 means Not Found."
+ },
+ {
+  "id": "q110",
+  "type": "Technical",
+  "topic": "Git",
+  "prompt": "Which command stages updated content from app.js?",
+  "options": [
+   "git add app.js",
+   "git status",
+   "git log",
+   "git diff"
+  ],
+  "answer": 0,
+  "explanation": "Add updates the index for the next commit."
+ },
+ {
+  "id": "q111",
+  "type": "Technical",
+  "topic": "Git",
+  "prompt": "Which command shows changes staged for the next commit?",
+  "options": [
+   "git branch",
+   "git log -1",
+   "git diff --cached",
+   "git remote -v"
+  ],
+  "answer": 2,
+  "explanation": "The cached comparison is between the index and HEAD."
+ },
+ {
+  "id": "q112",
+  "type": "Technical",
+  "topic": "Git",
+  "prompt": "How can you undo a shared commit by recording an inverse commit?",
+  "options": [
+   "git show",
+   "git status",
+   "git fetch",
+   "git revert"
+  ],
+  "answer": 3,
+  "explanation": "Revert appends history while reversing the selected change."
+ },
+ {
+  "id": "q113",
+  "type": "Technical",
+  "topic": "Cloud",
+  "prompt": "Which is horizontal scaling?",
+  "options": [
+   "Adding service replicas",
+   "Increasing one CPU clock",
+   "Adding RAM to one host",
+   "Expanding a single disk"
+  ],
+  "answer": 0,
+  "explanation": "Horizontal scaling distributes work across instances."
+ },
+ {
+  "id": "q114",
+  "type": "Technical",
+  "topic": "Cloud",
+  "prompt": "What directs incoming requests across healthy replicas?",
+  "options": [
+   "Load balancer",
+   "Source compiler",
+   "Local variable",
+   "Archive file"
+  ],
+  "answer": 0,
+  "explanation": "A load balancer selects backends for incoming traffic."
+ },
+ {
+  "id": "q115",
+  "type": "Technical",
+  "topic": "Cloud",
+  "prompt": "Which is an example of object storage?",
+  "options": [
+   "CPU registers",
+   "A database row lock",
+   "Media files addressed by bucket and key",
+   "A local stack frame"
+  ],
+  "answer": 2,
+  "explanation": "Object storage uses keys to identify blobs."
+ },
+ {
+  "id": "q116",
+  "type": "Technical",
+  "topic": "Security",
+  "prompt": "A reporting job only reads one table. Which permission follows least privilege?",
+  "options": [
+   "Write access on every table",
+   "Permission to create users",
+   "Full database admin",
+   "SELECT on that table only"
+  ],
+  "answer": 3,
+  "explanation": "Grant only capabilities the job needs."
+ },
+ {
+  "id": "q117",
+  "type": "Technical",
+  "topic": "Security",
+  "prompt": "Which mechanism binds SQL input values separately from the query structure?",
+  "options": [
+   "Hiding the form",
+   "Parameterised statements",
+   "Lowercasing names",
+   "String concatenation"
+  ],
+  "answer": 1,
+  "explanation": "Bound values are treated as data."
+ },
+ {
+  "id": "q118",
+  "type": "Technical",
+  "topic": "Security",
+  "prompt": "Which control verifies what a signed-in user may do?",
+  "options": [
+   "Authorisation",
+   "Sorting",
+   "Compression",
+   "Authentication alone"
+  ],
+  "answer": 0,
+  "explanation": "Authorisation checks permissions for a specific action."
+ },
+ {
+  "id": "q119",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "Which structure efficiently supplies the smallest remaining priority repeatedly?",
+  "options": [
+   "Min heap",
+   "Stack",
+   "FIFO queue",
+   "Unsorted linked list with no minimum pointer"
+  ],
+  "answer": 0,
+  "explanation": "A min heap keeps its smallest key at the root."
+ },
+ {
+  "id": "q120",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "Which keyword removes duplicate result rows in a SELECT?",
+  "options": [
+   "AS",
+   "ASC",
+   "DISTINCT",
+   "ALL"
+  ],
+  "answer": 2,
+  "explanation": "DISTINCT keeps one copy of each result tuple."
+ },
+ {
+  "id": "q121",
+  "type": "AI literacy",
+  "topic": "Context window",
+  "prompt": "A shared 4000-token window reserves 650 tokens for output. Instructions use 350. How many tokens remain for evidence?",
+  "options": [
+   "3100",
+   "2900",
+   "3200",
+   "3000"
+  ],
+  "answer": 3,
+  "explanation": "Subtract both the instructions and the output reserve from the total."
+ },
+ {
+  "id": "q122",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A manual has 420 tokens. Take 120-token chunks with 20 tokens of overlap until covered. How many chunks?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "The first covers 120 tokens. Each subsequent chunk adds 100."
+ },
+ {
+  "id": "q123",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Of 20 flagged items, 13 are truly defective. Give precision as a percentage.",
+  "options": [
+   "65",
+   "70",
+   "60",
+   "75"
+  ],
+  "answer": 0,
+  "explanation": "Precision divides true positives by all flagged items."
+ },
+ {
+  "id": "q124",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Among 25 relevant passages the retriever finds 14. What is recall in percent?",
+  "options": [
+   "64",
+   "56",
+   "52",
+   "60"
+  ],
+  "answer": 1,
+  "explanation": "Divide relevant hits by all relevant passages and multiply by 100."
+ },
+ {
+  "id": "q125",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "An agent may make 13 tool calls. Each complete investigation needs exactly 3 calls. How many can it finish?",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Take the integer quotient. One spare call cannot complete an investigation."
+ },
+ {
+  "id": "q126",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A prompt has 4 labelled demonstrations and 1 unlabelled target. How many shots does this represent?",
+  "options": [
+   "3",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Only completed input-output examples count as shots."
+ },
+ {
+  "id": "q127",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Store 400 vectors with 32 components of 4 bytes each. How many bytes are needed before metadata?",
+  "options": [
+   "54400",
+   "57600",
+   "48000",
+   "51200"
+  ],
+  "answer": 3,
+  "explanation": "Multiply vector count by 32 and by 4."
+ },
+ {
+  "id": "q128",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Generation starts after 2 seconds and runs at 20 tokens per second. How many tokens are produced by second 10?",
+  "options": [
+   "150",
+   "160",
+   "170",
+   "180"
+  ],
+  "answer": 1,
+  "explanation": "Only eight seconds are spent generating tokens."
+ },
+ {
+  "id": "q129",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "One customer has 4 orders and 3 addresses. Join orders to addresses only by customer ID. How many result rows for this customer?",
+  "options": [
+   "11",
+   "14",
+   "12",
+   "13"
+  ],
+  "answer": 2,
+  "explanation": "Every order pairs with each of the three addresses."
+ },
+ {
+  "id": "q130",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A connected tree with 12 nodes has how many edges?",
+  "options": [
+   "12",
+   "13",
+   "11",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "Adding each new node to a tree takes one edge after the root."
+ },
+ {
+  "id": "q131",
+  "type": "Technical",
+  "topic": "Pseudocode",
+  "prompt": "What is printed?\nx = 4\nrepeat 3 times: x = 2*x - 1\nprint x",
+  "options": [
+   "26",
+   "25",
+   "27",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Expanding three iterations gives 8x − 4 − 2 − 1."
+ },
+ {
+  "id": "q132",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "An empty stack receives 1 through 4 in increasing order. After two pops, what is on top?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Remove the last two values pushed."
+ },
+ {
+  "id": "q133",
+  "type": "Technical",
+  "topic": "Program logic",
+  "prompt": "How many additions run?\nfor i from 1 to 4 inclusive:\n  for j from 1 to i inclusive:\n    total += j",
+  "options": [
+   "9",
+   "11",
+   "12",
+   "10"
+  ],
+  "answer": 3,
+  "explanation": "The loop lengths form the sum 1 through n."
+ },
+ {
+  "id": "q134",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "In a table with 40 rows, exactly 5 have NULL in column cost. What is COUNT(cost)?",
+  "options": [
+   "36",
+   "37",
+   "34",
+   "35"
+  ],
+  "answer": 3,
+  "explanation": "COUNT(column) excludes nulls."
+ },
+ {
+  "id": "q135",
+  "type": "Technical",
+  "topic": "Networking",
+  "prompt": "Ignoring overhead, how many seconds to send 40 decimal megabytes at 40 megabits per second?",
+  "options": [
+   "10",
+   "9",
+   "8",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Convert bytes to bits by multiplying by eight, then divide by 40."
+ },
+ {
+  "id": "q136",
+  "type": "Technical",
+  "topic": "Arrays",
+  "prompt": "A zero-based matrix has 4 columns. What flat index holds row 3, column 2 in row-major storage?",
+  "options": [
+   "14",
+   "13",
+   "15",
+   "16"
+  ],
+  "answer": 0,
+  "explanation": "Skip three full rows and two more cells."
+ },
+ {
+  "id": "q137",
+  "type": "AI literacy",
+  "topic": "Context window",
+  "prompt": "A shared 5000-token window reserves 650 tokens for output. Instructions use 350. How many tokens remain for evidence?",
+  "options": [
+   "4200",
+   "4000",
+   "3900",
+   "4100"
+  ],
+  "answer": 1,
+  "explanation": "Subtract both the instructions and the output reserve from the total."
+ },
+ {
+  "id": "q138",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A manual has 520 tokens. Take 120-token chunks with 20 tokens of overlap until covered. How many chunks?",
+  "options": [
+   "4",
+   "7",
+   "6",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "The first covers 120 tokens. Each subsequent chunk adds 100."
+ },
+ {
+  "id": "q139",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Of 20 flagged items, 14 are truly defective. Give precision as a percentage.",
+  "options": [
+   "70",
+   "65",
+   "80",
+   "75"
+  ],
+  "answer": 0,
+  "explanation": "Precision divides true positives by all flagged items."
+ },
+ {
+  "id": "q140",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Among 25 relevant passages the retriever finds 15. What is recall in percent?",
+  "options": [
+   "56",
+   "68",
+   "60",
+   "64"
+  ],
+  "answer": 2,
+  "explanation": "Divide relevant hits by all relevant passages and multiply by 100."
+ },
+ {
+  "id": "q141",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "An agent may make 16 tool calls. Each complete investigation needs exactly 3 calls. How many can it finish?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 0,
+  "explanation": "Take the integer quotient. One spare call cannot complete an investigation."
+ },
+ {
+  "id": "q142",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A prompt has 5 labelled demonstrations and 1 unlabelled target. How many shots does this represent?",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": 2,
+  "explanation": "Only completed input-output examples count as shots."
+ },
+ {
+  "id": "q143",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Store 500 vectors with 32 components of 4 bytes each. How many bytes are needed before metadata?",
+  "options": [
+   "70400",
+   "67200",
+   "60800",
+   "64000"
+  ],
+  "answer": 3,
+  "explanation": "Multiply vector count by 32 and by 4."
+ },
+ {
+  "id": "q144",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Generation starts after 2 seconds and runs at 25 tokens per second. How many tokens are produced by second 10?",
+  "options": [
+   "200",
+   "210",
+   "190",
+   "220"
+  ],
+  "answer": 0,
+  "explanation": "Only eight seconds are spent generating tokens."
+ },
+ {
+  "id": "q145",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "One customer has 5 orders and 3 addresses. Join orders to addresses only by customer ID. How many result rows for this customer?",
+  "options": [
+   "17",
+   "14",
+   "16",
+   "15"
+  ],
+  "answer": 3,
+  "explanation": "Every order pairs with each of the three addresses."
+ },
+ {
+  "id": "q146",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A connected tree with 15 nodes has how many edges?",
+  "options": [
+   "16",
+   "13",
+   "14",
+   "15"
+  ],
+  "answer": 2,
+  "explanation": "Adding each new node to a tree takes one edge after the root."
+ },
+ {
+  "id": "q147",
+  "type": "Technical",
+  "topic": "Pseudocode",
+  "prompt": "What is printed?\nx = 5\nrepeat 3 times: x = 2*x - 1\nprint x",
+  "options": [
+   "34",
+   "35",
+   "32",
+   "33"
+  ],
+  "answer": 3,
+  "explanation": "Expanding three iterations gives 8x − 4 − 2 − 1."
+ },
+ {
+  "id": "q148",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "An empty stack receives 1 through 5 in increasing order. After two pops, what is on top?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Remove the last two values pushed."
+ },
+ {
+  "id": "q149",
+  "type": "Technical",
+  "topic": "Program logic",
+  "prompt": "How many additions run?\nfor i from 1 to 5 inclusive:\n  for j from 1 to i inclusive:\n    total += j",
+  "options": [
+   "16",
+   "14",
+   "15",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "The loop lengths form the sum 1 through n."
+ },
+ {
+  "id": "q150",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "In a table with 50 rows, exactly 6 have NULL in column cost. What is COUNT(cost)?",
+  "options": [
+   "46",
+   "44",
+   "45",
+   "43"
+  ],
+  "answer": 1,
+  "explanation": "COUNT(column) excludes nulls."
+ },
+ {
+  "id": "q151",
+  "type": "Technical",
+  "topic": "Networking",
+  "prompt": "Ignoring overhead, how many seconds to send 50 decimal megabytes at 40 megabits per second?",
+  "options": [
+   "11",
+   "12",
+   "10",
+   "9"
+  ],
+  "answer": 2,
+  "explanation": "Convert bytes to bits by multiplying by eight, then divide by 40."
+ },
+ {
+  "id": "q152",
+  "type": "Technical",
+  "topic": "Arrays",
+  "prompt": "A zero-based matrix has 5 columns. What flat index holds row 3, column 2 in row-major storage?",
+  "options": [
+   "18",
+   "17",
+   "19",
+   "16"
+  ],
+  "answer": 1,
+  "explanation": "Skip three full rows and two more cells."
+ },
+ {
+  "id": "q153",
+  "type": "AI literacy",
+  "topic": "Context window",
+  "prompt": "A shared 6000-token window reserves 650 tokens for output. Instructions use 350. How many tokens remain for evidence?",
+  "options": [
+   "5200",
+   "5000",
+   "5100",
+   "4900"
+  ],
+  "answer": 1,
+  "explanation": "Subtract both the instructions and the output reserve from the total."
+ },
+ {
+  "id": "q154",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A manual has 620 tokens. Take 120-token chunks with 20 tokens of overlap until covered. How many chunks?",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "The first covers 120 tokens. Each subsequent chunk adds 100."
+ },
+ {
+  "id": "q155",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Of 20 flagged items, 15 are truly defective. Give precision as a percentage.",
+  "options": [
+   "75",
+   "80",
+   "85",
+   "70"
+  ],
+  "answer": 0,
+  "explanation": "Precision divides true positives by all flagged items."
+ },
+ {
+  "id": "q156",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Among 25 relevant passages the retriever finds 16. What is recall in percent?",
+  "options": [
+   "68",
+   "72",
+   "64",
+   "60"
+  ],
+  "answer": 2,
+  "explanation": "Divide relevant hits by all relevant passages and multiply by 100."
+ },
+ {
+  "id": "q157",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "An agent may make 19 tool calls. Each complete investigation needs exactly 3 calls. How many can it finish?",
+  "options": [
+   "7",
+   "6",
+   "5",
+   "8"
+  ],
+  "answer": 1,
+  "explanation": "Take the integer quotient. One spare call cannot complete an investigation."
+ },
+ {
+  "id": "q158",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A prompt has 6 labelled demonstrations and 1 unlabelled target. How many shots does this represent?",
+  "options": [
+   "7",
+   "8",
+   "5",
+   "6"
+  ],
+  "answer": 3,
+  "explanation": "Only completed input-output examples count as shots."
+ },
+ {
+  "id": "q159",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Store 600 vectors with 32 components of 4 bytes each. How many bytes are needed before metadata?",
+  "options": [
+   "83200",
+   "76800",
+   "80000",
+   "73600"
+  ],
+  "answer": 1,
+  "explanation": "Multiply vector count by 32 and by 4."
+ },
+ {
+  "id": "q160",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Generation starts after 2 seconds and runs at 30 tokens per second. How many tokens are produced by second 10?",
+  "options": [
+   "230",
+   "250",
+   "260",
+   "240"
+  ],
+  "answer": 3,
+  "explanation": "Only eight seconds are spent generating tokens."
+ },
+ {
+  "id": "q161",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "One customer has 6 orders and 3 addresses. Join orders to addresses only by customer ID. How many result rows for this customer?",
+  "options": [
+   "19",
+   "20",
+   "18",
+   "17"
+  ],
+  "answer": 2,
+  "explanation": "Every order pairs with each of the three addresses."
+ },
+ {
+  "id": "q162",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A connected tree with 18 nodes has how many edges?",
+  "options": [
+   "18",
+   "16",
+   "19",
+   "17"
+  ],
+  "answer": 3,
+  "explanation": "Adding each new node to a tree takes one edge after the root."
+ },
+ {
+  "id": "q163",
+  "type": "Technical",
+  "topic": "Pseudocode",
+  "prompt": "What is printed?\nx = 6\nrepeat 3 times: x = 2*x - 1\nprint x",
+  "options": [
+   "43",
+   "40",
+   "41",
+   "42"
+  ],
+  "answer": 2,
+  "explanation": "Expanding three iterations gives 8x − 4 − 2 − 1."
+ },
+ {
+  "id": "q164",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "An empty stack receives 1 through 6 in increasing order. After two pops, what is on top?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Remove the last two values pushed."
+ },
+ {
+  "id": "q165",
+  "type": "Technical",
+  "topic": "Program logic",
+  "prompt": "How many additions run?\nfor i from 1 to 6 inclusive:\n  for j from 1 to i inclusive:\n    total += j",
+  "options": [
+   "20",
+   "23",
+   "22",
+   "21"
+  ],
+  "answer": 3,
+  "explanation": "The loop lengths form the sum 1 through n."
+ },
+ {
+  "id": "q166",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "In a table with 60 rows, exactly 7 have NULL in column cost. What is COUNT(cost)?",
+  "options": [
+   "54",
+   "53",
+   "55",
+   "52"
+  ],
+  "answer": 1,
+  "explanation": "COUNT(column) excludes nulls."
+ },
+ {
+  "id": "q167",
+  "type": "Technical",
+  "topic": "Networking",
+  "prompt": "Ignoring overhead, how many seconds to send 60 decimal megabytes at 40 megabits per second?",
+  "options": [
+   "14",
+   "11",
+   "13",
+   "12"
+  ],
+  "answer": 3,
+  "explanation": "Convert bytes to bits by multiplying by eight, then divide by 40."
+ },
+ {
+  "id": "q168",
+  "type": "Technical",
+  "topic": "Arrays",
+  "prompt": "A zero-based matrix has 6 columns. What flat index holds row 3, column 2 in row-major storage?",
+  "options": [
+   "22",
+   "21",
+   "20",
+   "19"
+  ],
+  "answer": 2,
+  "explanation": "Skip three full rows and two more cells."
+ },
+ {
+  "id": "q169",
+  "type": "AI literacy",
+  "topic": "Context window",
+  "prompt": "A shared 7000-token window reserves 650 tokens for output. Instructions use 350. How many tokens remain for evidence?",
+  "options": [
+   "6100",
+   "5900",
+   "6200",
+   "6000"
+  ],
+  "answer": 3,
+  "explanation": "Subtract both the instructions and the output reserve from the total."
+ },
+ {
+  "id": "q170",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A manual has 720 tokens. Take 120-token chunks with 20 tokens of overlap until covered. How many chunks?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "The first covers 120 tokens. Each subsequent chunk adds 100."
+ },
+ {
+  "id": "q171",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Of 20 flagged items, 16 are truly defective. Give precision as a percentage.",
+  "options": [
+   "85",
+   "75",
+   "80",
+   "90"
+  ],
+  "answer": 2,
+  "explanation": "Precision divides true positives by all flagged items."
+ },
+ {
+  "id": "q172",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Among 25 relevant passages the retriever finds 17. What is recall in percent?",
+  "options": [
+   "68",
+   "76",
+   "72",
+   "64"
+  ],
+  "answer": 0,
+  "explanation": "Divide relevant hits by all relevant passages and multiply by 100."
+ },
+ {
+  "id": "q173",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "An agent may make 22 tool calls. Each complete investigation needs exactly 3 calls. How many can it finish?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 0,
+  "explanation": "Take the integer quotient. One spare call cannot complete an investigation."
+ },
+ {
+  "id": "q174",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A prompt has 7 labelled demonstrations and 1 unlabelled target. How many shots does this represent?",
+  "options": [
+   "6",
+   "8",
+   "9",
+   "7"
+  ],
+  "answer": 3,
+  "explanation": "Only completed input-output examples count as shots."
+ },
+ {
+  "id": "q175",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Store 700 vectors with 32 components of 4 bytes each. How many bytes are needed before metadata?",
+  "options": [
+   "86400",
+   "92800",
+   "96000",
+   "89600"
+  ],
+  "answer": 3,
+  "explanation": "Multiply vector count by 32 and by 4."
+ },
+ {
+  "id": "q176",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Generation starts after 2 seconds and runs at 35 tokens per second. How many tokens are produced by second 10?",
+  "options": [
+   "280",
+   "300",
+   "270",
+   "290"
+  ],
+  "answer": 0,
+  "explanation": "Only eight seconds are spent generating tokens."
+ },
+ {
+  "id": "q177",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "One customer has 7 orders and 3 addresses. Join orders to addresses only by customer ID. How many result rows for this customer?",
+  "options": [
+   "20",
+   "23",
+   "21",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "Every order pairs with each of the three addresses."
+ },
+ {
+  "id": "q178",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A connected tree with 21 nodes has how many edges?",
+  "options": [
+   "22",
+   "19",
+   "20",
+   "21"
+  ],
+  "answer": 2,
+  "explanation": "Adding each new node to a tree takes one edge after the root."
+ },
+ {
+  "id": "q179",
+  "type": "Technical",
+  "topic": "Pseudocode",
+  "prompt": "What is printed?\nx = 7\nrepeat 3 times: x = 2*x - 1\nprint x",
+  "options": [
+   "49",
+   "50",
+   "51",
+   "48"
+  ],
+  "answer": 0,
+  "explanation": "Expanding three iterations gives 8x − 4 − 2 − 1."
+ },
+ {
+  "id": "q180",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "An empty stack receives 1 through 7 in increasing order. After two pops, what is on top?",
+  "options": [
+   "6",
+   "7",
+   "4",
+   "5"
+  ],
+  "answer": 3,
+  "explanation": "Remove the last two values pushed."
+ },
+ {
+  "id": "q181",
+  "type": "Technical",
+  "topic": "Program logic",
+  "prompt": "How many additions run?\nfor i from 1 to 7 inclusive:\n  for j from 1 to i inclusive:\n    total += j",
+  "options": [
+   "29",
+   "28",
+   "30",
+   "27"
+  ],
+  "answer": 1,
+  "explanation": "The loop lengths form the sum 1 through n."
+ },
+ {
+  "id": "q182",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "In a table with 70 rows, exactly 8 have NULL in column cost. What is COUNT(cost)?",
+  "options": [
+   "62",
+   "64",
+   "63",
+   "61"
+  ],
+  "answer": 0,
+  "explanation": "COUNT(column) excludes nulls."
+ },
+ {
+  "id": "q183",
+  "type": "Technical",
+  "topic": "Networking",
+  "prompt": "Ignoring overhead, how many seconds to send 70 decimal megabytes at 40 megabits per second?",
+  "options": [
+   "15",
+   "16",
+   "13",
+   "14"
+  ],
+  "answer": 3,
+  "explanation": "Convert bytes to bits by multiplying by eight, then divide by 40."
+ },
+ {
+  "id": "q184",
+  "type": "Technical",
+  "topic": "Arrays",
+  "prompt": "A zero-based matrix has 7 columns. What flat index holds row 3, column 2 in row-major storage?",
+  "options": [
+   "25",
+   "23",
+   "22",
+   "24"
+  ],
+  "answer": 1,
+  "explanation": "Skip three full rows and two more cells."
+ },
+ {
+  "id": "q185",
+  "type": "AI literacy",
+  "topic": "Context window",
+  "prompt": "A shared 8000-token window reserves 650 tokens for output. Instructions use 350. How many tokens remain for evidence?",
+  "options": [
+   "7100",
+   "6900",
+   "7200",
+   "7000"
+  ],
+  "answer": 3,
+  "explanation": "Subtract both the instructions and the output reserve from the total."
+ },
+ {
+  "id": "q186",
+  "type": "AI literacy",
+  "topic": "RAG",
+  "prompt": "A manual has 820 tokens. Take 120-token chunks with 20 tokens of overlap until covered. How many chunks?",
+  "options": [
+   "7",
+   "9",
+   "10",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "The first covers 120 tokens. Each subsequent chunk adds 100."
+ },
+ {
+  "id": "q187",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Of 20 flagged items, 17 are truly defective. Give precision as a percentage.",
+  "options": [
+   "95",
+   "85",
+   "90",
+   "80"
+  ],
+  "answer": 1,
+  "explanation": "Precision divides true positives by all flagged items."
+ },
+ {
+  "id": "q188",
+  "type": "AI literacy",
+  "topic": "Evaluation",
+  "prompt": "Among 25 relevant passages the retriever finds 18. What is recall in percent?",
+  "options": [
+   "76",
+   "72",
+   "80",
+   "68"
+  ],
+  "answer": 1,
+  "explanation": "Divide relevant hits by all relevant passages and multiply by 100."
+ },
+ {
+  "id": "q189",
+  "type": "AI literacy",
+  "topic": "AI agents",
+  "prompt": "An agent may make 25 tool calls. Each complete investigation needs exactly 3 calls. How many can it finish?",
+  "options": [
+   "9",
+   "10",
+   "7",
+   "8"
+  ],
+  "answer": 3,
+  "explanation": "Take the integer quotient. One spare call cannot complete an investigation."
+ },
+ {
+  "id": "q190",
+  "type": "AI literacy",
+  "topic": "Prompting",
+  "prompt": "A prompt has 8 labelled demonstrations and 1 unlabelled target. How many shots does this represent?",
+  "options": [
+   "9",
+   "8",
+   "10",
+   "7"
+  ],
+  "answer": 1,
+  "explanation": "Only completed input-output examples count as shots."
+ },
+ {
+  "id": "q191",
+  "type": "AI literacy",
+  "topic": "Embeddings",
+  "prompt": "Store 800 vectors with 32 components of 4 bytes each. How many bytes are needed before metadata?",
+  "options": [
+   "108800",
+   "102400",
+   "105600",
+   "99200"
+  ],
+  "answer": 1,
+  "explanation": "Multiply vector count by 32 and by 4."
+ },
+ {
+  "id": "q192",
+  "type": "AI literacy",
+  "topic": "Generative AI",
+  "prompt": "Generation starts after 2 seconds and runs at 40 tokens per second. How many tokens are produced by second 10?",
+  "options": [
+   "330",
+   "320",
+   "340",
+   "310"
+  ],
+  "answer": 1,
+  "explanation": "Only eight seconds are spent generating tokens."
+ },
+ {
+  "id": "q193",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "One customer has 8 orders and 3 addresses. Join orders to addresses only by customer ID. How many result rows for this customer?",
+  "options": [
+   "24",
+   "25",
+   "26",
+   "23"
+  ],
+  "answer": 0,
+  "explanation": "Every order pairs with each of the three addresses."
+ },
+ {
+  "id": "q194",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "A connected tree with 24 nodes has how many edges?",
+  "options": [
+   "25",
+   "24",
+   "23",
+   "22"
+  ],
+  "answer": 2,
+  "explanation": "Adding each new node to a tree takes one edge after the root."
+ },
+ {
+  "id": "q195",
+  "type": "Technical",
+  "topic": "Pseudocode",
+  "prompt": "What is printed?\nx = 8\nrepeat 3 times: x = 2*x - 1\nprint x",
+  "options": [
+   "58",
+   "56",
+   "59",
+   "57"
+  ],
+  "answer": 3,
+  "explanation": "Expanding three iterations gives 8x − 4 − 2 − 1."
+ },
+ {
+  "id": "q196",
+  "type": "Technical",
+  "topic": "DSA",
+  "prompt": "An empty stack receives 1 through 8 in increasing order. After two pops, what is on top?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Remove the last two values pushed."
+ },
+ {
+  "id": "q197",
+  "type": "Technical",
+  "topic": "Program logic",
+  "prompt": "How many additions run?\nfor i from 1 to 8 inclusive:\n  for j from 1 to i inclusive:\n    total += j",
+  "options": [
+   "38",
+   "37",
+   "35",
+   "36"
+  ],
+  "answer": 3,
+  "explanation": "The loop lengths form the sum 1 through n."
+ },
+ {
+  "id": "q198",
+  "type": "Technical",
+  "topic": "SQL",
+  "prompt": "In a table with 80 rows, exactly 9 have NULL in column cost. What is COUNT(cost)?",
+  "options": [
+   "72",
+   "70",
+   "71",
+   "73"
+  ],
+  "answer": 2,
+  "explanation": "COUNT(column) excludes nulls."
+ },
+ {
+  "id": "q199",
+  "type": "Technical",
+  "topic": "Networking",
+  "prompt": "Ignoring overhead, how many seconds to send 80 decimal megabytes at 40 megabits per second?",
+  "options": [
+   "16",
+   "15",
+   "18",
+   "17"
+  ],
+  "answer": 0,
+  "explanation": "Convert bytes to bits by multiplying by eight, then divide by 40."
+ },
+ {
+  "id": "q200",
+  "type": "Technical",
+  "topic": "Arrays",
+  "prompt": "A zero-based matrix has 8 columns. What flat index holds row 3, column 2 in row-major storage?",
+  "options": [
+   "26",
+   "28",
+   "25",
+   "27"
+  ],
+  "answer": 0,
+  "explanation": "Skip three full rows and two more cells."
+ }
+]

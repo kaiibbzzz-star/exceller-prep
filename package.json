@@ -1,0 +1,12 @@
+{
+  "name": "exceller-prep",
+  "private": true,
+  "workspaces": [
+    "debugging/*",
+    "features/*"
+  ],
+  "scripts": {
+    "test:react": "npm run test --workspaces --if-present",
+    "start": "node practice/server.mjs"
+  }
+}

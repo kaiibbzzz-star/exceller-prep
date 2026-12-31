@@ -1,0 +1,3119 @@
+{
+ "boards": [
+  [
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     22,
+     1,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     31,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     8,
+     1,
+     2
+    ],
+    [
+     18,
+     6,
+     3
+    ],
+    [
+     26,
+     1,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     31,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     19,
+     6,
+     3
+    ],
+    [
+     0,
+     6,
+     3
+    ],
+    [
+     18,
+     6,
+     2
+    ],
+    [
+     11,
+     6,
+     3
+    ],
+    [
+     7,
+     1,
+     3
+    ],
+    [
+     26,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     7,
+     1,
+     2
+    ],
+    [
+     23,
+     6,
+     2
+    ],
+    [
+     10,
+     1,
+     2
+    ],
+    [
+     12,
+     6,
+     2
+    ],
+    [
+     16,
+     6,
+     3
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     25,
+     6,
+     2
+    ],
+    [
+     3,
+     6,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     23,
+     6,
+     2
+    ],
+    [
+     12,
+     6,
+     2
+    ],
+    [
+     21,
+     1,
+     2
+    ],
+    [
+     19,
+     6,
+     2
+    ],
+    [
+     20,
+     6,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     11,
+     6,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     24,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     11,
+     6,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     3
+    ],
+    [
+     12,
+     6,
+     3
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     26,
+     6,
+     2
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     3
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     22,
+     6,
+     3
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     3,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     28,
+     6,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     15,
+     6,
+     2
+    ],
+    [
+     20,
+     6,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     31,
+     1,
+     3
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     22,
+     6,
+     3
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     10,
+     1,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     3,
+     6,
+     2
+    ],
+    [
+     14,
+     6,
+     2
+    ],
+    [
+     19,
+     6,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     20,
+     6,
+     2
+    ],
+    [
+     11,
+     6,
+     3
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     21,
+     6,
+     2
+    ],
+    [
+     28,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     16,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     3
+    ],
+    [
+     14,
+     6,
+     3
+    ],
+    [
+     16,
+     6,
+     3
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     7,
+     1,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     27,
+     6,
+     2
+    ],
+    [
+     25,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     26,
+     1,
+     2
+    ],
+    [
+     33,
+     1,
+     3
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     7,
+     1,
+     2
+    ],
+    [
+     19,
+     6,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     6,
+     6,
+     2
+    ],
+    [
+     16,
+     6,
+     3
+    ],
+    [
+     0,
+     1,
+     3
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     26,
+     6,
+     2
+    ],
+    [
+     22,
+     6,
+     2
+    ],
+    [
+     8,
+     6,
+     2
+    ],
+    [
+     15,
+     6,
+     2
+    ],
+    [
+     17,
+     6,
+     3
+    ],
+    [
+     18,
+     6,
+     3
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     3
+    ],
+    [
+     3,
+     1,
+     3
+    ],
+    [
+     19,
+     6,
+     3
+    ],
+    [
+     18,
+     6,
+     2
+    ],
+    [
+     17,
+     6,
+     3
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     33,
+     1,
+     3
+    ],
+    [
+     15,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     12,
+     6,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     7,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     10,
+     1,
+     2
+    ],
+    [
+     19,
+     6,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     32,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     8,
+     6,
+     2
+    ],
+    [
+     18,
+     6,
+     3
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     21,
+     6,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     3
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     18,
+     6,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     3,
+     6,
+     2
+    ],
+    [
+     21,
+     1,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     16,
+     6,
+     3
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     8,
+     6,
+     3
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     11,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     4,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     1,
+     1,
+     2
+    ],
+    [
+     26,
+     1,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     28,
+     6,
+     2
+    ],
+    [
+     30,
+     1,
+     3
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     10,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     3
+    ],
+    [
+     20,
+     6,
+     3
+    ],
+    [
+     12,
+     6,
+     2
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     19,
+     6,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ],
+    [
+     22,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     15,
+     6,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     3
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     32,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     3
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     11,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     21,
+     1,
+     2
+    ],
+    [
+     25,
+     1,
+     3
+    ],
+    [
+     11,
+     6,
+     2
+    ],
+    [
+     31,
+     1,
+     3
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     7,
+     1,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     14,
+     6,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     3
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     26,
+     1,
+     2
+    ],
+    [
+     10,
+     1,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     21,
+     1,
+     2
+    ],
+    [
+     8,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     2
+    ],
+    [
+     2,
+     6,
+     3
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ],
+    [
+     22,
+     1,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     15,
+     6,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     11,
+     6,
+     3
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     4,
+     6,
+     3
+    ],
+    [
+     32,
+     1,
+     3
+    ],
+    [
+     8,
+     1,
+     2
+    ],
+    [
+     13,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     4,
+     6,
+     3
+    ],
+    [
+     23,
+     6,
+     3
+    ],
+    [
+     31,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     19,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     21,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     9,
+     1,
+     2
+    ],
+    [
+     31,
+     1,
+     2
+    ],
+    [
+     8,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     3
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     25,
+     1,
+     3
+    ],
+    [
+     5,
+     6,
+     3
+    ],
+    [
+     6,
+     1,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     30,
+     1,
+     3
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     22,
+     1,
+     2
+    ],
+    [
+     2,
+     1,
+     2
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     8,
+     6,
+     2
+    ],
+    [
+     10,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     9,
+     6,
+     2
+    ],
+    [
+     4,
+     6,
+     3
+    ],
+    [
+     17,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     2,
+     6,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     12,
+     6,
+     2
+    ],
+    [
+     19,
+     6,
+     3
+    ],
+    [
+     28,
+     1,
+     2
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     21,
+     6,
+     2
+    ],
+    [
+     10,
+     6,
+     3
+    ],
+    [
+     1,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     24,
+     1,
+     2
+    ],
+    [
+     27,
+     1,
+     3
+    ],
+    [
+     3,
+     1,
+     2
+    ],
+    [
+     11,
+     6,
+     3
+    ],
+    [
+     8,
+     1,
+     2
+    ],
+    [
+     14,
+     6,
+     2
+    ],
+    [
+     10,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     25,
+     1,
+     2
+    ],
+    [
+     28,
+     6,
+     2
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     14,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ]
+   ]
+  ],
+  [
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     0,
+     6,
+     3
+    ],
+    [
+     25,
+     6,
+     2
+    ],
+    [
+     4,
+     6,
+     3
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ],
+    [
+     21,
+     6,
+     2
+    ],
+    [
+     1,
+     1,
+     3
+    ],
+    [
+     5,
+     6,
+     2
+    ],
+    [
+     22,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     14,
+     1,
+     2
+    ],
+    [
+     20,
+     1,
+     3
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     10,
+     6,
+     2
+    ],
+    [
+     6,
+     1,
+     2
+    ],
+    [
+     17,
+     6,
+     3
+    ],
+    [
+     26,
+     6,
+     2
+    ],
+    [
+     34,
+     1,
+     2
+    ],
+    [
+     8,
+     1,
+     2
+    ],
+    [
+     27,
+     6,
+     2
+    ],
+    [
+     12,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     27,
+     1,
+     2
+    ],
+    [
+     23,
+     6,
+     3
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     4,
+     6,
+     2
+    ],
+    [
+     1,
+     6,
+     2
+    ],
+    [
+     33,
+     1,
+     2
+    ],
+    [
+     25,
+     6,
+     2
+    ],
+    [
+     20,
+     1,
+     2
+    ],
+    [
+     26,
+     6,
+     2
+    ]
+   ],
+   [
+    [
+     13,
+     1,
+     2
+    ],
+    [
+     21,
+     1,
+     3
+    ],
+    [
+     10,
+     6,
+     2
+    ],
+    [
+     3,
+     6,
+     3
+    ],
+    [
+     25,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     24,
+     6,
+     2
+    ],
+    [
+     28,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     12,
+     1,
+     2
+    ],
+    [
+     29,
+     6,
+     2
+    ],
+    [
+     16,
+     6,
+     2
+    ],
+    [
+     18,
+     1,
+     2
+    ],
+    [
+     25,
+     6,
+     2
+    ],
+    [
+     0,
+     6,
+     2
+    ],
+    [
+     26,
+     1,
+     3
+    ],
+    [
+     2,
+     6,
+     3
+    ],
+    [
+     9,
+     6,
+     2
+    ]
+   ]
+  ]
+ ],
+ "logic": [
+  {
+   "id": "l0",
+   "type": "Logical reasoning",
+   "topic": "Series",
+   "prompt": "Gaps grow by 2. Complete 3, 6, 11, 18, …",
+   "options": [
+    "26",
+    "28",
+    "29",
+    "27"
+   ],
+   "answer": 3,
+   "explanation": "The next gap is 9."
+  },
+  {
+   "id": "l1",
+   "type": "Logical reasoning",
+   "topic": "Ordering",
+   "prompt": "Four jobs run in sequence. C follows A immediately. B runs last and D precedes A. Which job runs third?",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ],
+   "answer": 1,
+   "explanation": "The only order is D, A, C, B."
+  },
+  {
+   "id": "l2",
+   "type": "Logical reasoning",
+   "topic": "Direction",
+   "prompt": "Walk 3 blocks north, 6 east and 5 south. How many blocks must you walk west to regain the original longitude?",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Only the eastward segment affects longitude."
+  },
+  {
+   "id": "l3",
+   "type": "Logical reasoning",
+   "topic": "Coding rules",
+   "prompt": "Each letter moves 3 positions forward in the alphabet. How does BAD change?",
+   "options": [
+    "GFI",
+    "FEH",
+    "DCF",
+    "EDG"
+   ],
+   "answer": 3,
+   "explanation": "Shift every letter independently by the given amount."
+  },
+  {
+   "id": "l4",
+   "type": "Logical reasoning",
+   "topic": "Sets",
+   "prompt": "In a group of 30, 15 like tea, 18 like coffee and 6 like both. How many like neither?",
+   "options": [
+    "5",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "Subtract the overlap once when counting the union, then subtract the union from the group."
+  },
+  {
+   "id": "l5",
+   "type": "Logical reasoning",
+   "topic": "Deduction",
+   "prompt": "All A items are B items. No B items are C items. Some A items exist. What must follow?",
+   "options": [
+    "Some A items are C items",
+    "No A items are C items",
+    "No B items exist",
+    "All B items are A items"
+   ],
+   "answer": 1,
+   "explanation": "The entire A set lies inside B, which excludes C."
+  },
+  {
+   "id": "l6",
+   "type": "Logical reasoning",
+   "topic": "Calendars",
+   "prompt": "Today is Monday. Which day is it 23 days later?",
+   "options": [
+    "Thursday",
+    "Wednesday",
+    "Tuesday",
+    "Monday"
+   ],
+   "answer": 1,
+   "explanation": "Ignore whole weeks and advance 2 days."
+  },
+  {
+   "id": "l7",
+   "type": "Logical reasoning",
+   "topic": "Rankings",
+   "prompt": "A runner is 3th from the front and 7th from the back. How many runners are there with no ties?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "Add both ranks and subtract one because the same runner appears in each."
+  },
+  {
+   "id": "l8",
+   "type": "Logical reasoning",
+   "topic": "Arrangements",
+   "prompt": "3 distinct flags are available. How many two-flag signals can be made without repeating a flag if order matters?",
+   "options": [
+    "8",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "Choose any first flag, then any remaining flag."
+  },
+  {
+   "id": "l9",
+   "type": "Logical reasoning",
+   "topic": "Patterns",
+   "prompt": "A machine doubles the previous value and adds 1. What comes after 3, 7, 15?",
+   "options": [
+    "32",
+    "33",
+    "30",
+    "31"
+   ],
+   "answer": 3,
+   "explanation": "Double the last number and add the fixed increment."
+  },
+  {
+   "id": "l10",
+   "type": "Logical reasoning",
+   "topic": "Series",
+   "prompt": "An alternating pattern adds 4 then doubles. What follows 3, 7, 14, 18, 36?",
+   "options": [
+    "40",
+    "72",
+    "44",
+    "38"
+   ],
+   "answer": 0,
+   "explanation": "The last step doubled 18. The next step adds four."
+  },
+  {
+   "id": "l11",
+   "type": "Logical reasoning",
+   "topic": "Ordering",
+   "prompt": "Four jobs run in sequence. G follows E immediately. F runs last and H precedes E. Which job runs third?",
+   "options": [
+    "F",
+    "G",
+    "H",
+    "E"
+   ],
+   "answer": 1,
+   "explanation": "The only order is H, E, G, F."
+  },
+  {
+   "id": "l12",
+   "type": "Logical reasoning",
+   "topic": "Directions",
+   "prompt": "You face west, turn right, turn 180 degrees, then turn left. Which way are you facing?",
+   "options": [
+    "North",
+    "South",
+    "East",
+    "West"
+   ],
+   "answer": 2,
+   "explanation": "West becomes north, then south, then east."
+  },
+  {
+   "id": "l13",
+   "type": "Logical reasoning",
+   "topic": "Coding rules",
+   "prompt": "Each letter moves 4 positions forward in the alphabet. How does BAD change?",
+   "options": [
+    "EDG",
+    "HGJ",
+    "FEH",
+    "GFI"
+   ],
+   "answer": 2,
+   "explanation": "Shift every letter independently by the given amount."
+  },
+  {
+   "id": "l14",
+   "type": "Logical reasoning",
+   "topic": "Deduction",
+   "prompt": "Some poets code. All coders read. Which conclusion is certain?",
+   "options": [
+    "No poets read",
+    "All readers code",
+    "All poets code",
+    "Some poets read"
+   ],
+   "answer": 3,
+   "explanation": "The poets who code must be readers."
+  },
+  {
+   "id": "l15",
+   "type": "Logical reasoning",
+   "topic": "Deduction",
+   "prompt": "All E items are F items. No F items are G items. Some E items exist. What must follow?",
+   "options": [
+    "No E items are G items",
+    "No F items exist",
+    "All F items are E items",
+    "Some E items are G items"
+   ],
+   "answer": 0,
+   "explanation": "The entire E set lies inside F, which excludes G."
+  },
+  {
+   "id": "l16",
+   "type": "Logical reasoning",
+   "topic": "Scheduling",
+   "prompt": "A lab runs every six days and a clinic every eight days. They meet today. When is the next meeting?",
+   "options": [
+    "24 days",
+    "12 days",
+    "14 days",
+    "48 days"
+   ],
+   "answer": 0,
+   "explanation": "The least positive common multiple of six and eight is 24."
+  },
+  {
+   "id": "l17",
+   "type": "Logical reasoning",
+   "topic": "Rankings",
+   "prompt": "A runner is 4th from the front and 8th from the back. How many runners are there with no ties?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Add both ranks and subtract one because the same runner appears in each."
+  },
+  {
+   "id": "l18",
+   "type": "Logical reasoning",
+   "topic": "Counting",
+   "prompt": "Four friends each shake hands with each other once. How many handshakes occur?",
+   "options": [
+    "4",
+    "12",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Four people each have three partners. Divide by two for double counting."
+  },
+  {
+   "id": "l19",
+   "type": "Logical reasoning",
+   "topic": "Patterns",
+   "prompt": "A machine doubles the previous value and adds 2. What comes after 4, 10, 22?",
+   "options": [
+    "48",
+    "46",
+    "45",
+    "47"
+   ],
+   "answer": 1,
+   "explanation": "Double the last number and add the fixed increment."
+  },
+  {
+   "id": "l20",
+   "type": "Logical reasoning",
+   "topic": "Series",
+   "prompt": "Gaps grow by 2. Complete 5, 10, 17, 26, …",
+   "options": [
+    "36",
+    "38",
+    "37",
+    "39"
+   ],
+   "answer": 2,
+   "explanation": "The next gap is 11."
+  },
+  {
+   "id": "l21",
+   "type": "Logical reasoning",
+   "topic": "Ordering",
+   "prompt": "A shelf holds a red book immediately left of a blue book. A white book is to the right of blue. With just these three, which is in the middle?",
+   "options": [
+    "Red",
+    "White",
+    "Blue",
+    "Cannot tell"
+   ],
+   "answer": 2,
+   "explanation": "Only red, blue, white satisfies both rules."
+  },
+  {
+   "id": "l22",
+   "type": "Logical reasoning",
+   "topic": "Direction",
+   "prompt": "Walk 5 blocks north, 10 east and 7 south. How many blocks must you walk west to regain the original longitude?",
+   "options": [
+    "11",
+    "9",
+    "12",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "Only the eastward segment affects longitude."
+  },
+  {
+   "id": "l23",
+   "type": "Logical reasoning",
+   "topic": "Analogy",
+   "prompt": "A thermometer measures temperature. Which instrument measures air pressure?",
+   "options": [
+    "Ruler",
+    "Barometer",
+    "Clock",
+    "Compass"
+   ],
+   "answer": 1,
+   "explanation": "A barometer reads atmospheric pressure."
+  },
+  {
+   "id": "l24",
+   "type": "Logical reasoning",
+   "topic": "Sets",
+   "prompt": "In a group of 50, 25 like tea, 30 like coffee and 10 like both. How many like neither?",
+   "options": [
+    "6",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Subtract the overlap once when counting the union, then subtract the union from the group."
+  },
+  {
+   "id": "l25",
+   "type": "Logical reasoning",
+   "topic": "Logic",
+   "prompt": "A release requires approval. The build was released. Which must be true under this rule?",
+   "options": [
+    "No tests were run",
+    "It had approval",
+    "It passed every test",
+    "There was a delay"
+   ],
+   "answer": 1,
+   "explanation": "Approval is necessary for release. Nothing is said about tests or timing."
+  },
+  {
+   "id": "l26",
+   "type": "Logical reasoning",
+   "topic": "Calendars",
+   "prompt": "Today is Monday. Which day is it 39 days later?",
+   "options": [
+    "Tuesday",
+    "Monday",
+    "Friday",
+    "Saturday"
+   ],
+   "answer": 2,
+   "explanation": "Ignore whole weeks and advance 4 days."
+  },
+  {
+   "id": "l27",
+   "type": "Logical reasoning",
+   "topic": "Rankings",
+   "prompt": "In a race with no ties you pass the runner in second place. What is your rank immediately after passing them?",
+   "options": [
+    "Third",
+    "Second",
+    "First",
+    "Fourth"
+   ],
+   "answer": 1,
+   "explanation": "You take the runner’s former position. The leader is still ahead."
+  },
+  {
+   "id": "l28",
+   "type": "Logical reasoning",
+   "topic": "Arrangements",
+   "prompt": "5 distinct flags are available. How many two-flag signals can be made without repeating a flag if order matters?",
+   "options": [
+    "20",
+    "22",
+    "21",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "Choose any first flag, then any remaining flag."
+  },
+  {
+   "id": "l29",
+   "type": "Logical reasoning",
+   "topic": "Patterns",
+   "prompt": "Letters advance by increasing steps of 2, 3, 4 and so on. What follows A, C, F, J, O?",
+   "options": [
+    "T",
+    "U",
+    "W",
+    "V"
+   ],
+   "answer": 1,
+   "explanation": "Advance six positions from O."
+  },
+  {
+   "id": "l30",
+   "type": "Logical reasoning",
+   "topic": "Series",
+   "prompt": "Each term is the sum of its two predecessors. Complete 2, 5, 7, 12, 19, …",
+   "options": [
+    "30",
+    "33",
+    "31",
+    "26"
+   ],
+   "answer": 2,
+   "explanation": "Add 12 and 19."
+  },
+  {
+   "id": "l31",
+   "type": "Logical reasoning",
+   "topic": "Ordering",
+   "prompt": "Four jobs run in sequence. R follows P immediately. Q runs last and S precedes P. Which job runs third?",
+   "options": [
+    "S",
+    "R",
+    "Q",
+    "P"
+   ],
+   "answer": 1,
+   "explanation": "The only order is S, P, R, Q."
+  },
+  {
+   "id": "l32",
+   "type": "Logical reasoning",
+   "topic": "Direction",
+   "prompt": "A courier moves 6 km east and 8 km north. Find the straight-line distance from the start.",
+   "options": [
+    "14 km",
+    "10 km",
+    "12 km",
+    "2 km"
+   ],
+   "answer": 1,
+   "explanation": "The legs form a right triangle. The square root of 36 plus 64 is ten."
+  },
+  {
+   "id": "l33",
+   "type": "Logical reasoning",
+   "topic": "Coding rules",
+   "prompt": "Each letter moves 6 positions forward in the alphabet. How does BAD change?",
+   "options": [
+    "JIL",
+    "HGJ",
+    "IHK",
+    "GFI"
+   ],
+   "answer": 1,
+   "explanation": "Shift every letter independently by the given amount."
+  },
+  {
+   "id": "l34",
+   "type": "Logical reasoning",
+   "topic": "Sets",
+   "prompt": "In a club of 18 people, 14 sing and 11 dance. What is the smallest possible number doing both?",
+   "options": [
+    "11",
+    "3",
+    "0",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Even if all 18 participate, the 25 memberships overlap at least seven times."
+  },
+  {
+   "id": "l35",
+   "type": "Logical reasoning",
+   "topic": "Deduction",
+   "prompt": "All P items are Q items. No Q items are R items. Some P items exist. What must follow?",
+   "options": [
+    "Some P items are R items",
+    "All Q items are P items",
+    "No Q items exist",
+    "No P items are R items"
+   ],
+   "answer": 3,
+   "explanation": "The entire P set lies inside Q, which excludes R."
+  },
+  {
+   "id": "l36",
+   "type": "Logical reasoning",
+   "topic": "Calendars",
+   "prompt": "A meeting starts at 23:35 Friday and lasts 95 minutes. When does it end?",
+   "options": [
+    "01:00 Saturday",
+    "01:10 Saturday",
+    "00:50 Saturday",
+    "00:10 Saturday"
+   ],
+   "answer": 1,
+   "explanation": "It takes 25 minutes to reach midnight. Another 70 minutes remain."
+  },
+  {
+   "id": "l37",
+   "type": "Logical reasoning",
+   "topic": "Rankings",
+   "prompt": "A runner is 6th from the front and 10th from the back. How many runners are there with no ties?",
+   "options": [
+    "16",
+    "15",
+    "14",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "Add both ranks and subtract one because the same runner appears in each."
+  },
+  {
+   "id": "l38",
+   "type": "Logical reasoning",
+   "topic": "Arrangements",
+   "prompt": "Five runners line up. Two specific runners must stand next to each other. How many different lines are possible?",
+   "options": [
+    "120",
+    "48",
+    "96",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "Treat the pair as a unit, giving four factorial orders, then double for the internal order."
+  },
+  {
+   "id": "l39",
+   "type": "Logical reasoning",
+   "topic": "Patterns",
+   "prompt": "A machine doubles the previous value and adds 4. What comes after 6, 16, 36?",
+   "options": [
+    "78",
+    "76",
+    "75",
+    "77"
+   ],
+   "answer": 1,
+   "explanation": "Double the last number and add the fixed increment."
+  },
+  {
+   "id": "l40",
+   "type": "Logical reasoning",
+   "topic": "Series",
+   "prompt": "Gaps grow by 2. Complete 7, 14, 23, 34, …",
+   "options": [
+    "48",
+    "49",
+    "47",
+    "46"
+   ],
+   "answer": 2,
+   "explanation": "The next gap is 13."
+  },
+  {
+   "id": "l41",
+   "type": "Logical reasoning",
+   "topic": "Scheduling",
+   "prompt": "P and Q may run in parallel for 6 and 9 minutes. R needs both completed and takes 5 minutes. What is the earliest finish from a simultaneous start?",
+   "options": [
+    "11 minutes",
+    "20 minutes",
+    "14 minutes",
+    "9 minutes"
+   ],
+   "answer": 2,
+   "explanation": "R waits for the longer branch and adds five minutes."
+  },
+  {
+   "id": "l42",
+   "type": "Logical reasoning",
+   "topic": "Direction",
+   "prompt": "Walk 7 blocks north, 14 east and 9 south. How many blocks must you walk west to regain the original longitude?",
+   "options": [
+    "13",
+    "15",
+    "14",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "Only the eastward segment affects longitude."
+  },
+  {
+   "id": "l43",
+   "type": "Logical reasoning",
+   "topic": "Coding rules",
+   "prompt": "In a language, “li ko” means red door, “ko tu” means door opens, and “tu vi” means opens slowly. Which word means red?",
+   "options": [
+    "tu",
+    "ko",
+    "li",
+    "vi"
+   ],
+   "answer": 2,
+   "explanation": "The shared word ko means door. The other word in the first pair means red."
+  },
+  {
+   "id": "l44",
+   "type": "Logical reasoning",
+   "topic": "Sets",
+   "prompt": "In a group of 70, 35 like tea, 42 like coffee and 14 like both. How many like neither?",
+   "options": [
+    "7",
+    "9",
+    "8",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "Subtract the overlap once when counting the union, then subtract the union from the group."
+  },
+  {
+   "id": "l45",
+   "type": "Logical reasoning",
+   "topic": "Deduction",
+   "prompt": "Exactly one of A, B and C is active. If A is inactive then B is active. B is inactive. Which is active?",
+   "options": [
+    "A",
+    "C",
+    "B",
+    "Cannot tell"
+   ],
+   "answer": 0,
+   "explanation": "If A were inactive, B would have to be active, contradicting the observation."
+  },
+  {
+   "id": "l46",
+   "type": "Logical reasoning",
+   "topic": "Calendars",
+   "prompt": "Today is Monday. Which day is it 55 days later?",
+   "options": [
+    "Tuesday",
+    "Sunday",
+    "Monday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "explanation": "Ignore whole weeks and advance 6 days."
+  },
+  {
+   "id": "l47",
+   "type": "Logical reasoning",
+   "topic": "Rankings",
+   "prompt": "Nine values are strictly increasing. The smallest and largest are discarded. What original rank is the new median, counting from the smallest?",
+   "options": [
+    "6",
+    "7",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "The remaining seven occupy ranks 2 through 8. The middle is original rank five."
+  },
+  {
+   "id": "l48",
+   "type": "Logical reasoning",
+   "topic": "Arrangements",
+   "prompt": "7 distinct flags are available. How many two-flag signals can be made without repeating a flag if order matters?",
+   "options": [
+    "43",
+    "44",
+    "41",
+    "42"
+   ],
+   "answer": 3,
+   "explanation": "Choose any first flag, then any remaining flag."
+  },
+  {
+   "id": "l49",
+   "type": "Logical reasoning",
+   "topic": "Patterns",
+   "prompt": "In each row the last entry equals the square of the first plus the second. Complete (2, 3, 7), (4, 1, 17), (5, 4, ?).",
+   "options": [
+    "41",
+    "45",
+    "29",
+    "24"
+   ],
+   "answer": 2,
+   "explanation": "Five squared plus four is 29."
+  }
+ ],
+ "behaviour": [
+  {
+   "type": "Behavioural practice",
+   "topic": "Teamwork",
+   "prompt": "I ask for a second opinion before committing.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Recall how your choice affected another person."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Teamwork",
+   "prompt": "I offer to pair on unfamiliar work.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Recall how your choice affected another person."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Teamwork",
+   "prompt": "I invite quieter teammates into discussions.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Recall how your choice affected another person."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Teamwork",
+   "prompt": "I prefer to resolve differences in person.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Recall how your choice affected another person."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Teamwork",
+   "prompt": "I look for a shared goal when priorities conflict.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Recall how your choice affected another person."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Planning",
+   "prompt": "I reserve time for unexpected issues.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Think about when your usual approach helped or delayed delivery."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Planning",
+   "prompt": "I write down a plan before starting.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Think about when your usual approach helped or delayed delivery."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Planning",
+   "prompt": "I tackle the hardest task early.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Think about when your usual approach helped or delayed delivery."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Planning",
+   "prompt": "I split large goals into daily tasks.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Think about when your usual approach helped or delayed delivery."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Planning",
+   "prompt": "I revisit estimates after learning something new.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Think about when your usual approach helped or delayed delivery."
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Learning",
+   "prompt": "I experiment before reading a full tutorial.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Which learning situation influenced this habit?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Learning",
+   "prompt": "I ask for feedback after a presentation.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Which learning situation influenced this habit?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Learning",
+   "prompt": "I keep notes on mistakes.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Which learning situation influenced this habit?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Learning",
+   "prompt": "I volunteer for unfamiliar tasks.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Which learning situation influenced this habit?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Learning",
+   "prompt": "I explain a concept to check my understanding.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "Which learning situation influenced this habit?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Communication",
+   "prompt": "I share partial progress early.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "How did your audience respond last time?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Communication",
+   "prompt": "I explain trade-offs in plain language.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "How did your audience respond last time?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Communication",
+   "prompt": "I ask others to restate key decisions.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "How did your audience respond last time?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Communication",
+   "prompt": "I summarise meetings in writing.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "How did your audience respond last time?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Communication",
+   "prompt": "I raise a risk as soon as I notice it.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "How did your audience respond last time?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Adaptability",
+   "prompt": "I switch tasks easily after an interruption.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "What changed in your last project and how did you respond?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Adaptability",
+   "prompt": "I try a different tool when progress slows.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "What changed in your last project and how did you respond?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Adaptability",
+   "prompt": "I adjust my plans when feedback changes.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "What changed in your last project and how did you respond?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Adaptability",
+   "prompt": "I enjoy working with changing requirements.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "What changed in your last project and how did you respond?"
+  },
+  {
+   "type": "Behavioural practice",
+   "topic": "Adaptability",
+   "prompt": "I ask which priorities can wait when a new task arrives.",
+   "options": [
+    "Rarely",
+    "Sometimes",
+    "Often",
+    "Almost always"
+   ],
+   "explanation": "What changed in your last project and how did you respond?"
+  }
+ ]
+}

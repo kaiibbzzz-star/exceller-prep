@@ -1,0 +1,73 @@
+{
+  "task": "task03",
+  "title": "Email addresses",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Contact asha.rao@example.com or billing@shop.in for help.",
+      "expected": "asha.rao@example.com\nbilling@shop.in"
+    },
+    {
+      "id": "s2",
+      "input": "CC: Ravi@Example.ORG; ravi@example.org (same person).",
+      "expected": "ravi@example.org"
+    },
+    {
+      "id": "s3",
+      "input": "No email here.",
+      "expected": "NONE"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Send it to support@acme.com, not to no-reply@acme.com.",
+      "expected": "support@acme.com\nno-reply@acme.com"
+    },
+    {
+      "id": "h2",
+      "input": "Do not send to test@test.com. Real address: MEERA@Company.co.in.",
+      "expected": "test@test.com\nmeera@company.co.in"
+    },
+    {
+      "id": "h3",
+      "input": "Files for admin@files.org and ADMIN@files.org.",
+      "expected": "admin@files.org"
+    },
+    {
+      "id": "h4",
+      "input": "Reach us: hello@cafe.in\nOrders: orders@cafe.in",
+      "expected": "hello@cafe.in\norders@cafe.in"
+    },
+    {
+      "id": "h5",
+      "input": "No one wrote back.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h6",
+      "input": "Mail john@doe.com or jane.doe+work@doe.com today.",
+      "expected": "john@doe.com\njane.doe+work@doe.com"
+    },
+    {
+      "id": "h7",
+      "input": "Visit the website www.example.com for the form.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h8",
+      "input": "From: HR@Place.io To: hr@place.io; careers@place.io",
+      "expected": "hr@place.io\ncareers@place.io"
+    },
+    {
+      "id": "h9",
+      "input": "Ping me at first_last@my-school.net.",
+      "expected": "first_last@my-school.net"
+    },
+    {
+      "id": "h10",
+      "input": "Group: devs@team.dev and Devs@Team.Dev.",
+      "expected": "devs@team.dev"
+    }
+  ]
+}

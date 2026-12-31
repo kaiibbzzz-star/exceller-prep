@@ -1,0 +1,73 @@
+{
+  "task": "task05",
+  "title": "Skills list",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Skills: React, Node.js, and SQL.",
+      "expected": "react, node.js, sql"
+    },
+    {
+      "id": "s2",
+      "input": "I work with Python and python for data tasks.",
+      "expected": "python"
+    },
+    {
+      "id": "s3",
+      "input": "Knows HTML, CSS and JavaScript.",
+      "expected": "html, css, javascript"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Built projects with Java, Spring Boot and MySQL.",
+      "expected": "java, spring boot, mysql"
+    },
+    {
+      "id": "h2",
+      "input": "Tech stack: Node.js, Express, MongoDB, React.",
+      "expected": "node.js, express, mongodb, react"
+    },
+    {
+      "id": "h3",
+      "input": "Used Docker and AWS for deployment. Docker again for local tests.",
+      "expected": "docker, aws"
+    },
+    {
+      "id": "h4",
+      "input": "I know SQL, sql, and Python.",
+      "expected": "sql, python"
+    },
+    {
+      "id": "h5",
+      "input": "Team player with good communication.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h6",
+      "input": "Tools: Git, GitHub, VS Code.",
+      "expected": "git, github, vs code"
+    },
+    {
+      "id": "h7",
+      "input": "Skills include TypeScript, JavaScript and Tailwind CSS.",
+      "expected": "typescript, javascript, tailwind css"
+    },
+    {
+      "id": "h8",
+      "input": "Backend: REST APIs, GraphQL, Redis.",
+      "expected": "rest apis, graphql, redis"
+    },
+    {
+      "id": "h9",
+      "input": "Experience with Linux and AWS; also learning Linux administration.",
+      "expected": "linux, aws"
+    },
+    {
+      "id": "h10",
+      "input": "Interests: chess, cricket and music.",
+      "expected": "NONE"
+    }
+  ]
+}

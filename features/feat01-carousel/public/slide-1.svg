@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <rect width="800" height="420" fill="#1f6f8b" />
+  <circle cx="640" cy="90" r="44" fill="#ffd166" />
+  <path d="M0 330 L200 170 L360 310 L520 200 L800 340 L800 420 L0 420 Z" fill="#124e63" />
+  <text x="400" y="120" font-family="Arial, sans-serif" font-size="40" fill="#ffffff" text-anchor="middle">Mountain lake</text>
+</svg>

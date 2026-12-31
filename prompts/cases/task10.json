@@ -1,0 +1,73 @@
+{
+  "task": "task10",
+  "title": "Support ticket priority and category",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "I was charged twice for my subscription. Please refund the extra payment.",
+      "expected": "PRIORITY: HIGH\nCATEGORY: BILLING"
+    },
+    {
+      "id": "s2",
+      "input": "The app crashes every time I open the reports page.",
+      "expected": "PRIORITY: MEDIUM\nCATEGORY: TECHNICAL"
+    },
+    {
+      "id": "s3",
+      "input": "Our website is down for all users. We see data loss in orders.",
+      "expected": "PRIORITY: URGENT\nCATEGORY: TECHNICAL"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "I cannot log in. The password reset link is not working.",
+      "expected": "PRIORITY: HIGH\nCATEGORY: ACCOUNT"
+    },
+    {
+      "id": "h2",
+      "input": "Can you add a dark mode option? I would love that.",
+      "expected": "PRIORITY: LOW\nCATEGORY: OTHER"
+    },
+    {
+      "id": "h3",
+      "input": "How much is the annual plan? Just checking the prices.",
+      "expected": "PRIORITY: LOW\nCATEGORY: BILLING"
+    },
+    {
+      "id": "h4",
+      "input": "The dashboard is slow but it works if I refresh the page.",
+      "expected": "PRIORITY: MEDIUM\nCATEGORY: TECHNICAL"
+    },
+    {
+      "id": "h5",
+      "input": "My account is locked after 5 failed attempts and I cannot work today.",
+      "expected": "PRIORITY: HIGH\nCATEGORY: ACCOUNT"
+    },
+    {
+      "id": "h6",
+      "input": "Invoice INV-203 shows the wrong GST amount.",
+      "expected": "PRIORITY: MEDIUM\nCATEGORY: BILLING"
+    },
+    {
+      "id": "h7",
+      "input": "Our payment gateway is down and no customer can pay right now.",
+      "expected": "PRIORITY: URGENT\nCATEGORY: BILLING"
+    },
+    {
+      "id": "h8",
+      "input": "I want to cancel my subscription and need a refund for this month.",
+      "expected": "PRIORITY: MEDIUM\nCATEGORY: BILLING"
+    },
+    {
+      "id": "h9",
+      "input": "The export button gives error 500 every time. I cannot work at all without it.",
+      "expected": "PRIORITY: HIGH\nCATEGORY: TECHNICAL"
+    },
+    {
+      "id": "h10",
+      "input": "Thanks for the quick help yesterday. Great service!",
+      "expected": "PRIORITY: LOW\nCATEGORY: OTHER"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "speaking",
+  "title": "English — speaking prompts",
+  "prompts": [
+    {"id": "spk-01", "seconds": 60, "prompt": "Introduce yourself. Say your name, your course, and one thing you enjoy building.", "tip": "Use three short sentences. Speak slowly. Do not read from a script."},
+    {"id": "spk-02", "seconds": 90, "prompt": "Describe a project you built. Say what problem it solves, what you used, and what you learned.", "tip": "Use this order: problem, solution, tools, lesson."},
+    {"id": "spk-03", "seconds": 60, "prompt": "Explain why you chose computer science or engineering.", "tip": "Give one real reason and one example from your life."},
+    {"id": "spk-04", "seconds": 90, "prompt": "Tell me about a time you solved a difficult problem. What was the problem, what did you try, and what was the result?", "tip": "Use the STAR order: Situation, Task, Action, Result."},
+    {"id": "spk-05", "seconds": 90, "prompt": "Explain what an API is to a person who does not work in technology.", "tip": "Use a simple example, like a waiter taking your order to a kitchen."},
+    {"id": "spk-06", "seconds": 60, "prompt": "Describe one recent change in AI. Say what it is and give your opinion about it.", "tip": "Say the fact first, then your view, then one reason."},
+    {"id": "spk-07", "seconds": 60, "prompt": "What is one strength and one weakness you have? What are you doing to improve the weakness?", "tip": "Pick a real weakness and name one concrete action."},
+    {"id": "spk-08", "seconds": 90, "prompt": "Describe a time you worked in a team and someone did not finish their part. What did you do?", "tip": "Be calm. Show that you talked to the person first and told the team lead when needed."},
+    {"id": "spk-09", "seconds": 60, "prompt": "Where do you see yourself in three years?", "tip": "Connect your goal to the role you are applying for."},
+    {"id": "spk-10", "seconds": 60, "prompt": "Why should we select you for this role?", "tip": "Give two skills and one example for each. Keep it under 60 seconds."}
+  ]
+}

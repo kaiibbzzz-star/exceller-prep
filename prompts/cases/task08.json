@@ -1,0 +1,73 @@
+{
+  "task": "task08",
+  "title": "Action items with owners",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Asha will send the report by Friday. Ravi will call the client on Monday.",
+      "expected": "- asha: send the report by Friday\n- ravi: call the client on Monday"
+    },
+    {
+      "id": "s2",
+      "input": "Action items:\n- Meera to fix the login bug\n- Karthik to update the docs",
+      "expected": "- meera: fix the login bug\n- karthik: update the docs"
+    },
+    {
+      "id": "s3",
+      "input": "No action items from this call.",
+      "expected": "NONE"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Priya will prepare the slides. Arjun will book the hall.",
+      "expected": "- priya: prepare the slides\n- arjun: book the hall"
+    },
+    {
+      "id": "h2",
+      "input": "- Divya to review the pull request\n- Sameer to deploy the build",
+      "expected": "- divya: review the pull request\n- sameer: deploy the build"
+    },
+    {
+      "id": "h3",
+      "input": "Next steps:\n1. Nisha will email the invoice.\n2. Rohit will check the inventory.",
+      "expected": "- nisha: email the invoice\n- rohit: check the inventory"
+    },
+    {
+      "id": "h4",
+      "input": "We will discuss this again next week.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h5",
+      "input": "Fatima will update the budget by Thursday.",
+      "expected": "- fatima: update the budget by Thursday"
+    },
+    {
+      "id": "h6",
+      "input": "Tasks: Amit — test the payment page; Neha — write the release notes.",
+      "expected": "- amit: test the payment page\n- neha: write the release notes"
+    },
+    {
+      "id": "h7",
+      "input": "I will call you tomorrow.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h8",
+      "input": "Vikram will send the invite. Vikram will book the meeting room.",
+      "expected": "- vikram: send the invite\n- vikram: book the meeting room"
+    },
+    {
+      "id": "h9",
+      "input": "Sonia to finish the design. Rahul to meet the vendor.",
+      "expected": "- sonia: finish the design\n- rahul: meet the vendor"
+    },
+    {
+      "id": "h10",
+      "input": "The team will celebrate on Friday.",
+      "expected": "NONE"
+    }
+  ]
+}

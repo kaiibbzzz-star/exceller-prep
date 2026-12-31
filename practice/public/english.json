@@ -1,0 +1,2137 @@
+[
+ [
+  {
+   "title": "Conclusions",
+   "skill": "Reading",
+   "instruction": "Choose only what the statements establish.",
+   "questions": [
+    {
+     "prompt": "Only registered visitors may enter the studio. Isha entered under this rule. Which conclusion follows?",
+     "options": [
+      "Isha owns the studio",
+      "Isha registered",
+      "Nobody else registered",
+      "All visitors entered"
+     ],
+     "answer": 1,
+     "explanation": "Registration is necessary for entry.",
+     "topic": "Verbal inference",
+     "id": "en-0-0-0"
+    },
+    {
+     "prompt": "The help desk closes at noon on Sundays. Today is Sunday and it is 2 pm. Which conclusion follows?",
+     "options": [
+      "It is Saturday",
+      "The desk has closed for the day",
+      "The desk stayed open all day",
+      "The desk opens at 3 pm"
+     ],
+     "answer": 1,
+     "explanation": "Two o’clock is after noon.",
+     "topic": "Verbal inference",
+     "id": "en-0-0-1"
+    }
+   ]
+  },
+  {
+   "title": "Passage 1",
+   "skill": "Reading",
+   "instruction": "The campus repair desk",
+   "text": "Every Wednesday, volunteers help students repair small appliances in the engineering lab. Last term, more than half the visitors arrived without a replacement part. Volunteers could diagnose the problem, but the students had to return another week. This term, visitors can upload a photograph of the fault two days in advance. A volunteer checks which parts are in stock and sends a list of anything the visitor should bring. The desk still accepts walk-ins, although booked visitors take priority.",
+   "questions": [
+    {
+     "prompt": "Why did many students need a second visit?",
+     "options": [
+      "Repairs were expensive",
+      "They lacked a part",
+      "The lab closed early",
+      "They had no photographs"
+     ],
+     "answer": 1,
+     "explanation": "The volunteers could identify the fault but needed a replacement part.",
+     "topic": "Reading comprehension",
+     "id": "en-0-1-0"
+    },
+    {
+     "prompt": "When should a visitor upload a photograph for a Wednesday appointment?",
+     "options": [
+      "Sunday",
+      "Wednesday",
+      "Tuesday",
+      "Monday"
+     ],
+     "answer": 3,
+     "explanation": "Two days before Wednesday is Monday.",
+     "topic": "Reading comprehension",
+     "id": "en-0-1-1"
+    },
+    {
+     "prompt": "What does “diagnose” mean here?",
+     "options": [
+      "Offer a refund",
+      "Replace a part",
+      "Identify the cause",
+      "Order a spare"
+     ],
+     "answer": 2,
+     "explanation": "The fault is identified before a repair is possible.",
+     "topic": "Reading comprehension",
+     "id": "en-0-1-2"
+    },
+    {
+     "prompt": "Who is served first under the new arrangement?",
+     "options": [
+      "People with bookings",
+      "The volunteers",
+      "Anyone bringing tools",
+      "Final-year students"
+     ],
+     "answer": 0,
+     "explanation": "The last sentence gives booked visitors priority.",
+     "topic": "Reading comprehension",
+     "id": "en-0-1-3"
+    },
+    {
+     "prompt": "Which outcome would best show that the change solved the original problem?",
+     "options": [
+      "Longer queues",
+      "More repairs finished on the first visit",
+      "More volunteers attending",
+      "More photos uploaded"
+     ],
+     "answer": 1,
+     "explanation": "First-visit completion directly measures whether missing parts still delay repairs.",
+     "topic": "Reading comprehension",
+     "id": "en-0-1-4"
+    }
+   ]
+  },
+  {
+   "title": "Passage 2",
+   "skill": "Reading",
+   "instruction": "A quieter commute",
+   "text": "An office offered employees a choice of starting at eight, nine or ten for a month. The management team hoped to reduce the crowd at the lifts. Waiting times fell, but the customer support team reported a new problem. Its busiest hour began at nine, and several experienced staff had chosen the latest shift. From next month, teams can keep flexible hours if they arrange enough cover during their busiest period. The office will review the arrangement again in June.",
+   "questions": [
+    {
+     "prompt": "What prompted the trial?",
+     "options": [
+      "A June holiday",
+      "Customer complaints about prices",
+      "Queues for lifts",
+      "A staff shortage"
+     ],
+     "answer": 2,
+     "explanation": "Management wanted to reduce crowds at the lifts.",
+     "topic": "Reading comprehension",
+     "id": "en-0-2-0"
+    },
+    {
+     "prompt": "How long was the initial trial?",
+     "options": [
+      "Until the end of the year",
+      "One month",
+      "One week",
+      "Two months"
+     ],
+     "answer": 1,
+     "explanation": "The first sentence specifies the length of the trial.",
+     "topic": "Reading comprehension",
+     "id": "en-0-2-1"
+    },
+    {
+     "prompt": "Why was support affected?",
+     "options": [
+      "The lifts stopped working",
+      "Experienced staff started after demand rose",
+      "The team moved offices",
+      "Customers called only after ten"
+     ],
+     "answer": 1,
+     "explanation": "The rush began at nine and the latest shift began at ten.",
+     "topic": "Reading comprehension",
+     "id": "en-0-2-2"
+    },
+    {
+     "prompt": "What does “cover” mean in this passage?",
+     "options": [
+      "A protective sheet",
+      "Enough staff on duty",
+      "Insurance",
+      "A written apology"
+     ],
+     "answer": 1,
+     "explanation": "The new requirement addresses availability during busy periods.",
+     "topic": "Reading comprehension",
+     "id": "en-0-2-3"
+    },
+    {
+     "prompt": "Which summary best captures the decision?",
+     "options": [
+      "Keep flexibility with a staffing condition",
+      "Close the support desk",
+      "End all flexible shifts",
+      "Move everyone to eight"
+     ],
+     "answer": 0,
+     "explanation": "Teams can still choose hours if they ensure coverage.",
+     "topic": "Reading comprehension",
+     "id": "en-0-2-4"
+    }
+   ]
+  },
+  {
+   "title": "Listen and answer",
+   "skill": "Listening",
+   "instruction": "Play the announcement, then answer three questions. Try to listen once before replaying it.",
+   "sound": "listen",
+   "transcript": "Good morning, everyone. The workshop has moved from the library to the science hall because the projector needs repairs. We still start at ten. Please bring your student card and collect your badge at the entrance.",
+   "questions": [
+    {
+     "prompt": "Where will the workshop take place?",
+     "options": [
+      "The library",
+      "The auditorium",
+      "The sports ground",
+      "The science hall"
+     ],
+     "answer": 3,
+     "explanation": "The library was the original location. The new room is the science hall.",
+     "topic": "Listening",
+     "id": "en-0-3-0"
+    },
+    {
+     "prompt": "What time does the session start?",
+     "options": [
+      "Nine",
+      "Noon",
+      "Ten",
+      "Eleven"
+     ],
+     "answer": 2,
+     "explanation": "The speaker says the start time is still ten.",
+     "topic": "Listening",
+     "id": "en-0-3-1"
+    },
+    {
+     "prompt": "What must attendees bring?",
+     "options": [
+      "A student card",
+      "A projector",
+      "A laptop",
+      "A printed badge"
+     ],
+     "answer": 0,
+     "explanation": "Bring the card and collect the badge at the entrance.",
+     "topic": "Listening",
+     "id": "en-0-3-2"
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-0-4-0",
+     "topic": "Grammar",
+     "prompt": "She ___ to work by bus every day.",
+     "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+     ],
+     "answer": 1,
+     "explanation": "Third person singular in the simple present takes 'goes'."
+    },
+    {
+     "id": "en-0-4-1",
+     "topic": "Grammar",
+     "prompt": "If it ___ tomorrow, we will cancel the match.",
+     "options": [
+      "rains",
+      "will rain",
+      "rained",
+      "rain"
+     ],
+     "answer": 0,
+     "explanation": "In a first conditional, the if-clause uses the simple present."
+    },
+    {
+     "id": "en-0-4-2",
+     "topic": "Grammar",
+     "prompt": "How ___ money do you need?",
+     "options": [
+      "many",
+      "much",
+      "a lot",
+      "few"
+     ],
+     "answer": 1,
+     "explanation": "'Money' is uncountable, so use 'much'."
+    },
+    {
+     "id": "en-0-4-3",
+     "topic": "Grammar",
+     "prompt": "By the time we arrived, the film ___.",
+     "options": [
+      "starts",
+      "has started",
+      "had started",
+      "start"
+     ],
+     "answer": 2,
+     "explanation": "Use the past perfect for the action that happened before another past action."
+    },
+    {
+     "id": "en-0-4-4",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “She don't like coffee.”",
+     "options": [
+      "She don't like coffee.",
+      "She doesn't likes coffee.",
+      "She doesn't like coffee.",
+      "She not like coffee."
+     ],
+     "answer": 2,
+     "explanation": "'Doesn't' takes the base verb 'like'."
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-0-5-0",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “Please discuss about the issue in the meeting.”",
+     "options": [
+      "Please discuss about the issue in the meeting.",
+      "Please discuss the issue in the meeting.",
+      "Please discuss on the issue in the meeting.",
+      "Please discussing the issue in the meeting."
+     ],
+     "answer": 1,
+     "explanation": "'Discuss' takes a direct object. Do not add 'about'."
+    },
+    {
+     "id": "en-0-5-1",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word closest in meaning to 'abundant'.",
+     "options": [
+      "Scarce",
+      "Plentiful",
+      "Rare",
+      "Limited"
+     ],
+     "answer": 1,
+     "explanation": "'Abundant' means present in large amounts, like 'plentiful'."
+    },
+    {
+     "id": "en-0-5-2",
+     "topic": "Vocabulary",
+     "prompt": "One word for 'a person who loves books' is:",
+     "options": [
+      "Bibliophile",
+      "Philanthropist",
+      "Bibliographer",
+      "Philatelist"
+     ],
+     "answer": 0,
+     "explanation": "A bibliophile is a lover of books. A philatelist collects stamps."
+    },
+    {
+     "prompt": "Correct the verb in “The list of changes are ready.”",
+     "options": [
+      "be",
+      "is",
+      "were",
+      "have"
+     ],
+     "answer": 1,
+     "explanation": "The subject is the singular noun list.",
+     "topic": "Grammar",
+     "id": "en-0-5-3"
+    },
+    {
+     "prompt": "The agenda was sent ___ advance.",
+     "options": [
+      "in",
+      "at",
+      "by",
+      "to"
+     ],
+     "answer": 0,
+     "explanation": "The fixed expression is in advance.",
+     "topic": "Grammar",
+     "id": "en-0-5-4"
+    }
+   ]
+  },
+  {
+   "title": "Read aloud",
+   "skill": "Speaking",
+   "instruction": "Read the paragraph aloud at a steady pace.",
+   "text": "Our team tested the new timetable on a rainy Monday morning. Although the first bus arrived late, everyone reached the training centre before the session began.",
+   "seconds": 35,
+   "tip": "Check that you pronounced word endings, paused at punctuation and kept a natural pace."
+  },
+  {
+   "title": "Listen and repeat",
+   "skill": "Speaking",
+   "instruction": "Play the clip once, then repeat the entire sentence aloud from memory.",
+   "sound": "repeat",
+   "transcript": "Please check the updated schedule before you leave home.",
+   "seconds": 15,
+   "tip": "Compare your words with the transcript, including short words, verb endings and word order."
+  },
+  {
+   "title": "Speak on a topic",
+   "skill": "Speaking",
+   "instruction": "Describe a time you had to learn a new skill quickly. What helped you most?",
+   "seconds": 60,
+   "tip": "State your main idea, develop it with one concrete example and finish with a clear conclusion."
+  },
+  {
+   "title": "Compare pictures 1",
+   "skill": "Speaking",
+   "instruction": "Which park would suit a quiet reading group? Describe one similarity and two differences, then justify your choice.",
+   "scene": 0,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Compare pictures 2",
+   "skill": "Speaking",
+   "instruction": "Which workspace would better support an online interview? Describe one similarity and two differences, then justify your choice.",
+   "scene": 1,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Email",
+   "skill": "Writing",
+   "instruction": "Your placement workshop overlaps with a lab exam on Tuesday. Email the coordinator, explain the conflict, request a Thursday seat and ask for confirmation.",
+   "range": "60–90 words",
+   "tip": "Check your subject, greeting and sign-off. Have you included every requested detail and made the next action clear?"
+  },
+  {
+   "title": "Project update",
+   "skill": "Writing",
+   "instruction": "Update workshop sponsors. Forty students have registered, the venue has changed to the science hall, and the coordinator must confirm the projector by Friday.",
+   "range": "70–110 words",
+   "tip": "Separate completed work from the remaining risk. Give the next action an owner and a deadline. Proofread names, numbers and tense."
+  }
+ ],
+ [
+  {
+   "title": "Conclusions",
+   "skill": "Reading",
+   "instruction": "Choose only what the statements establish.",
+   "questions": [
+    {
+     "prompt": "All blue passes allow entry to the gallery. Sam has a blue pass. Which conclusion follows?",
+     "options": [
+      "Sam may enter the gallery",
+      "Sam already entered",
+      "Only blue passes exist",
+      "Sam works there"
+     ],
+     "answer": 0,
+     "explanation": "Permission follows from the pass. Actual entry is unknown.",
+     "topic": "Verbal inference",
+     "id": "en-1-0-0"
+    },
+    {
+     "prompt": "The lab accepts samples only before three. A sample was accepted today. Which conclusion follows?",
+     "options": [
+      "It arrived exactly at three",
+      "No sample arrived today",
+      "It arrived before three",
+      "All samples were accepted"
+     ],
+     "answer": 2,
+     "explanation": "Acceptance implies the time requirement was met.",
+     "topic": "Verbal inference",
+     "id": "en-1-0-1"
+    }
+   ]
+  },
+  {
+   "title": "Passage 1",
+   "skill": "Reading",
+   "instruction": "Books on wheels",
+   "text": "A mobile library visits four villages each fortnight. Its shelves once carried mainly novels for adults. When a teacher noticed that children waited outside the van while their parents browsed, she suggested a trial box of illustrated stories. Within a month, the box accounted for a third of all loans. The librarian now rotates the collection between villages and asks children to vote for the next theme. The schedule has stayed the same because the van also carries medicines for a nearby clinic.",
+   "questions": [
+    {
+     "prompt": "How often does the library visit each village?",
+     "options": [
+      "Every four months",
+      "Twice a week",
+      "Every day",
+      "Every two weeks"
+     ],
+     "answer": 3,
+     "explanation": "A fortnight is two weeks.",
+     "topic": "Reading comprehension",
+     "id": "en-1-1-0"
+    },
+    {
+     "prompt": "What led the teacher to suggest a change?",
+     "options": [
+      "Children waited while adults browsed",
+      "The clinic requested new books",
+      "The van needed repairs",
+      "All novels had been lost"
+     ],
+     "answer": 0,
+     "explanation": "Her observation suggested that children lacked suitable reading material.",
+     "topic": "Reading comprehension",
+     "id": "en-1-1-1"
+    },
+    {
+     "prompt": "What share of loans came from the new box?",
+     "options": [
+      "One half",
+      "One third",
+      "Two thirds",
+      "One quarter"
+     ],
+     "answer": 1,
+     "explanation": "The passage gives the share after a month.",
+     "topic": "Reading comprehension",
+     "id": "en-1-1-2"
+    },
+    {
+     "prompt": "Who helps choose future themes?",
+     "options": [
+      "Van mechanics",
+      "Book publishers",
+      "Children",
+      "Clinic staff"
+     ],
+     "answer": 2,
+     "explanation": "The librarian invites children to vote.",
+     "topic": "Reading comprehension",
+     "id": "en-1-1-3"
+    },
+    {
+     "prompt": "Why has the schedule stayed fixed?",
+     "options": [
+      "There are no new readers",
+      "The van has another delivery duty",
+      "The teachers objected",
+      "The library visits only one village"
+     ],
+     "answer": 1,
+     "explanation": "The same vehicle delivers medicines.",
+     "topic": "Reading comprehension",
+     "id": "en-1-1-4"
+    }
+   ]
+  },
+  {
+   "title": "Passage 2",
+   "skill": "Reading",
+   "instruction": "A useful mistake",
+   "text": "During a trial of a new travel app, a designer accidentally sent testers a version without the map. To her surprise, several testers completed the booking more quickly. Interviews revealed that the map took a long time to load on older phones. The testers still wanted to check the location before paying, so the team added a button that loads the map on request. They will compare the two versions on both old and new phones before making a final decision.",
+   "questions": [
+    {
+     "prompt": "What was missing from the accidental version?",
+     "options": [
+      "The map",
+      "The interviews",
+      "The destination list",
+      "The payment button"
+     ],
+     "answer": 0,
+     "explanation": "The designer sent a map-free version.",
+     "topic": "Reading comprehension",
+     "id": "en-1-2-0"
+    },
+    {
+     "prompt": "Which result surprised the designer?",
+     "options": [
+      "Some bookings took less time",
+      "Everyone cancelled",
+      "Old phones stopped working",
+      "The app charged twice"
+     ],
+     "answer": 0,
+     "explanation": "Several testers finished faster.",
+     "topic": "Reading comprehension",
+     "id": "en-1-2-1"
+    },
+    {
+     "prompt": "What problem did the interviews reveal?",
+     "options": [
+      "Slow map loading on older phones",
+      "Incorrect prices",
+      "Missing receipts",
+      "Wrong translations"
+     ],
+     "answer": 0,
+     "explanation": "The interviews connected the delay to the older devices.",
+     "topic": "Reading comprehension",
+     "id": "en-1-2-2"
+    },
+    {
+     "prompt": "What does “on request” imply?",
+     "options": [
+      "The user chooses when to load the map",
+      "The map is always visible",
+      "Staff must email each map",
+      "The map is permanently removed"
+     ],
+     "answer": 0,
+     "explanation": "The new button lets the user trigger loading.",
+     "topic": "Reading comprehension",
+     "id": "en-1-2-3"
+    },
+    {
+     "prompt": "Why compare both phone groups?",
+     "options": [
+      "To count downloads alone",
+      "To see whether the benefit depends on the device",
+      "To set a higher fee",
+      "To choose a new app name"
+     ],
+     "answer": 1,
+     "explanation": "The suspected delay affected older phones in particular.",
+     "topic": "Reading comprehension",
+     "id": "en-1-2-4"
+    }
+   ]
+  },
+  {
+   "title": "Listen and answer",
+   "skill": "Listening",
+   "instruction": "Play the announcement, then answer three questions. Try to listen once before replaying it.",
+   "sound": "listen",
+   "transcript": "A quick update on the delivery. The chairs arrived this morning, but the desks will be here on Friday. Until then, please use the meeting room upstairs. If you need a monitor, call reception.",
+   "questions": [
+    {
+     "prompt": "Which items arrived this morning?",
+     "options": [
+      "Chairs",
+      "Monitors",
+      "Printers",
+      "Desks"
+     ],
+     "answer": 0,
+     "explanation": "The chairs have arrived. Desks are still expected.",
+     "topic": "Listening",
+     "id": "en-1-3-0"
+    },
+    {
+     "prompt": "When are the desks expected?",
+     "options": [
+      "Monday",
+      "Thursday",
+      "Tuesday",
+      "Friday"
+     ],
+     "answer": 3,
+     "explanation": "The speaker gives Friday as the delivery day for desks.",
+     "topic": "Listening",
+     "id": "en-1-3-1"
+    },
+    {
+     "prompt": "Who should you call for a monitor?",
+     "options": [
+      "The accounts team",
+      "The driver",
+      "The supplier",
+      "Reception"
+     ],
+     "answer": 3,
+     "explanation": "The last instruction directs monitor requests to reception.",
+     "topic": "Listening",
+     "id": "en-1-3-2"
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-1-4-0",
+     "topic": "Grammar",
+     "prompt": "Each of the students ___ a notebook.",
+     "options": [
+      "has",
+      "have",
+      "are having",
+      "were"
+     ],
+     "answer": 0,
+     "explanation": "'Each' is singular, so it takes 'has'."
+    },
+    {
+     "id": "en-1-4-1",
+     "topic": "Grammar",
+     "prompt": "She is taller ___ her sister.",
+     "options": [
+      "then",
+      "than",
+      "from",
+      "as"
+     ],
+     "answer": 1,
+     "explanation": "Comparatives use 'than'."
+    },
+    {
+     "id": "en-1-4-2",
+     "topic": "Grammar",
+     "prompt": "The report ___ by the team yesterday.",
+     "options": [
+      "wrote",
+      "was written",
+      "is written",
+      "has written"
+     ],
+     "answer": 1,
+     "explanation": "The report receives the action and the time is past, so use the past passive."
+    },
+    {
+     "id": "en-1-4-3",
+     "topic": "Grammar",
+     "prompt": "She insisted on ___ the bill.",
+     "options": [
+      "pay",
+      "paying",
+      "to pay",
+      "paid"
+     ],
+     "answer": 1,
+     "explanation": "A preposition ('on') is followed by a gerund."
+    },
+    {
+     "id": "en-1-4-4",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “The team are working on the project since Monday.”",
+     "options": [
+      "The team are working on the project since Monday.",
+      "The team has been working on the project since Monday.",
+      "The team working on the project since Monday.",
+      "The team has working on the project since Monday."
+     ],
+     "answer": 1,
+     "explanation": "An action that started in the past and continues needs the present perfect continuous."
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-1-5-0",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “The furniture in the hall are new.”",
+     "options": [
+      "The furniture in the hall are new.",
+      "The furniture in the hall is new.",
+      "The furnitures in the hall is new.",
+      "The furniture in the hall were new."
+     ],
+     "answer": 1,
+     "explanation": "'Furniture' is uncountable and takes a singular verb."
+    },
+    {
+     "id": "en-1-5-1",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word opposite in meaning to 'transparent'.",
+     "options": [
+      "Clear",
+      "Opaque",
+      "Visible",
+      "Obvious"
+     ],
+     "answer": 1,
+     "explanation": "'Opaque' means not see-through, the opposite of transparent."
+    },
+    {
+     "id": "en-1-5-2",
+     "topic": "Vocabulary",
+     "prompt": "What does the idiom 'to break the ice' mean?",
+     "options": [
+      "To start a conversation",
+      "To make a mistake",
+      "To end a friendship",
+      "To break a promise"
+     ],
+     "answer": 0,
+     "explanation": "'Break the ice' means to make people feel relaxed at the start of a meeting."
+    },
+    {
+     "prompt": "Correct “The client requested for a copy.”",
+     "options": [
+      "The client requests for a copy.",
+      "The client requested a copy.",
+      "The client request a copy.",
+      "The client requested to a copy."
+     ],
+     "answer": 1,
+     "explanation": "The verb request takes a direct object here.",
+     "topic": "Grammar",
+     "id": "en-1-5-3"
+    },
+    {
+     "prompt": "The report is divided ___ three sections.",
+     "options": [
+      "among",
+      "into",
+      "with",
+      "at"
+     ],
+     "answer": 1,
+     "explanation": "Divide into describes the resulting parts.",
+     "topic": "Grammar",
+     "id": "en-1-5-4"
+    }
+   ]
+  },
+  {
+   "title": "Read aloud",
+   "skill": "Speaking",
+   "instruction": "Read the paragraph aloud at a steady pace.",
+   "text": "When the last visitor left the exhibition, the volunteers counted the tickets, packed the posters and returned the keys to the receptionist.",
+   "seconds": 35,
+   "tip": "Check that you pronounced word endings, paused at punctuation and kept a natural pace."
+  },
+  {
+   "title": "Listen and repeat",
+   "skill": "Speaking",
+   "instruction": "Play the clip once, then repeat the entire sentence aloud from memory.",
+   "sound": "repeat",
+   "transcript": "The supplier will confirm the final price tomorrow.",
+   "seconds": 15,
+   "tip": "Compare your words with the transcript, including short words, verb endings and word order."
+  },
+  {
+   "title": "Speak on a topic",
+   "skill": "Speaking",
+   "instruction": "Should project teams meet every day? Explain your view with an example.",
+   "seconds": 60,
+   "tip": "State your main idea, develop it with one concrete example and finish with a clear conclusion."
+  },
+  {
+   "title": "Compare pictures 1",
+   "skill": "Speaking",
+   "instruction": "Which street would be easier for a cyclist to use? Describe one similarity and two differences, then justify your choice.",
+   "scene": 2,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Compare pictures 2",
+   "skill": "Speaking",
+   "instruction": "Which room would better suit a group discussion? Describe one similarity and two differences, then justify your choice.",
+   "scene": 3,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Email",
+   "skill": "Writing",
+   "instruction": "Your team received six chairs but ordered eight. Email the supplier, give order number 314, describe the shortage and ask when the rest will arrive.",
+   "range": "60–90 words",
+   "tip": "Check your subject, greeting and sign-off. Have you included every requested detail and made the next action clear?"
+  },
+  {
+   "title": "Project update",
+   "skill": "Writing",
+   "instruction": "Update the office manager. Chairs have arrived, desks are due Friday, and staff will use the upstairs meeting room until the move is complete. Mention one risk and how you will manage it.",
+   "range": "70–110 words",
+   "tip": "Separate completed work from the remaining risk. Give the next action an owner and a deadline. Proofread names, numbers and tense."
+  }
+ ],
+ [
+  {
+   "title": "Conclusions",
+   "skill": "Reading",
+   "instruction": "Choose only what the statements establish.",
+   "questions": [
+    {
+     "prompt": "Some interns are designers. Every designer attends the review. Which conclusion follows?",
+     "options": [
+      "Some interns attend the review",
+      "No designer attends",
+      "Only interns attend",
+      "All interns design"
+     ],
+     "answer": 0,
+     "explanation": "The interns who design are among those attending.",
+     "topic": "Verbal inference",
+     "id": "en-2-0-0"
+    },
+    {
+     "prompt": "The announcement says the rehearsal was postponed until Friday. Which conclusion follows?",
+     "options": [
+      "It will take place later than planned",
+      "The venue must change",
+      "The concert has been cancelled",
+      "The rehearsal is over"
+     ],
+     "answer": 0,
+     "explanation": "Postponement moves an event to a later time.",
+     "topic": "Verbal inference",
+     "id": "en-2-0-1"
+    }
+   ]
+  },
+  {
+   "title": "Passage 1",
+   "skill": "Reading",
+   "instruction": "The second harvest",
+   "text": "A community garden usually sells its entire tomato harvest at a Sunday market. This year, a heatwave caused many tomatoes to ripen on Thursday. Rather than wait for Sunday, the gardeners invited a local kitchen to collect the softest fruit that afternoon. The kitchen made soup for sixty people. The remaining tomatoes sold as usual. Next season the gardeners plan to plant several varieties that mature at different times, reducing the risk of another sudden surplus.",
+   "questions": [
+    {
+     "prompt": "What altered the harvest schedule?",
+     "options": [
+      "A lack of water pipes",
+      "A closed road",
+      "Unusually hot weather",
+      "A new market rule"
+     ],
+     "answer": 2,
+     "explanation": "The heatwave brought the ripening forward.",
+     "topic": "Reading comprehension",
+     "id": "en-2-1-0"
+    },
+    {
+     "prompt": "Which tomatoes went to the kitchen?",
+     "options": [
+      "All remaining ones",
+      "All green ones",
+      "The largest ones",
+      "The softest ones"
+     ],
+     "answer": 3,
+     "explanation": "The kitchen collected the fruit most likely to spoil.",
+     "topic": "Reading comprehension",
+     "id": "en-2-1-1"
+    },
+    {
+     "prompt": "When did the kitchen collect them?",
+     "options": [
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
+     ],
+     "answer": 3,
+     "explanation": "“That afternoon” refers to Thursday.",
+     "topic": "Reading comprehension",
+     "id": "en-2-1-2"
+    },
+    {
+     "prompt": "What does “surplus” mean here?",
+     "options": [
+      "A fall in temperature",
+      "A late delivery",
+      "More ripe produce than immediately needed",
+      "A lack of food"
+     ],
+     "answer": 2,
+     "explanation": "Too much fruit became ready at once.",
+     "topic": "Reading comprehension",
+     "id": "en-2-1-3"
+    },
+    {
+     "prompt": "How might several varieties help?",
+     "options": [
+      "They guarantee lower prices",
+      "They remove the need for a market",
+      "They spread out the harvest",
+      "They make every tomato identical"
+     ],
+     "answer": 2,
+     "explanation": "Different maturity dates reduce simultaneous ripening.",
+     "topic": "Reading comprehension",
+     "id": "en-2-1-4"
+    }
+   ]
+  },
+  {
+   "title": "Passage 2",
+   "skill": "Reading",
+   "instruction": "The handover notebook",
+   "text": "Night staff at a hotel used to leave voice messages for the morning shift. On busy days, a request could be buried in several minutes of conversation. The supervisor introduced a shared notebook with three columns for the room number, the action required and the person responsible. Staff still call immediately about urgent issues. After six weeks, fewer guests had to repeat requests, although the supervisor cautioned that the hotel had also been less busy.",
+   "questions": [
+    {
+     "prompt": "What made the earlier system difficult?",
+     "options": [
+      "Requests were hard to find",
+      "Staff could not write",
+      "The office lacked a calendar",
+      "Guests had no phones"
+     ],
+     "answer": 0,
+     "explanation": "A request could be hidden in a long message.",
+     "topic": "Reading comprehension",
+     "id": "en-2-2-0"
+    },
+    {
+     "prompt": "Which field assigns ownership?",
+     "options": [
+      "Guest preference",
+      "Time of arrival",
+      "Room number",
+      "Person responsible"
+     ],
+     "answer": 3,
+     "explanation": "That column names who should act.",
+     "topic": "Reading comprehension",
+     "id": "en-2-2-1"
+    },
+    {
+     "prompt": "How should urgent issues be handled?",
+     "options": [
+      "Leave only a notebook entry",
+      "Ask the guest to write",
+      "Wait six weeks",
+      "Call immediately"
+     ],
+     "answer": 3,
+     "explanation": "The immediate call remains in use.",
+     "topic": "Reading comprehension",
+     "id": "en-2-2-2"
+    },
+    {
+     "prompt": "What improvement did staff observe?",
+     "options": [
+      "Voice messages grew longer",
+      "Every issue disappeared",
+      "More rooms were booked",
+      "Fewer guests repeated requests"
+     ],
+     "answer": 3,
+     "explanation": "The passage reports fewer repeated requests.",
+     "topic": "Reading comprehension",
+     "id": "en-2-2-3"
+    },
+    {
+     "prompt": "Why was the supervisor cautious?",
+     "options": [
+      "The notebook had been lost",
+      "A quieter period could also explain the improvement",
+      "The guests refused to help",
+      "The trial lasted only a day"
+     ],
+     "answer": 1,
+     "explanation": "Lower demand makes it harder to isolate the notebook’s effect.",
+     "topic": "Reading comprehension",
+     "id": "en-2-2-4"
+    }
+   ]
+  },
+  {
+   "title": "Listen and answer",
+   "skill": "Listening",
+   "instruction": "Play the announcement, then answer three questions. Try to listen once before replaying it.",
+   "sound": "listen",
+   "transcript": "The last shuttle usually leaves at six, but tonight it will leave at seven to accommodate the debate team. All passengers should meet at the east gate. The main road is closed for repairs.",
+   "questions": [
+    {
+     "prompt": "When will tonight’s last shuttle leave?",
+     "options": [
+      "At five",
+      "At six",
+      "At eight",
+      "At seven"
+     ],
+     "answer": 3,
+     "explanation": "Six is the usual time. Tonight the shuttle leaves an hour later.",
+     "topic": "Listening",
+     "id": "en-2-3-0"
+    },
+    {
+     "prompt": "Who needs the later departure?",
+     "options": [
+      "The security team",
+      "The debate team",
+      "The drama club",
+      "The kitchen staff"
+     ],
+     "answer": 1,
+     "explanation": "The extra hour accommodates the debate team.",
+     "topic": "Listening",
+     "id": "en-2-3-1"
+    },
+    {
+     "prompt": "Where should passengers gather?",
+     "options": [
+      "The main road",
+      "The library",
+      "The east gate",
+      "The west gate"
+     ],
+     "answer": 2,
+     "explanation": "All passengers meet at the east gate while the main road is closed.",
+     "topic": "Listening",
+     "id": "en-2-3-2"
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-2-4-0",
+     "topic": "Grammar",
+     "prompt": "I have lived here ___ 2019.",
+     "options": [
+      "for",
+      "since",
+      "from",
+      "by"
+     ],
+     "answer": 1,
+     "explanation": "Use 'since' with a starting point in time."
+    },
+    {
+     "id": "en-2-4-1",
+     "topic": "Grammar",
+     "prompt": "The news ___ surprising.",
+     "options": [
+      "was",
+      "were",
+      "have",
+      "are"
+     ],
+     "answer": 0,
+     "explanation": "'News' is an uncountable singular noun, so it takes 'was'."
+    },
+    {
+     "id": "en-2-4-2",
+     "topic": "Grammar",
+     "prompt": "Neither the manager nor the employees ___ happy with the plan.",
+     "options": [
+      "was",
+      "were",
+      "is",
+      "has"
+     ],
+     "answer": 1,
+     "explanation": "With 'neither...nor', the verb agrees with the nearer subject: 'employees' is plural."
+    },
+    {
+     "id": "en-2-4-3",
+     "topic": "Grammar",
+     "prompt": "There is very ___ time left.",
+     "options": [
+      "few",
+      "little",
+      "many",
+      "a few"
+     ],
+     "answer": 1,
+     "explanation": "'Time' is uncountable, so use 'little'."
+    },
+    {
+     "id": "en-2-4-4",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “He is married with a doctor.”",
+     "options": [
+      "He is married with a doctor.",
+      "He is married to a doctor.",
+      "He married with a doctor.",
+      "He is marry to a doctor."
+     ],
+     "answer": 1,
+     "explanation": "The correct phrase is 'married to'."
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-2-5-0",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “She sings good.”",
+     "options": [
+      "She sings good.",
+      "She sings well.",
+      "She sings more good.",
+      "She sing well."
+     ],
+     "answer": 1,
+     "explanation": "Use the adverb 'well' to describe how she sings."
+    },
+    {
+     "id": "en-2-5-1",
+     "topic": "Vocabulary",
+     "prompt": "Fill in the blank: The manager decided to ___ the meeting until next week.",
+     "options": [
+      "postpone",
+      "conduct",
+      "attend",
+      "announce"
+     ],
+     "answer": 0,
+     "explanation": "'Postpone' means move to a later time, which fits 'until next week'."
+    },
+    {
+     "id": "en-2-5-2",
+     "topic": "Vocabulary",
+     "prompt": "Fill in the blank: The first draft was ___ with errors.",
+     "options": [
+      "made",
+      "riddled",
+      "assembled",
+      "wrote"
+     ],
+     "answer": 1,
+     "explanation": "'Riddled with' is the usual phrase for something full of bad things."
+    },
+    {
+     "prompt": "Correct “We must to finish today.”",
+     "options": [
+      "We must finished today.",
+      "We must finishing today.",
+      "We must finishes today.",
+      "We must finish today."
+     ],
+     "answer": 3,
+     "explanation": "A modal such as must takes the base verb.",
+     "topic": "Grammar",
+     "id": "en-2-5-3"
+    },
+    {
+     "prompt": "The flight was delayed ___ heavy rain.",
+     "options": [
+      "despite of",
+      "due",
+      "although",
+      "because of"
+     ],
+     "answer": 3,
+     "explanation": "Because of introduces a noun phrase expressing a cause.",
+     "topic": "Grammar",
+     "id": "en-2-5-4"
+    }
+   ]
+  },
+  {
+   "title": "Read aloud",
+   "skill": "Speaking",
+   "instruction": "Read the paragraph aloud at a steady pace.",
+   "text": "A short walk after lunch can give you time to think. On the way back, try to describe a familiar building to someone who has never seen it.",
+   "seconds": 35,
+   "tip": "Check that you pronounced word endings, paused at punctuation and kept a natural pace."
+  },
+  {
+   "title": "Listen and repeat",
+   "skill": "Speaking",
+   "instruction": "Play the clip once, then repeat the entire sentence aloud from memory.",
+   "sound": "repeat",
+   "transcript": "We kept a seat for the new member of our team.",
+   "seconds": 15,
+   "tip": "Compare your words with the transcript, including short words, verb endings and word order."
+  },
+  {
+   "title": "Speak on a topic",
+   "skill": "Speaking",
+   "instruction": "Explain a technical idea you know well to a student from a different subject.",
+   "seconds": 60,
+   "tip": "State your main idea, develop it with one concrete example and finish with a clear conclusion."
+  },
+  {
+   "title": "Compare pictures 1",
+   "skill": "Speaking",
+   "instruction": "Which public space offers more shelter on a hot afternoon? Describe one similarity and two differences, then justify your choice.",
+   "scene": 4,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Compare pictures 2",
+   "skill": "Speaking",
+   "instruction": "Which desk would help you organise a research project? Describe one similarity and two differences, then justify your choice.",
+   "scene": 5,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Email",
+   "skill": "Writing",
+   "instruction": "You left a blue folder on the evening shuttle. Email the transport desk with the route, approximate time and a way to arrange collection.",
+   "range": "60–90 words",
+   "tip": "Check your subject, greeting and sign-off. Have you included every requested detail and made the next action clear?"
+  },
+  {
+   "title": "Project update",
+   "skill": "Writing",
+   "instruction": "Update event organisers. The shuttle timetable is ready, road repairs affect the main entrance, and volunteers will put signs at the east gate by 5 pm.",
+   "range": "70–110 words",
+   "tip": "Separate completed work from the remaining risk. Give the next action an owner and a deadline. Proofread names, numbers and tense."
+  }
+ ],
+ [
+  {
+   "title": "Conclusions",
+   "skill": "Reading",
+   "instruction": "Choose only what the statements establish.",
+   "questions": [
+    {
+     "prompt": "Every submitted draft receives a receipt. Dev received no receipt. Assume the rule always holds. Which conclusion follows?",
+     "options": [
+      "Dev submitted two drafts",
+      "All drafts were late",
+      "Dev did not submit a draft",
+      "Receipts are optional"
+     ],
+     "answer": 2,
+     "explanation": "Submission would have produced a receipt.",
+     "topic": "Verbal inference",
+     "id": "en-3-0-0"
+    },
+    {
+     "prompt": "The first bus departs at 7 am. Asha arrived at the stop at 6.45 am. Which conclusion follows?",
+     "options": [
+      "She arrived before the first departure",
+      "She missed the first bus",
+      "The bus departed early",
+      "She bought a ticket"
+     ],
+     "answer": 0,
+     "explanation": "The two times establish arrival order only.",
+     "topic": "Verbal inference",
+     "id": "en-3-0-1"
+    }
+   ]
+  },
+  {
+   "title": "Passage 1",
+   "skill": "Reading",
+   "instruction": "A different kind of exam",
+   "text": "A design lecturer replaced the last ten minutes of a written examination with a short explanation of one answer. Students could choose which answer to discuss. Those who had memorised definitions sometimes struggled to explain a decision in their own words. Others noticed an error while speaking and were allowed to correct it. Next term, the lecturer will give students a sample explanation in advance, since several said they had been unsure how much detail to include.",
+   "questions": [
+    {
+     "prompt": "How much written time was replaced?",
+     "options": [
+      "Ten minutes",
+      "The entire examination",
+      "Half an hour",
+      "Twenty minutes"
+     ],
+     "answer": 0,
+     "explanation": "The final ten minutes changed format.",
+     "topic": "Reading comprehension",
+     "id": "en-3-1-0"
+    },
+    {
+     "prompt": "Who selected the answer to explain?",
+     "options": [
+      "Another student",
+      "Each student",
+      "A visiting examiner",
+      "The lecturer"
+     ],
+     "answer": 1,
+     "explanation": "Students chose their own answer.",
+     "topic": "Reading comprehension",
+     "id": "en-3-1-1"
+    },
+    {
+     "prompt": "Which skill did memorisation alone fail to guarantee?",
+     "options": [
+      "Reading a timetable",
+      "Explaining a decision independently",
+      "Writing a name",
+      "Reciting a definition"
+     ],
+     "answer": 1,
+     "explanation": "Some students found it hard to give reasons in their own words.",
+     "topic": "Reading comprehension",
+     "id": "en-3-1-2"
+    },
+    {
+     "prompt": "What happened when students found an error aloud?",
+     "options": [
+      "They had to leave",
+      "They could correct it",
+      "They lost all marks",
+      "Their paper was rejected"
+     ],
+     "answer": 1,
+     "explanation": "The lecturer allowed corrections.",
+     "topic": "Reading comprehension",
+     "id": "en-3-1-3"
+    },
+    {
+     "prompt": "What is the purpose of the planned sample?",
+     "options": [
+      "Shorten the entire course",
+      "Clarify how detailed an explanation should be",
+      "Cancel the speaking component",
+      "Reveal the next exam questions"
+     ],
+     "answer": 1,
+     "explanation": "The sample addresses uncertainty about depth.",
+     "topic": "Reading comprehension",
+     "id": "en-3-1-4"
+    }
+   ]
+  },
+  {
+   "title": "Passage 2",
+   "skill": "Reading",
+   "instruction": "The neighbourhood bakery",
+   "text": "Two bakers began taking online orders to reduce queues on Saturday mornings. Initially, customers could collect their purchases at any time before noon. Almost everyone arrived at eleven, so the queue simply moved outside. The bakers then offered fifteen-minute collection slots, holding back a few places in every hour for customers without internet access. By the third week, the average wait had fallen to four minutes. The bakers have decided to try the same system on festival days.",
+   "questions": [
+    {
+     "prompt": "What was the original aim?",
+     "options": [
+      "Longer opening hours",
+      "A new menu",
+      "Shorter queues",
+      "Higher prices"
+     ],
+     "answer": 2,
+     "explanation": "Online ordering was introduced to reduce waiting.",
+     "topic": "Reading comprehension",
+     "id": "en-3-2-0"
+    },
+    {
+     "prompt": "Why did the first attempt fall short?",
+     "options": [
+      "The website never opened",
+      "The ovens broke",
+      "Customers came at nearly the same time",
+      "Nobody ordered bread"
+     ],
+     "answer": 2,
+     "explanation": "Many people chose eleven.",
+     "topic": "Reading comprehension",
+     "id": "en-3-2-1"
+    },
+    {
+     "prompt": "How long is one collection slot?",
+     "options": [
+      "60 minutes",
+      "4 minutes",
+      "30 minutes",
+      "15 minutes"
+     ],
+     "answer": 3,
+     "explanation": "The new windows last a quarter of an hour.",
+     "topic": "Reading comprehension",
+     "id": "en-3-2-2"
+    },
+    {
+     "prompt": "Why reserve places each hour?",
+     "options": [
+      "To increase the queue",
+      "To give staff an hour off",
+      "To include customers who cannot order online",
+      "To limit the variety of bread"
+     ],
+     "answer": 2,
+     "explanation": "The reserved places protect access for people without internet.",
+     "topic": "Reading comprehension",
+     "id": "en-3-2-3"
+    },
+    {
+     "prompt": "What will the bakers try next?",
+     "options": [
+      "Stopping Saturday sales",
+      "Using slots on festival days",
+      "Closing at eleven",
+      "Serving only online customers"
+     ],
+     "answer": 1,
+     "explanation": "The final sentence announces a wider trial.",
+     "topic": "Reading comprehension",
+     "id": "en-3-2-4"
+    }
+   ]
+  },
+  {
+   "title": "Listen and answer",
+   "skill": "Listening",
+   "instruction": "Play the announcement, then answer three questions. Try to listen once before replaying it.",
+   "sound": "listen",
+   "transcript": "Thanks for sending your photographs. We've selected twelve for the exhibition. Please email a short caption for each picture by Wednesday. The opening has moved to Saturday so that families can attend.",
+   "questions": [
+    {
+     "prompt": "How many photos were chosen?",
+     "options": [
+      "Twenty",
+      "Twelve",
+      "Ten",
+      "Two"
+     ],
+     "answer": 1,
+     "explanation": "Twelve photographs were selected.",
+     "topic": "Listening",
+     "id": "en-3-3-0"
+    },
+    {
+     "prompt": "What should the photographer send by Wednesday?",
+     "options": [
+      "A short caption for each picture",
+      "A new set of prints",
+      "An invitation",
+      "A payment receipt"
+     ],
+     "answer": 0,
+     "explanation": "A caption is requested for every picture.",
+     "topic": "Listening",
+     "id": "en-3-3-1"
+    },
+    {
+     "prompt": "Why was the opening moved?",
+     "options": [
+      "To repair the hall",
+      "To allow more entries",
+      "To avoid rain",
+      "So families can attend"
+     ],
+     "answer": 3,
+     "explanation": "Saturday makes it possible for families to attend.",
+     "topic": "Listening",
+     "id": "en-3-3-2"
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-3-4-0",
+     "topic": "Grammar",
+     "prompt": "There ___ many reasons to apply for this role.",
+     "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+     ],
+     "answer": 1,
+     "explanation": "'Many reasons' is plural, so the verb is 'are'."
+    },
+    {
+     "id": "en-3-4-1",
+     "topic": "Grammar",
+     "prompt": "I look forward to ___ from you.",
+     "options": [
+      "hear",
+      "hearing",
+      "heard",
+      "hears"
+     ],
+     "answer": 1,
+     "explanation": "'Look forward to' is followed by a gerund (-ing form)."
+    },
+    {
+     "id": "en-3-4-2",
+     "topic": "Grammar",
+     "prompt": "Use past-tense backshift. He asked me where I ___.",
+     "options": [
+      "live",
+      "lived",
+      "living",
+      "lives"
+     ],
+     "answer": 1,
+     "explanation": "Reported speech moves the present tense back to the past."
+    },
+    {
+     "id": "en-3-4-3",
+     "topic": "Grammar",
+     "prompt": "The number of applicants ___ increased this year.",
+     "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+     ],
+     "answer": 1,
+     "explanation": "The subject is 'the number', which is singular."
+    },
+    {
+     "id": "en-3-4-4",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “I have seen him yesterday.”",
+     "options": [
+      "I have seen him yesterday.",
+      "I saw him yesterday.",
+      "I am seeing him yesterday.",
+      "I seen him yesterday."
+     ],
+     "answer": 1,
+     "explanation": "Use the simple past with a finished time word like 'yesterday'."
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "prompt": "Choose the correct version of “Neither answers is correct.”",
+     "options": [
+      "Neither answers is correct.",
+      "Neither answer were correct.",
+      "Neither answer is correct.",
+      "Neither answer are correct."
+     ],
+     "answer": 2,
+     "explanation": "Neither followed by a singular noun takes a singular verb.",
+     "topic": "Grammar",
+     "id": "en-3-5-0"
+    },
+    {
+     "id": "en-3-5-1",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word closest in meaning to 'diligent'.",
+     "options": [
+      "Careless",
+      "Hardworking",
+      "Lazy",
+      "Slow"
+     ],
+     "answer": 1,
+     "explanation": "'Diligent' means careful and hardworking."
+    },
+    {
+     "id": "en-3-5-2",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word closest in meaning to 'candid'.",
+     "options": [
+      "Honest",
+      "Secretive",
+      "Rude",
+      "Careless"
+     ],
+     "answer": 0,
+     "explanation": "'Candid' means open and honest."
+    },
+    {
+     "prompt": "Correct “The equipment were expensive.”",
+     "options": [
+      "The equipment are expensive.",
+      "The equipment was expensive.",
+      "The equipment have expensive.",
+      "The equipments were expensive."
+     ],
+     "answer": 1,
+     "explanation": "Equipment is uncountable and takes a singular verb.",
+     "topic": "Grammar",
+     "id": "en-3-5-3"
+    },
+    {
+     "prompt": "The meeting starts ___ noon.",
+     "options": [
+      "in",
+      "from",
+      "at",
+      "on"
+     ],
+     "answer": 2,
+     "explanation": "Use at for a point in time.",
+     "topic": "Grammar",
+     "id": "en-3-5-4"
+    }
+   ]
+  },
+  {
+   "title": "Read aloud",
+   "skill": "Speaking",
+   "instruction": "Read the paragraph aloud at a steady pace.",
+   "text": "The research group published its findings on Friday. Before sharing the report, the editor checked every figure against the original survey.",
+   "seconds": 35,
+   "tip": "Check that you pronounced word endings, paused at punctuation and kept a natural pace."
+  },
+  {
+   "title": "Listen and repeat",
+   "skill": "Speaking",
+   "instruction": "Play the clip once, then repeat the entire sentence aloud from memory.",
+   "sound": "repeat",
+   "transcript": "Every photograph tells a different story about our city.",
+   "seconds": 15,
+   "tip": "Compare your words with the transcript, including short words, verb endings and word order."
+  },
+  {
+   "title": "Speak on a topic",
+   "skill": "Speaking",
+   "instruction": "Describe a mistake you made while working with others and how you put it right.",
+   "seconds": 60,
+   "tip": "State your main idea, develop it with one concrete example and finish with a clear conclusion."
+  },
+  {
+   "title": "Compare pictures 1",
+   "skill": "Speaking",
+   "instruction": "Which riverside would you recommend for a family outing? Describe one similarity and two differences, then justify your choice.",
+   "scene": 6,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Compare pictures 2",
+   "skill": "Speaking",
+   "instruction": "Which room is better for showing a presentation? Describe one similarity and two differences, then justify your choice.",
+   "scene": 7,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Email",
+   "skill": "Writing",
+   "instruction": "Your photography club needs a hall on Saturday. Email the campus administrator, mention expected attendance of 45 and ask about a projector and access times.",
+   "range": "60–90 words",
+   "tip": "Check your subject, greeting and sign-off. Have you included every requested detail and made the next action clear?"
+  },
+  {
+   "title": "Project update",
+   "skill": "Writing",
+   "instruction": "Update the exhibition committee. Twelve photos are selected, four captions are missing, and the curator will follow up on Wednesday. Explain the impact on printing.",
+   "range": "70–110 words",
+   "tip": "Separate completed work from the remaining risk. Give the next action an owner and a deadline. Proofread names, numbers and tense."
+  }
+ ],
+ [
+  {
+   "title": "Conclusions",
+   "skill": "Reading",
+   "instruction": "Choose only what the statements establish.",
+   "questions": [
+    {
+     "prompt": "The store offers free delivery on all orders above 500 rupees. An order totals 650 rupees. Which conclusion follows?",
+     "options": [
+      "Delivery was completed",
+      "The order was returned",
+      "The order qualifies for free delivery",
+      "The order must contain two items"
+     ],
+     "answer": 2,
+     "explanation": "The order exceeds the threshold.",
+     "topic": "Verbal inference",
+     "id": "en-4-0-0"
+    },
+    {
+     "prompt": "No glass containers are allowed in the hall. The bottle is made of glass. Which conclusion follows?",
+     "options": [
+      "The bottle is plastic",
+      "No bottles are allowed anywhere",
+      "The bottle cannot be brought inside",
+      "The bottle is empty"
+     ],
+     "answer": 2,
+     "explanation": "The restriction covers this particular bottle.",
+     "topic": "Verbal inference",
+     "id": "en-4-0-1"
+    }
+   ]
+  },
+  {
+   "title": "Passage 1",
+   "skill": "Reading",
+   "instruction": "A shared telescope",
+   "text": "The astronomy club bought a telescope with money raised at a campus fair. For the first few weeks, only experienced members could operate it. Beginners watched, but many left before getting a turn. In April the club introduced pairs, matching each experienced member with a beginner. The beginner now sets up the equipment while the partner checks each step. The number of returning beginners doubled in May, even though clouds forced the club to cancel two sessions.",
+   "questions": [
+    {
+     "prompt": "How was the purchase funded?",
+     "options": [
+      "A campus fair",
+      "A membership fine",
+      "A research grant",
+      "A bank loan"
+     ],
+     "answer": 0,
+     "explanation": "The fair raised the money.",
+     "topic": "Reading comprehension",
+     "id": "en-4-1-0"
+    },
+    {
+     "prompt": "Who operated the telescope initially?",
+     "options": [
+      "Beginners alone",
+      "Experienced members",
+      "Visitors",
+      "Fair organisers"
+     ],
+     "answer": 1,
+     "explanation": "Only experienced members were allowed to operate it.",
+     "topic": "Reading comprehension",
+     "id": "en-4-1-1"
+    },
+    {
+     "prompt": "What changed in April?",
+     "options": [
+      "Beginners stopped attending",
+      "Members began working in pairs",
+      "The fair was cancelled",
+      "The club bought two telescopes"
+     ],
+     "answer": 1,
+     "explanation": "The pairing programme began in April.",
+     "topic": "Reading comprehension",
+     "id": "en-4-1-2"
+    },
+    {
+     "prompt": "What does the experienced partner do now?",
+     "options": [
+      "Chooses the weather",
+      "Sells tickets",
+      "Checks each setup step",
+      "Does every step alone"
+     ],
+     "answer": 2,
+     "explanation": "The beginner sets up the equipment under supervision.",
+     "topic": "Reading comprehension",
+     "id": "en-4-1-3"
+    },
+    {
+     "prompt": "What doubled in May?",
+     "options": [
+      "The number of cancelled fairs",
+      "The number of telescopes",
+      "The duration of each session",
+      "The number of beginners who came back"
+     ],
+     "answer": 3,
+     "explanation": "The increase concerns returning beginners specifically.",
+     "topic": "Reading comprehension",
+     "id": "en-4-1-4"
+    }
+   ]
+  },
+  {
+   "title": "Passage 2",
+   "skill": "Reading",
+   "instruction": "Reading the river",
+   "text": "Residents once reported litter along the river by sending photographs to a neighbourhood group. The photographs helped volunteers spot problems but rarely showed the exact location. The council installed numbered markers every hundred metres and asked residents to include the nearest number in each message. Reports rose sharply in the first month. A councillor warned that this could reflect easier reporting rather than more litter. Volunteers will count bags collected along the same route each month to track the trend.",
+   "questions": [
+    {
+     "prompt": "What information did photographs often lack?",
+     "options": [
+      "A resident’s occupation",
+      "A precise location",
+      "The date of the next election",
+      "The colour of the litter"
+     ],
+     "answer": 1,
+     "explanation": "Volunteers could see problems but struggled to locate them.",
+     "topic": "Reading comprehension",
+     "id": "en-4-2-0"
+    },
+    {
+     "prompt": "How far apart are consecutive markers?",
+     "options": [
+      "100 metres",
+      "10 metres",
+      "1 kilometre",
+      "500 metres"
+     ],
+     "answer": 0,
+     "explanation": "Markers are spaced at hundred-metre intervals.",
+     "topic": "Reading comprehension",
+     "id": "en-4-2-1"
+    },
+    {
+     "prompt": "What should a resident include in the message?",
+     "options": [
+      "A list of volunteers",
+      "A personal biography",
+      "The nearest marker number",
+      "The entire route"
+     ],
+     "answer": 2,
+     "explanation": "A nearby number identifies the location.",
+     "topic": "Reading comprehension",
+     "id": "en-4-2-2"
+    },
+    {
+     "prompt": "Why might reports have increased?",
+     "options": [
+      "The river certainly doubled in length",
+      "Photography was banned",
+      "The council removed the markers",
+      "Reporting became easier"
+     ],
+     "answer": 3,
+     "explanation": "The councillor cautions against assuming more litter.",
+     "topic": "Reading comprehension",
+     "id": "en-4-2-3"
+    },
+    {
+     "prompt": "Why use the same route each month?",
+     "options": [
+      "To make the counts more comparable",
+      "To increase the number of markers",
+      "To avoid collecting bags",
+      "To stop residents reporting"
+     ],
+     "answer": 0,
+     "explanation": "Keeping the location constant reduces one source of variation.",
+     "topic": "Reading comprehension",
+     "id": "en-4-2-4"
+    }
+   ]
+  },
+  {
+   "title": "Listen and answer",
+   "skill": "Listening",
+   "instruction": "Play the announcement, then answer three questions. Try to listen once before replaying it.",
+   "sound": "listen",
+   "transcript": "The new booking system goes live on Monday. Existing reservations will transfer automatically. If you cannot see your booking, contact the help desk with your reference number. Please avoid making a second reservation.",
+   "questions": [
+    {
+     "prompt": "When does the system launch?",
+     "options": [
+      "Friday",
+      "Sunday",
+      "Tuesday",
+      "Monday"
+     ],
+     "answer": 3,
+     "explanation": "The speaker identifies Monday as the launch day.",
+     "topic": "Listening",
+     "id": "en-4-3-0"
+    },
+    {
+     "prompt": "What will happen to existing reservations?",
+     "options": [
+      "They expire",
+      "They must be made again",
+      "They transfer automatically",
+      "They need payment"
+     ],
+     "answer": 2,
+     "explanation": "The transfer is automatic, so another booking is unnecessary.",
+     "topic": "Listening",
+     "id": "en-4-3-1"
+    },
+    {
+     "prompt": "What information should you provide to the help desk?",
+     "options": [
+      "Your photograph",
+      "Your reference number",
+      "Your password",
+      "Your home address"
+     ],
+     "answer": 1,
+     "explanation": "The reference number helps the desk locate the booking.",
+     "topic": "Listening",
+     "id": "en-4-3-2"
+    }
+   ]
+  },
+  {
+   "title": "Language 1",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-4-4-0",
+     "topic": "Grammar",
+     "prompt": "He is ___ honest man.",
+     "options": [
+      "a",
+      "an",
+      "some",
+      "no article"
+     ],
+     "answer": 1,
+     "explanation": "'Honest' starts with a vowel sound (the h is silent), so use 'an'."
+    },
+    {
+     "id": "en-4-4-1",
+     "topic": "Grammar",
+     "prompt": "This is the book ___ I told you about.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "whom"
+     ],
+     "answer": 1,
+     "explanation": "Use 'which' for a thing."
+    },
+    {
+     "id": "en-4-4-2",
+     "topic": "Grammar",
+     "prompt": "You have finished your work, ___?",
+     "options": [
+      "have you",
+      "haven't you",
+      "do you",
+      "didn't you"
+     ],
+     "answer": 1,
+     "explanation": "A positive statement with 'have' takes the negative tag 'haven't you'."
+    },
+    {
+     "id": "en-4-4-3",
+     "topic": "Grammar",
+     "prompt": "He works hard ___ he can support his family.",
+     "options": [
+      "so that",
+      "despite",
+      "in order to",
+      "in order"
+     ],
+     "answer": 0,
+     "explanation": "'So that' introduces a purpose and can be followed by a clause."
+    },
+    {
+     "id": "en-4-4-4",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “One of my friend is a designer.”",
+     "options": [
+      "One of my friend is a designer.",
+      "One of my friends are a designer.",
+      "One of my friends is a designer.",
+      "One of my friend are a designer."
+     ],
+     "answer": 2,
+     "explanation": "'One of' takes a plural noun ('friends') and a singular verb ('is')."
+    }
+   ]
+  },
+  {
+   "title": "Language 2",
+   "skill": "Language use",
+   "instruction": "Choose the best correction, word or phrase.",
+   "questions": [
+    {
+     "id": "en-4-5-0",
+     "topic": "Grammar",
+     "prompt": "Choose the correct version of “Hardly I had entered when the phone rang.”",
+     "options": [
+      "Hardly I had entered when the phone rang.",
+      "Hardly had I entered when the phone rang.",
+      "Hardly I entered than the phone rang.",
+      "Hardly had I entered than the phone rang."
+     ],
+     "answer": 1,
+     "explanation": "After 'hardly' at the start of a sentence, use inverted word order, and pair it with 'when'."
+    },
+    {
+     "id": "en-4-5-1",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word opposite in meaning to 'expand'.",
+     "options": [
+      "Broaden",
+      "Enlarge",
+      "Contract",
+      "Extend"
+     ],
+     "answer": 2,
+     "explanation": "'Contract' means get smaller, the opposite of expand."
+    },
+    {
+     "id": "en-4-5-2",
+     "topic": "Vocabulary",
+     "prompt": "Choose the word opposite in meaning to 'scarce'.",
+     "options": [
+      "Rare",
+      "Plentiful",
+      "Limited",
+      "Few"
+     ],
+     "answer": 1,
+     "explanation": "'Scarce' means not enough. 'Plentiful' means more than enough."
+    },
+    {
+     "prompt": "Correct “I suggested to move the deadline.”",
+     "options": [
+      "I suggested moving the deadline.",
+      "I suggested moved the deadline.",
+      "I suggested move the deadline.",
+      "I suggested to moving the deadline."
+     ],
+     "answer": 0,
+     "explanation": "Suggest can take a gerund as its complement.",
+     "topic": "Grammar",
+     "id": "en-4-5-3"
+    },
+    {
+     "prompt": "The office has been closed ___ two weeks.",
+     "options": [
+      "since",
+      "during of",
+      "by",
+      "for"
+     ],
+     "answer": 3,
+     "explanation": "For introduces a duration.",
+     "topic": "Grammar",
+     "id": "en-4-5-4"
+    }
+   ]
+  },
+  {
+   "title": "Read aloud",
+   "skill": "Speaking",
+   "instruction": "Read the paragraph aloud at a steady pace.",
+   "text": "At sunrise, the fishing boats returned to the harbour. By the time the market opened, the crews had sorted their catch and cleaned the decks.",
+   "seconds": 35,
+   "tip": "Check that you pronounced word endings, paused at punctuation and kept a natural pace."
+  },
+  {
+   "title": "Listen and repeat",
+   "skill": "Speaking",
+   "instruction": "Play the clip once, then repeat the entire sentence aloud from memory.",
+   "sound": "repeat",
+   "transcript": "The support team answered my question within an hour.",
+   "seconds": 15,
+   "tip": "Compare your words with the transcript, including short words, verb endings and word order."
+  },
+  {
+   "title": "Speak on a topic",
+   "skill": "Speaking",
+   "instruction": "Would you prefer a fixed schedule or flexible hours? Discuss one trade-off.",
+   "seconds": 60,
+   "tip": "State your main idea, develop it with one concrete example and finish with a clear conclusion."
+  },
+  {
+   "title": "Compare pictures 1",
+   "skill": "Speaking",
+   "instruction": "Which neighbourhood looks more suitable for an outdoor event? Describe one similarity and two differences, then justify your choice.",
+   "scene": 8,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Compare pictures 2",
+   "skill": "Speaking",
+   "instruction": "Which study space would you choose for a long afternoon of reading? Describe one similarity and two differences, then justify your choice.",
+   "scene": 9,
+   "seconds": 75,
+   "tip": "Refer to both pictures, use comparison words and connect at least two visible details to your recommendation."
+  },
+  {
+   "title": "Email",
+   "skill": "Writing",
+   "instruction": "An existing training reservation is missing after a system change. Email support with reference B72, explain the issue and request confirmation before Monday.",
+   "range": "60–90 words",
+   "tip": "Check your subject, greeting and sign-off. Have you included every requested detail and made the next action clear?"
+  },
+  {
+   "title": "Project update",
+   "skill": "Writing",
+   "instruction": "Update the booking project sponsor. The migration is complete, two reservations need manual checks, and the support lead will confirm the outcome by noon tomorrow.",
+   "range": "70–110 words",
+   "tip": "Separate completed work from the remaining risk. Give the next action an owner and a deadline. Proofread names, numbers and tense."
+  }
+ ]
+]

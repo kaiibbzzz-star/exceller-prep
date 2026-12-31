@@ -1,0 +1,19 @@
+{
+  "task": "task07-climb-stairs",
+  "function_py": "climb_stairs",
+  "function_js": "climbStairs",
+  "cases": [
+    {"args": [1], "expected": 1},
+    {"args": [2], "expected": 2},
+    {"args": [3], "expected": 3},
+    {"args": [4], "expected": 5},
+    {"args": [5], "expected": 8},
+    {"args": [6], "expected": 13},
+    {"args": [7], "expected": 21},
+    {"args": [10], "expected": 89},
+    {"args": [12], "expected": 233},
+    {"args": [20], "expected": 10946},
+    {"args": [25], "expected": 121393},
+    {"args": [30], "expected": 1346269}
+  ]
+}

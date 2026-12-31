@@ -1,0 +1,73 @@
+{
+  "task": "task13",
+  "title": "Order items as CSV lines",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Order: Laptop × 2 @ ₹55000.00 each",
+      "expected": "laptop,2,55000.00"
+    },
+    {
+      "id": "s2",
+      "input": "Items: Notebook × 3 @ $4.50; Pen set × 1 @ $12.00",
+      "expected": "notebook,3,4.50\npen set,1,12.00"
+    },
+    {
+      "id": "s3",
+      "input": "No items in this order.",
+      "expected": "NONE"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Order: Chair × 4 @ ₹7000.00 each",
+      "expected": "chair,4,7000.00"
+    },
+    {
+      "id": "h2",
+      "input": "Items: Mouse × 2 @ $25.99; Keyboard × 1 @ $49.50; Monitor × 1 @ $199.00",
+      "expected": "mouse,2,25.99\nkeyboard,1,49.50\nmonitor,1,199.00"
+    },
+    {
+      "id": "h3",
+      "input": "Order: Headphones × 1 @ ₹2,500.00",
+      "expected": "headphones,1,2500.00"
+    },
+    {
+      "id": "h4",
+      "input": "Cart is empty.",
+      "expected": "NONE"
+    },
+    {
+      "id": "h5",
+      "input": "Order: Desk lamp × 3 @ ₹1500.00; Desk lamp × 1 @ ₹1500.00",
+      "expected": "desk lamp,3,1500.00\ndesk lamp,1,1500.00"
+    },
+    {
+      "id": "h6",
+      "input": "Items: Notebook × 10 @ ₹120.00",
+      "expected": "notebook,10,120.00"
+    },
+    {
+      "id": "h7",
+      "input": "Order: Phone × 1 @ $300.00; Cable × 2 @ $7.25",
+      "expected": "phone,1,300.00\ncable,2,7.25"
+    },
+    {
+      "id": "h8",
+      "input": "Items: Mug × 2 @ €8.50",
+      "expected": "mug,2,8.50"
+    },
+    {
+      "id": "h9",
+      "input": "Order: Pen × 12 @ ₹10.00 each",
+      "expected": "pen,12,10.00"
+    },
+    {
+      "id": "h10",
+      "input": "Items: Backpack × 1 @ ₹2,199.00; Bottle × 2 @ ₹499.00",
+      "expected": "backpack,1,2199.00\nbottle,2,499.00"
+    }
+  ]
+}

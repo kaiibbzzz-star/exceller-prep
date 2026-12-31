@@ -1,0 +1,23 @@
+# Installed packages and local build output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.build/
+__pycache__/
+*.py[cod]
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.DS_Store
+*.log
+
+# Personal practice submissions
+prompts/answers/*
+!prompts/answers/README.md

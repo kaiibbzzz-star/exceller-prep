@@ -1,0 +1,73 @@
+{
+  "task": "task06",
+  "title": "Is the order delivered?",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Your package was delivered today at 4 PM.",
+      "expected": "YES"
+    },
+    {
+      "id": "s2",
+      "input": "Your order is on the way and will arrive in 3 days.",
+      "expected": "NO"
+    },
+    {
+      "id": "s3",
+      "input": "Thanks for your payment. We will ship soon.",
+      "expected": "NO"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Delivery completed. Left at the front door.",
+      "expected": "YES"
+    },
+    {
+      "id": "h2",
+      "input": "Out for delivery since 8 AM.",
+      "expected": "NO"
+    },
+    {
+      "id": "h3",
+      "input": "Your parcel reached the buyer on Monday.",
+      "expected": "YES"
+    },
+    {
+      "id": "h4",
+      "input": "We tried to deliver but no one was home. Reschedule needed.",
+      "expected": "NO"
+    },
+    {
+      "id": "h5",
+      "input": "Delivered to reception (signed by R. Kumar).",
+      "expected": "YES"
+    },
+    {
+      "id": "h6",
+      "input": "Order cancelled as requested.",
+      "expected": "NO"
+    },
+    {
+      "id": "h7",
+      "input": "Shipment returned to warehouse after 3 failed attempts.",
+      "expected": "NO"
+    },
+    {
+      "id": "h8",
+      "input": "Package handed over to the customer.",
+      "expected": "YES"
+    },
+    {
+      "id": "h9",
+      "input": "Your item is packed and waiting for pickup.",
+      "expected": "NO"
+    },
+    {
+      "id": "h10",
+      "input": "Tracking status: DELIVERED — 12 Jan, 10:42.",
+      "expected": "YES"
+    }
+  ]
+}

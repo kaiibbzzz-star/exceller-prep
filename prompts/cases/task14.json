@@ -1,0 +1,73 @@
+{
+  "task": "task14",
+  "title": "Event details",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "TechFest 2027 will be held at Chennai Trade Centre. Tickets cost ₹500.",
+      "expected": "EVENT: TechFest 2027\nVENUE: Chennai Trade Centre\nPRICE: 500.00 INR"
+    },
+    {
+      "id": "s2",
+      "input": "Join the AI Summit on 12 March at Hotel Grand, Bengaluru. Entry: $25 per person.",
+      "expected": "EVENT: AI Summit\nVENUE: Hotel Grand, Bengaluru\nPRICE: 25.00 USD"
+    },
+    {
+      "id": "s3",
+      "input": "React Basics workshop at Tech Hub, Pune. Entry is free.",
+      "expected": "EVENT: React Basics workshop\nVENUE: Tech Hub, Pune\nPRICE: FREE"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Music Night at Open Air Theatre, Pune. Entry fee: ₹300.",
+      "expected": "EVENT: Music Night\nVENUE: Open Air Theatre, Pune\nPRICE: 300.00 INR"
+    },
+    {
+      "id": "h2",
+      "input": "The Design Workshop takes place in Hall B, Hyderabad. Registration is free.",
+      "expected": "EVENT: Design Workshop\nVENUE: Hall B, Hyderabad\nPRICE: FREE"
+    },
+    {
+      "id": "h3",
+      "input": "Book Fair 2027 — Pragati Maidan, Delhi — entry £5.",
+      "expected": "EVENT: Book Fair 2027\nVENUE: Pragati Maidan, Delhi\nPRICE: 5.00 GBP"
+    },
+    {
+      "id": "h4",
+      "input": "Startup Meetup at WeWork Galaxy, Bengaluru. Pass: $15.",
+      "expected": "EVENT: Startup Meetup\nVENUE: WeWork Galaxy, Bengaluru\nPRICE: 15.00 USD"
+    },
+    {
+      "id": "h5",
+      "input": "Photography Walk at Marina Beach, Chennai. No ticket needed.",
+      "expected": "EVENT: Photography Walk\nVENUE: Marina Beach, Chennai\nPRICE: FREE"
+    },
+    {
+      "id": "h6",
+      "input": "Annual Gala Dinner at The Leela Palace, Mumbai. Tickets: €120 each.",
+      "expected": "EVENT: Annual Gala Dinner\nVENUE: The Leela Palace, Mumbai\nPRICE: 120.00 EUR"
+    },
+    {
+      "id": "h7",
+      "input": "Career Fair 2027 at NIT Trichy. Entry is free for students.",
+      "expected": "EVENT: Career Fair 2027\nVENUE: NIT Trichy\nPRICE: FREE"
+    },
+    {
+      "id": "h8",
+      "input": "Code Camp at Tech Park, Kochi. Fee: ₹1,250.",
+      "expected": "EVENT: Code Camp\nVENUE: Tech Park, Kochi\nPRICE: 1250.00 INR"
+    },
+    {
+      "id": "h9",
+      "input": "Film Screening at Sathyam Cinemas, Chennai. Ticket: ₹250.",
+      "expected": "EVENT: Film Screening\nVENUE: Sathyam Cinemas, Chennai\nPRICE: 250.00 INR"
+    },
+    {
+      "id": "h10",
+      "input": "Jazz Evening at Blue Note Cafe, Delhi. Cover charge: $10.",
+      "expected": "EVENT: Jazz Evening\nVENUE: Blue Note Cafe, Delhi\nPRICE: 10.00 USD"
+    }
+  ]
+}

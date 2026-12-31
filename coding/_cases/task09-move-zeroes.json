@@ -1,0 +1,19 @@
+{
+  "task": "task09-move-zeroes",
+  "function_py": "move_zeroes",
+  "function_js": "moveZeroes",
+  "cases": [
+    {"args": [[0, 1, 0, 3, 12]], "expected": [1, 3, 12, 0, 0]},
+    {"args": [[0]], "expected": [0]},
+    {"args": [[1]], "expected": [1]},
+    {"args": [[]], "expected": []},
+    {"args": [[0, 0, 0, 1]], "expected": [1, 0, 0, 0]},
+    {"args": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"args": [[0, 0]], "expected": [0, 0]},
+    {"args": [[4, 0, 5, 0, 0, 6]], "expected": [4, 5, 6, 0, 0, 0]},
+    {"args": [[-1, 0, -2, 0]], "expected": [-1, -2, 0, 0]},
+    {"args": [[0, 0, 0, 0, 5]], "expected": [5, 0, 0, 0, 0]},
+    {"args": [[2, 1]], "expected": [2, 1]},
+    {"args": [[9, 0, 9, 0, 9]], "expected": [9, 9, 9, 0, 0]}
+  ]
+}

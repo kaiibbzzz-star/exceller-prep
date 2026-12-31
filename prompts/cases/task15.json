@@ -1,0 +1,73 @@
+{
+  "task": "task15",
+  "title": "Travel booking details",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Booking BK-4471: train from Pune to Mumbai on 12 Jan, 2 seats.",
+      "expected": "BOOKING: BK-4471\nFROM: Pune\nTO: Mumbai\nSEATS: 2"
+    },
+    {
+      "id": "s2",
+      "input": "Your flight (ref AI-88) travels from Delhi to Chennai. Passengers: 3.",
+      "expected": "BOOKING: AI-88\nFROM: Delhi\nTO: Chennai\nSEATS: 3"
+    },
+    {
+      "id": "s3",
+      "input": "Bus booking TB-3001 from Kochi to Bengaluru, 1 seat.",
+      "expected": "BOOKING: TB-3001\nFROM: Kochi\nTO: Bengaluru\nSEATS: 1"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Ref: IX-104, train Kolkata to Delhi, 4 seats.",
+      "expected": "BOOKING: IX-104\nFROM: Kolkata\nTO: Delhi\nSEATS: 4"
+    },
+    {
+      "id": "h2",
+      "input": "Flight AI-88 from Delhi to Chennai, seats: 3.",
+      "expected": "BOOKING: AI-88\nFROM: Delhi\nTO: Chennai\nSEATS: 3"
+    },
+    {
+      "id": "h3",
+      "input": "Booking HG-210: bus from Hyderabad to Pune, 2 seats.",
+      "expected": "BOOKING: HG-210\nFROM: Hyderabad\nTO: Pune\nSEATS: 2"
+    },
+    {
+      "id": "h4",
+      "input": "Ref 5541: train Chennai to Kochi, 1 seat.",
+      "expected": "BOOKING: 5541\nFROM: Chennai\nTO: Kochi\nSEATS: 1"
+    },
+    {
+      "id": "h5",
+      "input": "Booking MC-77 — flight from Mumbai to Delhi for 2 seats.",
+      "expected": "BOOKING: MC-77\nFROM: Mumbai\nTO: Delhi\nSEATS: 2"
+    },
+    {
+      "id": "h6",
+      "input": "Your ride (ref RD-9001) goes from Jaipur to Indore for 1 seat.",
+      "expected": "BOOKING: RD-9001\nFROM: Jaipur\nTO: Indore\nSEATS: 1"
+    },
+    {
+      "id": "h7",
+      "input": "Cab booking CB-45, Mumbai to Pune, 1 seat.",
+      "expected": "BOOKING: CB-45\nFROM: Mumbai\nTO: Pune\nSEATS: 1"
+    },
+    {
+      "id": "h8",
+      "input": "Booking ZK-12: flight from Bengaluru to Kolkata, 5 seats.",
+      "expected": "BOOKING: ZK-12\nFROM: Bengaluru\nTO: Kolkata\nSEATS: 5"
+    },
+    {
+      "id": "h9",
+      "input": "Journey ZJ-88 from Surat to Mumbai, 2 seats.",
+      "expected": "BOOKING: ZJ-88\nFROM: Surat\nTO: Mumbai\nSEATS: 2"
+    },
+    {
+      "id": "h10",
+      "input": "Booking QW-9: train from Lucknow to Delhi, 1 seat.",
+      "expected": "BOOKING: QW-9\nFROM: Lucknow\nTO: Delhi\nSEATS: 1"
+    }
+  ]
+}

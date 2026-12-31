@@ -1,0 +1,21 @@
+{
+  "task": "task03-longest-substring",
+  "function_py": "length_of_longest_substring",
+  "function_js": "lengthOfLongestSubstring",
+  "cases": [
+    {"args": ["abcabcbb"], "expected": 3},
+    {"args": ["bbbbb"], "expected": 1},
+    {"args": ["pwwkew"], "expected": 3},
+    {"args": [""], "expected": 0},
+    {"args": [" "], "expected": 1},
+    {"args": ["au"], "expected": 2},
+    {"args": ["dvdf"], "expected": 3},
+    {"args": ["abba"], "expected": 2},
+    {"args": ["tmmzuxt"], "expected": 5},
+    {"args": ["abcdef"], "expected": 6},
+    {"args": ["a b!a"], "expected": 4},
+    {"args": ["1234123"], "expected": 4},
+    {"args": ["aaabbbccc"], "expected": 2},
+    {"args": ["abcdefghijklmnopqrstuvwxyz"], "expected": 26}
+  ]
+}

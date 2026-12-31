@@ -1,0 +1,73 @@
+{
+  "task": "task04",
+  "title": "Contact details as JSON",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Thanks,\nAsha Rao\nAsha.Rao@Example.com\n+91 98450 12345",
+      "expected": "{\"name\":\"Asha Rao\",\"email\":\"asha.rao@example.com\",\"phone\":\"919845012345\"}"
+    },
+    {
+      "id": "s2",
+      "input": "Ravi Kumar | ravi.k@mail.in | 044-2345-6789",
+      "expected": "{\"name\":\"Ravi Kumar\",\"email\":\"ravi.k@mail.in\",\"phone\":\"04423456789\"}"
+    },
+    {
+      "id": "s3",
+      "input": "Regards, Meera (meera@qa.org, +44 7700 900123)",
+      "expected": "{\"name\":\"Meera\",\"email\":\"meera@qa.org\",\"phone\":\"447700900123\"}"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Best,\nJohn Doe\njohn@doe.com\n(022) 5555-1234",
+      "expected": "{\"name\":\"John Doe\",\"email\":\"john@doe.com\",\"phone\":\"02255551234\"}"
+    },
+    {
+      "id": "h2",
+      "input": "Priya Nair — priya.nair@gmail.com — 9847012345",
+      "expected": "{\"name\":\"Priya Nair\",\"email\":\"priya.nair@gmail.com\",\"phone\":\"9847012345\"}"
+    },
+    {
+      "id": "h3",
+      "input": "From the desk of Arjun Mehta\nEmail: ARJUN@MEHTA.IN\nMobile: +91-99000-11122",
+      "expected": "{\"name\":\"Arjun Mehta\",\"email\":\"arjun@mehta.in\",\"phone\":\"919900011122\"}"
+    },
+    {
+      "id": "h4",
+      "input": "Sneha Patel, sneha@work.co, Tel: 079 4000 2000",
+      "expected": "{\"name\":\"Sneha Patel\",\"email\":\"sneha@work.co\",\"phone\":\"07940002000\"}"
+    },
+    {
+      "id": "h5",
+      "input": "Karthik S\nkarthik.s@corp.com\n+1 (415) 555-0132",
+      "expected": "{\"name\":\"Karthik S\",\"email\":\"karthik.s@corp.com\",\"phone\":\"14155550132\"}"
+    },
+    {
+      "id": "h6",
+      "input": "Thanks for your time,\nDivya Menon\ndivya@design.studio\n+61 412 345 678",
+      "expected": "{\"name\":\"Divya Menon\",\"email\":\"divya@design.studio\",\"phone\":\"61412345678\"}"
+    },
+    {
+      "id": "h7",
+      "input": "Amit Verma\namit.verma@mail.in\n0120 456 7890",
+      "expected": "{\"name\":\"Amit Verma\",\"email\":\"amit.verma@mail.in\",\"phone\":\"01204567890\"}"
+    },
+    {
+      "id": "h8",
+      "input": "Nisha K\nNisha.K@Shop.com\n+44 20 7946 0958",
+      "expected": "{\"name\":\"Nisha K\",\"email\":\"nisha.k@shop.com\",\"phone\":\"442079460958\"}"
+    },
+    {
+      "id": "h9",
+      "input": "Sent by: Rohit Sharma\nrohit@dev.net\nPhone: +91 88888 00000",
+      "expected": "{\"name\":\"Rohit Sharma\",\"email\":\"rohit@dev.net\",\"phone\":\"918888800000\"}"
+    },
+    {
+      "id": "h10",
+      "input": "Fatima Khan | fatima.khan@org.in | 040-1234-5678",
+      "expected": "{\"name\":\"Fatima Khan\",\"email\":\"fatima.khan@org.in\",\"phone\":\"04012345678\"}"
+    }
+  ]
+}

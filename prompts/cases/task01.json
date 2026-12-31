@@ -1,0 +1,73 @@
+{
+  "task": "task01",
+  "title": "Invoice total",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Invoice INV-1023\nSubtotal: ₹4,500.00\nGST (18%): ₹810.00\nTotal payable: ₹5,310.00",
+      "expected": "TOTAL: 5310.00 INR"
+    },
+    {
+      "id": "s2",
+      "input": "Order summary — Items $120.50, shipping $10.00. Grand total: $130.50. Paid: $130.50.",
+      "expected": "TOTAL: 130.50 USD"
+    },
+    {
+      "id": "s3",
+      "input": "Bill: 2 chairs at €45.00 each = €90.00. Discount €10.00. Amount due: €80.00",
+      "expected": "TOTAL: 80.00 EUR"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Tax invoice\nSubtotal: $1,250.00\nTax: $100.00\nTotal: $1,350.00\nAmount paid: $1,350.00",
+      "expected": "TOTAL: 1350.00 USD"
+    },
+    {
+      "id": "h2",
+      "input": "Cafe receipt: 3 coffees ₹150 each, total ₹450. Cash ₹500, change ₹50.",
+      "expected": "TOTAL: 450.00 INR"
+    },
+    {
+      "id": "h3",
+      "input": "Invoice #88\nConsulting fee: £2,000.00\nVAT: £400.00\nGrand total: £2,400.00",
+      "expected": "TOTAL: 2400.00 GBP"
+    },
+    {
+      "id": "h4",
+      "input": "Your order total is USD 89.99 including shipping.",
+      "expected": "TOTAL: 89.99 USD"
+    },
+    {
+      "id": "h5",
+      "input": "Subtotal €1,000.00\nDiscount −€150.00\nTotal due: €850.00",
+      "expected": "TOTAL: 850.00 EUR"
+    },
+    {
+      "id": "h6",
+      "input": "Invoice total: ₹1,200 (includes GST)",
+      "expected": "TOTAL: 1200.00 INR"
+    },
+    {
+      "id": "h7",
+      "input": "Items: ₹250.00, ₹300.00, ₹450.00. Subtotal: ₹1,000.00. Delivery: ₹40.00. Grand total: ₹1,040.00.",
+      "expected": "TOTAL: 1040.00 INR"
+    },
+    {
+      "id": "h8",
+      "input": "Amount due: $0.00. The previous balance of $75.00 was paid last week.",
+      "expected": "TOTAL: 0.00 USD"
+    },
+    {
+      "id": "h9",
+      "input": "Ticket price: €19.99. Booking fee: €2.00. Total charged: €21.99.",
+      "expected": "TOTAL: 21.99 EUR"
+    },
+    {
+      "id": "h10",
+      "input": "Total: $12,345.67 (tax included)",
+      "expected": "TOTAL: 12345.67 USD"
+    }
+  ]
+}

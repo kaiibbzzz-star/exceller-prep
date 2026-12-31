@@ -1,0 +1,19 @@
+{
+  "task": "task08-reverse-words",
+  "function_py": "reverse_words",
+  "function_js": "reverseWords",
+  "cases": [
+    {"args": ["the sky is blue"], "expected": "blue is sky the"},
+    {"args": ["  hello   world  "], "expected": "world hello"},
+    {"args": ["a good   example"], "expected": "example good a"},
+    {"args": ["single"], "expected": "single"},
+    {"args": [""], "expected": ""},
+    {"args": ["   "], "expected": ""},
+    {"args": ["one two"], "expected": "two one"},
+    {"args": ["a b c d e"], "expected": "e d c b a"},
+    {"args": ["  leading"], "expected": "leading"},
+    {"args": ["trailing  "], "expected": "trailing"},
+    {"args": ["multiple    spaces    here"], "expected": "here spaces multiple"},
+    {"args": ["123 456"], "expected": "456 123"}
+  ]
+}

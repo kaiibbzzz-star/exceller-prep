@@ -1,0 +1,73 @@
+{
+  "task": "task09",
+  "title": "Shipping address",
+  "samples": [
+    {
+      "id": "s1",
+      "input": "Ship to: 42 MG Road, Bengaluru 560001",
+      "expected": "STREET: 42 MG Road\nCITY: Bengaluru\nPIN: 560001"
+    },
+    {
+      "id": "s2",
+      "input": "Delivery address — Flat 3B, Lake View Apartments, Pune 411001",
+      "expected": "STREET: Flat 3B, Lake View Apartments\nCITY: Pune\nPIN: 411001"
+    },
+    {
+      "id": "s3",
+      "input": "Billing address: 18 Park Street, Kolkata 700016",
+      "expected": "STREET: 18 Park Street\nCITY: Kolkata\nPIN: 700016"
+    }
+  ],
+  "hidden": [
+    {
+      "id": "h1",
+      "input": "Ship to: 12 Anna Salai, Chennai 600002",
+      "expected": "STREET: 12 Anna Salai\nCITY: Chennai\nPIN: 600002"
+    },
+    {
+      "id": "h2",
+      "input": "Delivery address: House 7, Sector 15, Gurugram 122001",
+      "expected": "STREET: House 7, Sector 15\nCITY: Gurugram\nPIN: 122001"
+    },
+    {
+      "id": "h3",
+      "input": "Send it to 5 Baker Street, London SW1A 1AA.",
+      "expected": "STREET: 5 Baker Street\nCITY: London\nPIN: SW1A1AA"
+    },
+    {
+      "id": "h4",
+      "input": "Address: 221B Residency Road, Bengaluru 560 025",
+      "expected": "STREET: 221B Residency Road\nCITY: Bengaluru\nPIN: 560025"
+    },
+    {
+      "id": "h5",
+      "input": "Shipping: Plot 9, Whitefield, Bengaluru 560066",
+      "expected": "STREET: Plot 9, Whitefield\nCITY: Bengaluru\nPIN: 560066"
+    },
+    {
+      "id": "h6",
+      "input": "Deliver to 77 Gariahat Road, Kolkata 700019",
+      "expected": "STREET: 77 Gariahat Road\nCITY: Kolkata\nPIN: 700019"
+    },
+    {
+      "id": "h7",
+      "input": "Address — 3rd Cross, Indiranagar, Bengaluru 560038",
+      "expected": "STREET: 3rd Cross, Indiranagar\nCITY: Bengaluru\nPIN: 560038"
+    },
+    {
+      "id": "h8",
+      "input": "Ship to: 9 Marina Road, Chennai 600 005",
+      "expected": "STREET: 9 Marina Road\nCITY: Chennai\nPIN: 600005"
+    },
+    {
+      "id": "h9",
+      "input": "Delivery: Flat 12A, Sunrise Towers, Mumbai 400001",
+      "expected": "STREET: Flat 12A, Sunrise Towers\nCITY: Mumbai\nPIN: 400001"
+    },
+    {
+      "id": "h10",
+      "input": "Billing address: 44 Banjara Hills, Hyderabad 500034",
+      "expected": "STREET: 44 Banjara Hills\nCITY: Hyderabad\nPIN: 500034"
+    }
+  ]
+}
